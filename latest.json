@@ -1,6 +1,6 @@
 {
-  "version": "3.7.4",
-  "notes": "Nouvel onglet Profil Discord (l'onglet Discord est supprimé)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.4/app.asar",
-  "sha256": "7618c636a071530462dd3e9111e86664e7be648fdf05ae8107f2ba745610c04b"
+  "version": "3.7.5",
+  "notes": "Demande toujours les droits administrateur, présence Discord simplifiée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.5/app.asar",
+  "sha256": "084382afd792ff832108cd8068997402c21ede8c56dd08b21ecb3de498b043d0"
 }
