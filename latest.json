@@ -1,6 +1,6 @@
 {
-  "version": "3.6.4",
-  "notes": "Musique réparée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.4/app.asar",
-  "sha256": "f30b0d388be4d69391cf5152fc831c9428c1975a7c894f77e2504c33ea20ed89"
+  "version": "3.7.0",
+  "notes": "Clips : lecture, découpe, renommage et suppression dans l'app",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.0/app.asar",
+  "sha256": "a090d2f54cf901d7bf83cceffa23b3e3c4917106978cceaf8205f31f338467d3"
 }
