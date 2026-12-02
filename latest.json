@@ -1,6 +1,6 @@
 {
-  "version": "3.7.6",
-  "notes": "Désinstallation complète (Bureau, barre des tâches), app plus légère",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.6/app.asar",
-  "sha256": "8aed9cb5604eac2c44e410b491a2dade95f01cc6101ed481bc60103ccde8de01"
+  "version": "3.8.0",
+  "notes": "Plus fluide et plus économe, musique en boucle courte",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.8.0/app.asar",
+  "sha256": "199d339e16e13790371045b207ead413922f11552e5e2aa96486cc5fd7e60082"
 }
