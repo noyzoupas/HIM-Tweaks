@@ -1,6 +1,6 @@
 {
-  "version": "3.7.3",
-  "notes": "Vérification des réglages corrigée (plus de faux « impossible de maintenir »)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.3/app.asar",
-  "sha256": "0576e4cbb2168817e739679214c41b7857ac8dd1d5d9431e9f5a3bafa2a7be75"
+  "version": "3.7.4",
+  "notes": "Nouvel onglet Profil Discord (l'onglet Discord est supprimé)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.4/app.asar",
+  "sha256": "7618c636a071530462dd3e9111e86664e7be648fdf05ae8107f2ba745610c04b"
 }
