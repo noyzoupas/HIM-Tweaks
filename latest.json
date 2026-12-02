@@ -1,6 +1,6 @@
 {
-  "version": "3.5.0",
-  "notes": "Nouvel outil Clips (enregistreur type Medal), nom de l'app corrigé",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.0/app.asar",
-  "sha256": "09b0ddd60cdcd39893fc0b9039841ac5709089d371a1e1729ad5b9c6b5d7ed60"
+  "version": "3.5.1",
+  "notes": "Outils : nouvelle page d'accueil claire, plus de barre surchargée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.1/app.asar",
+  "sha256": "c98ab4496ee23376b81f84c153263b30c72b9b480f9f95e914e70741c9159ecc"
 }
