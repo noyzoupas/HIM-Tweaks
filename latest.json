@@ -1,6 +1,6 @@
 {
-  "version": "3.7.1",
-  "notes": "Barre des tâches épurée réparée sous Windows 11",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.1/app.asar",
-  "sha256": "387b8627b402786a80dd3e01b6577ac548768ac1a86380a54dede29562555730"
+  "version": "3.7.2",
+  "notes": "Mises à jour réécrites (redémarrage direct), musique corrigée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.2/app.asar",
+  "sha256": "e974d80a3fb785a2ed789ea22381154bc347ba7cc68d2aa906c0c86823466f9c"
 }
