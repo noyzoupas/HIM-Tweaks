@@ -1,6 +1,6 @@
 {
-  "version": "3.7.2",
-  "notes": "Mises à jour réécrites (redémarrage direct), musique corrigée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.2/app.asar",
-  "sha256": "e974d80a3fb785a2ed789ea22381154bc347ba7cc68d2aa906c0c86823466f9c"
+  "version": "3.7.3",
+  "notes": "Vérification des réglages corrigée (plus de faux « impossible de maintenir »)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.7.3/app.asar",
+  "sha256": "0576e4cbb2168817e739679214c41b7857ac8dd1d5d9431e9f5a3bafa2a7be75"
 }
