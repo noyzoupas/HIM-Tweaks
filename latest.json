@@ -1,6 +1,6 @@
 {
-  "version": "3.9.1",
-  "notes": "Page Démarrage réparée, profil au même gabarit que le menu",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.9.1/app.asar",
-  "sha256": "8d712e6887886514a2d3d2752cd760fca8c9f0b2a43647d425b6c27275d47c9b"
+  "version": "3.9.2",
+  "notes": "Mise à jour sans redémarrage automatique : tu rouvres l'app toi-même",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.9.2/app.asar",
+  "sha256": "8e3d5c540997198d984e6922894278ef60f18cf1dafb7e146a32cec47103f8e5"
 }
