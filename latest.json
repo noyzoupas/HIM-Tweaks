@@ -1,6 +1,6 @@
 {
-  "version": "3.4.9",
-  "notes": "Icône dans la barre des tâches",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.4.9/app.asar",
-  "sha256": "498d0fdc538b98167eb3f0b1f3c298ecb81fb91a265bf05e518b112666f56583"
+  "version": "3.5.0",
+  "notes": "Nouvel outil Clips (enregistreur type Medal), nom de l'app corrigé",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.0/app.asar",
+  "sha256": "09b0ddd60cdcd39893fc0b9039841ac5709089d371a1e1729ad5b9c6b5d7ed60"
 }
