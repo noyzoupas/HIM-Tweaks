@@ -1,6 +1,6 @@
 {
-  "version": "3.9.0",
-  "notes": "Nouvel éditeur de clips, durée des clips corrigée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.9.0/app.asar",
-  "sha256": "26df15fd97d5d02fa713d2332e0d86bb8ef7fe78e37a7dbacdd734d778bfc201"
+  "version": "3.9.1",
+  "notes": "Page Démarrage réparée, profil au même gabarit que le menu",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.9.1/app.asar",
+  "sha256": "8d712e6887886514a2d3d2752cd760fca8c9f0b2a43647d425b6c27275d47c9b"
 }
