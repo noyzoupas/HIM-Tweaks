@@ -1,6 +1,6 @@
 {
-  "version": "3.6.0",
-  "notes": "Mise à jour du pilote NVIDIA en un clic, aide BIOS, corrections d'affichage",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.0/app.asar",
-  "sha256": "7f01899182dd0ad55df0c64ab253246cebc49d5bc09c7e7adcd420ba1529e147"
+  "version": "3.6.1",
+  "notes": "Raccourcis avec ton icône, confirmation administrateur toujours demandée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.1/app.asar",
+  "sha256": "b74a915ec5a1341c65f7cd86cd03e8535ff2c0e98232f2ceb9b4572833cda99e"
 }
