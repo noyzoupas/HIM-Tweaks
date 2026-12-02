@@ -1,6 +1,6 @@
 {
-  "version": "3.6.3",
-  "notes": "Détection du jeu corrigée (plus de faux « FiveM en jeu »)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.3/app.asar",
-  "sha256": "4f3907c2b827ff3f8e4b2af8b2b6f8170b60193a6122ea3d9ba2e021ae56e1b3"
+  "version": "3.6.4",
+  "notes": "Musique réparée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.4/app.asar",
+  "sha256": "f30b0d388be4d69391cf5152fc831c9428c1975a7c894f77e2504c33ea20ed89"
 }
