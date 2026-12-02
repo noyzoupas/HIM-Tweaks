@@ -1,6 +1,6 @@
 {
-  "version": "3.6.2",
-  "notes": "Mise à jour plus visible et redémarrage fiable, raccourcis avec ton icône",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.2/app.asar",
-  "sha256": "1e3322fc0534dfa065553a81219ff7712290d5bb0efc2a53a06ce93053293974"
+  "version": "3.6.3",
+  "notes": "Détection du jeu corrigée (plus de faux « FiveM en jeu »)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.3/app.asar",
+  "sha256": "4f3907c2b827ff3f8e4b2af8b2b6f8170b60193a6122ea3d9ba2e021ae56e1b3"
 }
