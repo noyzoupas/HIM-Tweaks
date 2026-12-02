@@ -1,6 +1,6 @@
 {
-  "version": "3.8.2",
-  "notes": "Relance automatique après mise à jour renforcée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.8.2/app.asar",
-  "sha256": "ec6fad035f122c890ef64e5b3984ebd295bed649039bfeaad88af6f4db498870"
+  "version": "3.8.3",
+  "notes": "Musique raccourcie à 30 secondes",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.8.3/app.asar",
+  "sha256": "730d371489603aae552d15f30bb36a788fc25bbe9e9a2374e26d473375f4b3e0"
 }
