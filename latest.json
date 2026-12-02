@@ -1,6 +1,6 @@
 {
-  "version": "3.5.5",
-  "notes": "Le nom Discord s'affiche dans « Bonsoir »",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.5/app.asar",
-  "sha256": "5a02b99272f1368714858659ec39b0852a111fae02adc7b8c9879d66b942977a"
+  "version": "3.5.6",
+  "notes": "Plus de lancement automatique, jeu absent géré proprement, nouveau logo partout",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.6/app.asar",
+  "sha256": "fe6d68405ce25d7b4776bd6d7dd742403a6d28ffa425c94d2cb0d8433855e656"
 }
