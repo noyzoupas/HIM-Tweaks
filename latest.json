@@ -1,6 +1,6 @@
 {
-  "version": "3.4.7",
-  "notes": "Interface ultra légère : pause automatique en arrière-plan, animations et flou allégés",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.4.7/app.asar",
-  "sha256": "61cb98b6a9829838960560edfc6965bf8eecbf960404a7e342dcb9ab36fe70a7"
+  "version": "3.4.8",
+  "notes": "Nouvelle icône, interface plus légère",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.4.8/app.asar",
+  "sha256": "1b44e253a0da6206102b8de9d5ad20a380eab57b04aa1862ed508e80ca59973f"
 }
