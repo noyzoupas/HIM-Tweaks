@@ -1,6 +1,6 @@
 {
-  "version": "3.8.3",
-  "notes": "Musique raccourcie à 30 secondes",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.8.3/app.asar",
-  "sha256": "730d371489603aae552d15f30bb36a788fc25bbe9e9a2374e26d473375f4b3e0"
+  "version": "3.9.0",
+  "notes": "Nouvel éditeur de clips, durée des clips corrigée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.9.0/app.asar",
+  "sha256": "26df15fd97d5d02fa713d2332e0d86bb8ef7fe78e37a7dbacdd734d778bfc201"
 }
