@@ -1,6 +1,6 @@
 {
-  "version": "3.5.4",
-  "notes": "Clips : meilleure qualité et bip, installation sans gel ; corrections d'affichage",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.4/app.asar",
-  "sha256": "6cd48f354a4d426bbc8ebc973dcbbc2a0c782332976e5f2345ddfbe3f7bd3334"
+  "version": "3.5.5",
+  "notes": "Le nom Discord s'affiche dans « Bonsoir »",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.5/app.asar",
+  "sha256": "5a02b99272f1368714858659ec39b0852a111fae02adc7b8c9879d66b942977a"
 }
