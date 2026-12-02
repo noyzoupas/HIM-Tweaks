@@ -1,6 +1,6 @@
 {
-  "version": "3.5.1",
-  "notes": "Outils : nouvelle page d'accueil claire, plus de barre surchargée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.1/app.asar",
-  "sha256": "c98ab4496ee23376b81f84c153263b30c72b9b480f9f95e914e70741c9159ecc"
+  "version": "3.5.2",
+  "notes": "Clips : enregistrement vidéo complet, choix de l'écran, capture qui s'adapte à tous les jeux",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.2/app.asar",
+  "sha256": "fe39501f9669bcc9f9492bc99358596b44726cead39f6624fc5a833a0aacb9ff"
 }
