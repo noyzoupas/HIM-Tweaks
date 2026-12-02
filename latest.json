@@ -1,6 +1,6 @@
 {
-  "version": "3.8.0",
-  "notes": "Plus fluide et plus économe, musique en boucle courte",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.8.0/app.asar",
-  "sha256": "199d339e16e13790371045b207ead413922f11552e5e2aa96486cc5fd7e60082"
+  "version": "3.8.1",
+  "notes": "Correctif important : clips, profil Discord, pilotes NVIDIA et BIOS",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.8.1/app.asar",
+  "sha256": "a28f05e78b7674676c2898309490575ad929a7b909b3ad0ba337f02b2578b416"
 }
