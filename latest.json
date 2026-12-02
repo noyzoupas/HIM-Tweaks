@@ -1,6 +1,6 @@
 {
-  "version": "3.5.2",
-  "notes": "Clips : enregistrement vidéo complet, choix de l'écran, capture qui s'adapte à tous les jeux",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.2/app.asar",
-  "sha256": "fe39501f9669bcc9f9492bc99358596b44726cead39f6624fc5a833a0aacb9ff"
+  "version": "3.5.3",
+  "notes": "Mise à jour automatique corrigée (redémarrage fiable)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.5.3/app.asar",
+  "sha256": "739886ab7475155385f31db38e48e7e2635817e1210f1c7a1676411dcff7cdea"
 }
