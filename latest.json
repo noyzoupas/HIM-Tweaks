@@ -1,6 +1,6 @@
 {
-  "version": "3.6.1",
-  "notes": "Raccourcis avec ton icône, confirmation administrateur toujours demandée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.1/app.asar",
-  "sha256": "b74a915ec5a1341c65f7cd86cd03e8535ff2c0e98232f2ceb9b4572833cda99e"
+  "version": "3.6.2",
+  "notes": "Mise à jour plus visible et redémarrage fiable, raccourcis avec ton icône",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.6.2/app.asar",
+  "sha256": "1e3322fc0534dfa065553a81219ff7712290d5bb0efc2a53a06ce93053293974"
 }
