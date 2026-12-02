@@ -1,6 +1,6 @@
 {
-  "version": "3.4.8",
-  "notes": "Nouvelle icône, interface plus légère",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.4.8/app.asar",
-  "sha256": "1b44e253a0da6206102b8de9d5ad20a380eab57b04aa1862ed508e80ca59973f"
+  "version": "3.4.9",
+  "notes": "Icône dans la barre des tâches",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.4.9/app.asar",
+  "sha256": "498d0fdc538b98167eb3f0b1f3c298ecb81fb91a265bf05e518b112666f56583"
 }
