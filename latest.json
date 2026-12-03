@@ -1,6 +1,6 @@
 {
-  "version": "3.75.0",
-  "notes": "Bouton Tout activer dans Réglages",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.75.0/app.asar",
-  "sha256": "d176fa51fe00440a5251918388e802185c591fdfac0008efdbbac5057e6ef9ae"
+  "version": "3.76.0",
+  "notes": "Tout activer après l'opti, rafraîchissement du cache d'icônes Windows à l'installation",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.76.0/app.asar",
+  "sha256": "430d5405a91a77b3bffbcf3a7ab08bb0a3811643e8380b68a5127613ecdf3dcb"
 }
