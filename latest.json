@@ -1,6 +1,6 @@
 {
-  "version": "3.48.7",
-  "notes": "Sélection multiple des clips, bouton Enregistrer",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.7/app.asar",
-  "sha256": "1574530a8aa9ee7ac4a73df75834f9cb15c0118933d7bc51eb926566e53cc211"
+  "version": "3.48.8",
+  "notes": "Vérification des mises à jour toutes les 10 minutes",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.8/app.asar",
+  "sha256": "1492739a702a893b14222aa0dbf14bf9fe213c85a2638c792f48530940bf21a0"
 }
