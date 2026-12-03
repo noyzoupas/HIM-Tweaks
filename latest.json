@@ -1,6 +1,6 @@
 {
-  "version": "3.43.0",
-  "notes": "Clips : démarrage plus rapide, plus de message patiente",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.43.0/app.asar",
-  "sha256": "cd103a9b1be07787ae7ba9f4ff59332719e589e3566ed5a23533db5c8c45412c"
+  "version": "3.44.0",
+  "notes": "Notifications claires avec le logo",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.44.0/app.asar",
+  "sha256": "5b83db2bbd992ac2c06e24567bbbf061f19b250d5e00c79ef75429ce58efd40e"
 }
