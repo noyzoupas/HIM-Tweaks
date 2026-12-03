@@ -1,6 +1,6 @@
 {
-  "version": "3.70.0",
-  "notes": "Historique de protection : vide aussi le journal d'événements",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.70.0/app.asar",
-  "sha256": "6cedf26aec1b71b4f26bb59f3ed21936491fc93024b961a5a7519d53d9e50c1a"
+  "version": "3.71.0",
+  "notes": "Fonds d'écran : bords flous au lieu de barres plates",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.71.0/app.asar",
+  "sha256": "5c4316973f89cc78edabb462c240e3d2fa8815053721c673555db852b6f3557b"
 }
