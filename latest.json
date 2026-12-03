@@ -1,6 +1,6 @@
 {
-  "version": "3.51.0",
-  "notes": "Impact de HIM Tweaks sur les performances",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.51.0/app.asar",
-  "sha256": "2912e0f4edebedc0df5f2f3fe175505f0dc425f01260515291d2432256c5b61d"
+  "version": "3.52.0",
+  "notes": "Annotation des captures (flèches, cadres, texte)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.52.0/app.asar",
+  "sha256": "25281ae3e2f1ce03d03b9cf024c58c9cd1eb552561329b8ffcabfd8211d3789e"
 }
