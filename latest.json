@@ -1,6 +1,6 @@
 {
-  "version": "3.12.0",
-  "notes": "Optimisation Discord (mode léger)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.12.0/app.asar",
-  "sha256": "2b140ee0b4a81399c1f9f67954db39460f66d47c471b6bc7e5e266b7b4de8f90"
+  "version": "3.12.1",
+  "notes": "Mises à jour : installation après fermeture et relance automatique",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.12.1/app.asar",
+  "sha256": "d60a5874e57976ee4a2a0e4bc703a62635848e086f4338e834d1ac0fe095a718"
 }
