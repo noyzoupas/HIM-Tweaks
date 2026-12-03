@@ -1,6 +1,6 @@
 {
-  "version": "3.47.1",
-  "notes": "Correction enregistrement manuel F10",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.47.1/app.asar",
-  "sha256": "df23af6c26f89951d19845da167a987f9b9fc5788b0b8962301e320ef1ac5594"
+  "version": "3.48.0",
+  "notes": "Outil Macros, correction enregistrement F10",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.0/app.asar",
+  "sha256": "9400034f33eb33af08ab51e7fe5968f2f17851675d3fa9eb8c3608fb2922e1cd"
 }
