@@ -1,6 +1,6 @@
 {
-  "version": "3.42.0",
-  "notes": "Couleurs persistantes, erreurs visibles",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.42.0/app.asar",
-  "sha256": "0e3e528d62f4a9d293ce77e7243f890a4a850bf67b24e3c0dbfccde382bd2146"
+  "version": "3.43.0",
+  "notes": "Clips : démarrage plus rapide, plus de message patiente",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.43.0/app.asar",
+  "sha256": "cd103a9b1be07787ae7ba9f4ff59332719e589e3566ed5a23533db5c8c45412c"
 }
