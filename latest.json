@@ -1,6 +1,6 @@
 {
-  "version": "3.9.2",
-  "notes": "Mise à jour sans redémarrage automatique : tu rouvres l'app toi-même",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.9.2/app.asar",
-  "sha256": "8e3d5c540997198d984e6922894278ef60f18cf1dafb7e146a32cec47103f8e5"
+  "version": "3.10.0",
+  "notes": "FiveM : options NoBush et NoWater",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.0/app.asar",
+  "sha256": "8f87d3cdee5fe1824968bc5de9ce4d576253d782da9ca63d7e5997922f32a9e3"
 }
