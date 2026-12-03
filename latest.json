@@ -1,6 +1,6 @@
 {
-  "version": "3.10.1",
-  "notes": "Clips : suppression et sauvegarde fiabilisées, onglet Wallpapers",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.1/app.asar",
-  "sha256": "73827fbaccc793996f079c8c61ecf21803243beaa7af671c5c56b9309d04559c"
+  "version": "3.10.2",
+  "notes": "Page Processus corrigée, bouton Redémarrer après mise à jour",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.2/app.asar",
+  "sha256": "8b7019d14106e3fdef9eb48b457a44419b0739a601147028ded9daab2d3fc21a"
 }
