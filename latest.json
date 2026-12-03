@@ -1,6 +1,6 @@
 {
-  "version": "3.40.0",
-  "notes": "Filtre de couleurs plus fiable",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.40.0/app.asar",
-  "sha256": "7e52b669875b6935af9dd8eeabddafa6ee45fe42c45eacd669fef0ba264a3227"
+  "version": "3.41.0",
+  "notes": "Correction enregistrement de clips",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.41.0/app.asar",
+  "sha256": "a15b9f5d7ea95af82771b6f5762be1d40b806d8bc84ad0d38de57d0f0ad0b9f6"
 }
