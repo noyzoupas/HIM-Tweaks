@@ -1,6 +1,6 @@
 {
-  "version": "3.10.3",
-  "notes": "Écran de démarrage simplifié",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.3/app.asar",
-  "sha256": "59b4b5c74fa30f12da2f936ab39d4577fd6e2ded89025fbf2171baf0a4f96f71"
+  "version": "3.10.4",
+  "notes": "Mise à jour : copie en administrateur et détail de l'erreur",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.4/app.asar",
+  "sha256": "35425881eb18fe73754a65fcc2e3a24ee3ab811c52e81586e7ace8111268b3fc"
 }
