@@ -1,6 +1,6 @@
 {
-  "version": "3.12.1",
-  "notes": "Mises à jour : installation après fermeture et relance automatique",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.12.1/app.asar",
-  "sha256": "d60a5874e57976ee4a2a0e4bc703a62635848e086f4338e834d1ac0fe095a718"
+  "version": "3.12.2",
+  "notes": "Démarrage : les applis désactivées ne se réactivent plus",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.12.2/app.asar",
+  "sha256": "9cbb35a4ca48c9cbd8dcf8d5adc738e51623c4799d8bb14f1db53d4c419df354"
 }
