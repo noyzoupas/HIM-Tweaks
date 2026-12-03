@@ -1,6 +1,6 @@
 {
-  "version": "3.27.0",
-  "notes": "Clips partagés toujours lisibles (H.264), visionneuse avec lien Discord",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.27.0/app.asar",
-  "sha256": "575d74cae4aa998e1de8ed0634f54949be8136d46c152469e6a6ff43a6cd5376"
+  "version": "3.27.1",
+  "notes": "Partage en texte cliquable pour Discord",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.27.1/app.asar",
+  "sha256": "075685fddf1d0695887e0dafdf06d8ce2f358ddec0dcb445cca1a1069ba176eb"
 }
