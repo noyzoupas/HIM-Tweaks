@@ -1,6 +1,6 @@
 {
-  "version": "3.10.4",
-  "notes": "Mise à jour : copie en administrateur et détail de l'erreur",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.4/app.asar",
-  "sha256": "35425881eb18fe73754a65fcc2e3a24ee3ab811c52e81586e7ace8111268b3fc"
+  "version": "3.11.0",
+  "notes": "Écran : changement de résolution et résolutions étirées",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.11.0/app.asar",
+  "sha256": "e5c76cf119ca56fb6420ae07a4295b0002e84b6a9a98cc87b20e21a9c9c89f0c"
 }
