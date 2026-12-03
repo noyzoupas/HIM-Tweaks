@@ -1,6 +1,6 @@
 {
-  "version": "3.68.0",
-  "notes": "Fonds d'écran : mode Ajuster sans recadrage, note overlay/plein écran exclusif",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.68.0/app.asar",
-  "sha256": "3bf9b774308d091dc113435d7e5d8a47cd0a5e0e41070d3f7b5888ca0daf6f64"
+  "version": "3.69.0",
+  "notes": "Qualité NVENC améliorée (multipass, temporal-aq, lookahead)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.69.0/app.asar",
+  "sha256": "d6c73f57ec85b35ca47f531ed0eee0a5ff23b523acab93212b51d4394222f163"
 }
