@@ -1,6 +1,6 @@
 {
-  "version": "3.76.0",
-  "notes": "Tout activer après l'opti, rafraîchissement du cache d'icônes Windows à l'installation",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.76.0/app.asar",
-  "sha256": "430d5405a91a77b3bffbcf3a7ab08bb0a3811643e8380b68a5127613ecdf3dcb"
+  "version": "3.77.0",
+  "notes": "Overlay : relance PresentMon s'il se ferme tout seul (FPS qui reste bloqué sur --)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.77.0/app.asar",
+  "sha256": "2837ab9e0787babf3596c5ee43ae853cb57711ec530a0c228990f463c270aee0"
 }
