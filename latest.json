@@ -1,6 +1,6 @@
 {
-  "version": "3.50.0",
-  "notes": "Auto-clicker ultra rapide, enregistrement toujours actif",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.50.0/app.asar",
-  "sha256": "730cee361b6dee2fdb741c77aa9b8c48f1549a7f4395961295a544fcbc17255b"
+  "version": "3.51.0",
+  "notes": "Impact de HIM Tweaks sur les performances",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.51.0/app.asar",
+  "sha256": "2912e0f4edebedc0df5f2f3fe175505f0dc425f01260515291d2432256c5b61d"
 }
