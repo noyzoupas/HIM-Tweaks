@@ -1,6 +1,6 @@
 {
-  "version": "3.52.0",
-  "notes": "Annotation des captures (flèches, cadres, texte)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.52.0/app.asar",
-  "sha256": "25281ae3e2f1ce03d03b9cf024c58c9cd1eb552561329b8ffcabfd8211d3789e"
+  "version": "3.52.1",
+  "notes": "QuickSync : mode sûr avant le repli processeur",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.52.1/app.asar",
+  "sha256": "4ee3008712eb0b4a1d27c78cf4ed202293e1c8a360a04d18cef5614defea76ce"
 }
