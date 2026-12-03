@@ -1,6 +1,6 @@
 {
-  "version": "3.58.0",
-  "notes": "Wallpapers : fond de l'app, mes images, choix de l'écran et de la disposition, 3 nouveaux fonds",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.58.0/app.asar",
-  "sha256": "7e133387ed56afaaa56763649d677ff9307267de239edd9e0202386bc02618f6"
+  "version": "3.58.1",
+  "notes": "Barre des catégories de wallpapers plus foncée au défilement",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.58.1/app.asar",
+  "sha256": "a2be2eedafdb59526792569fa642ae1f66d16d63182a75ed0a5eb5ead9314700"
 }
