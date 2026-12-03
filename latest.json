@@ -1,6 +1,6 @@
 {
-  "version": "3.48.4",
-  "notes": "Enregistrement : repli audio automatique",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.4/app.asar",
-  "sha256": "dad700d74324e250e1da72c031257a8dd0d53b455e49d0e484094ab15117a7fe"
+  "version": "3.48.5",
+  "notes": "Enregistrement stable (QuickSync), suppression du libellé permanent",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.5/app.asar",
+  "sha256": "a1248acdc421b3a57fe1e03f22ff12e3872116e5cbc73923f3c481e59ab9bfbf"
 }
