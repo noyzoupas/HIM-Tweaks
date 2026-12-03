@@ -1,6 +1,6 @@
 {
-  "version": "3.45.0",
-  "notes": "Partage de clips : hébergement HIM Tweaks",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.45.0/app.asar",
-  "sha256": "c79e3a7ca22cc6f09440d2c3675445ce0d1eff0f10a0e3b090ed5dfa100f2fca"
+  "version": "3.46.0",
+  "notes": "Clips en onglet principal, FOV dans Outils",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.46.0/app.asar",
+  "sha256": "ed560aec78a271ad0061792a7fbc268187c989a103705c9a7f6d9bee74e982e9"
 }
