@@ -1,6 +1,6 @@
 {
-  "version": "3.53.1",
-  "notes": "Effet 3D : les cartes et boutons s'inclinent vers la souris",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.53.1/app.asar",
-  "sha256": "30c9ac69bb61ad7975e1a6dfd13843199e038c7d61b002e98173a41418ff7d31"
+  "version": "3.53.2",
+  "notes": "Nouveau bloc profil dans la barre latérale",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.53.2/app.asar",
+  "sha256": "c16eeda08887525d1a9bc85cc301637e0450ffe0ea8a42569cff1256c46e88fa"
 }
