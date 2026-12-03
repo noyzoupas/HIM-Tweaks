@@ -1,6 +1,6 @@
 {
-  "version": "3.59.2",
-  "notes": "Correction du cadre des boutons de la page Impact",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.59.2/app.asar",
-  "sha256": "a3cb7483e28671337c55d811027a22b0a024315e73e47146df2ac17a83ba8ce6"
+  "version": "3.59.3",
+  "notes": "Capture prioritaire pour éviter les saccades en jeu",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.59.3/app.asar",
+  "sha256": "ad83329c4bf51947da555777b8cfcfafd17d4feb30ec3009fdecbe45dcc3cf09"
 }
