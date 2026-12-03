@@ -1,6 +1,6 @@
 {
-  "version": "3.38.0",
-  "notes": "Raccourcis non bloquants, panneau Admin détaillé",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.38.0/app.asar",
-  "sha256": "69fe130ad66c055cc35d31b12929a80d1151624e74a48c33ee8dce5ffdd83330"
+  "version": "3.39.0",
+  "notes": "Connexion Discord dans le navigateur (captcha)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.39.0/app.asar",
+  "sha256": "b13ab4f3e9c94e8c37faad0bae6a8f3123ca0c15f7eaa4c0a7ae37739038cac1"
 }
