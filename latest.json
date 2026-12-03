@@ -1,6 +1,6 @@
 {
-  "version": "3.32.0",
-  "notes": "Fonds d'écran téléchargés au clic",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.32.0/app.asar",
-  "sha256": "27ad2c15b94ca9a13e4af5b4983ce9a3820886b7240bcfad3bd9e1e811e9be24"
+  "version": "3.33.0",
+  "notes": "Optimisation : chargement paresseux des fonds, moins d'effets",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.33.0/app.asar",
+  "sha256": "025e71906fda61742fa306b08d0cf75acdcdd26ec3f8fbb75540c9b4eea82615"
 }
