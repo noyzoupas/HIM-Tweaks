@@ -1,6 +1,6 @@
 {
-  "version": "3.17.0",
-  "notes": "Son des clips (capteur intégré), option sans Discord, lancement avec Windows, indicateur REC corrigé",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.17.0/app.asar",
-  "sha256": "9329c99f1905143e29d3a81f2309816547d3f98e9219eb2e6369371e51f0ccb9"
+  "version": "3.18.0",
+  "notes": "Nouvelle page de connexion, mise à jour proposée dès le chargement",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.18.0/app.asar",
+  "sha256": "bea27eb1021ef89ca4591969ee09b5fd5facbcd3b32fd0437d7d3300b3084b92"
 }
