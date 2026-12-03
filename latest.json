@@ -1,6 +1,6 @@
 {
-  "version": "3.56.2",
-  "notes": "Panneau score sans cadre",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.56.2/app.asar",
-  "sha256": "28e34ec68a54c2a2bf3aadecc9f0041dd120e22e06a95814472a0a9a9ad09a58"
+  "version": "3.56.3",
+  "notes": "Clips plus fluides en jeu (priorité de l'enregistrement rétablie)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.56.3/app.asar",
+  "sha256": "6c778f206884f05a8073d398d567002f995aefc231d1f6cce116db05c77680c7"
 }
