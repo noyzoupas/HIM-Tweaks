@@ -17,7 +17,6 @@ small{color:#7c7e8a}
 <div class="hdr"><div class="brand"><img src="logo.png" alt=""><div><b>Clip partagé avec HIM Tweaks</b><span>Optimise ton PC, fais tes clips, domine en jeu</span></div></div><a class="dc" href="https://discord.gg/wGtTYpaCt2" target="_blank" rel="noopener">Rejoindre le Discord</a></div>
 <div class="box" id="box"><video id="v" controls autoplay playsinline preload="auto"></video></div>
 <div class="bar" id="bar"><a id="dl" download>Télécharger</a><button id="cp">Copier le lien</button></div>
-<div class="cta"><p>Clip partagé avec <b>HIM Tweaks</b>. Fais tes propres clips, optimise ton PC et rejoins la communauté.</p><a href="https://discord.gg/wGtTYpaCt2" target="_blank" rel="noopener">Rejoindre le Discord HIM Tweaks</a></div>
 <script>
 (function(){
 var raw=decodeURIComponent((location.hash||'').slice(1)||new URLSearchParams(location.search).get('v')||'');
@@ -25,7 +24,13 @@ var ok=false,u=null;try{u=new URL(raw);ok=u.protocol==='https:'&&/(^|\.)(catbox\
 var v=document.getElementById('v');
 if(!ok){document.getElementById('box').outerHTML='<div class="err">Lien de clip invalide ou expiré.</div>';document.getElementById('bar').remove();return}
 v.src=u.href;document.getElementById('dl').href=u.href;
-var shown=false;v.addEventListener('error',function(){if(shown)return;shown=true;var e=v.error,code=e?e.code:0;var m=code===4?'Ton navigateur ne peut pas lire ce format vidéo. Utilise le bouton Télécharger.':'Lecture impossible pour le moment (code '+code+'). Réessaie, ou télécharge le clip.';var d=document.createElement('div');d.className='err';d.textContent=m;document.getElementById('box').after(d)});
+var shown=false,tried=false;
+function fail(){if(shown)return;shown=true;var e=v.error,code=e?e.code:0;var d=document.createElement('div');d.className='err';d.textContent='Lecture impossible dans ce navigateur (code '+code+'). Utilise le bouton Télécharger.';document.getElementById('box').after(d)}
+v.addEventListener('error',function(){
+ if(!tried){tried=true;
+  fetch(u.href,{mode:'cors'}).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()}).then(function(b){v.src=URL.createObjectURL(new Blob([b],{type:'video/mp4'}));v.play&&v.play().catch(function(){})}).catch(fail);
+ } else fail();
+});
 document.getElementById('cp').onclick=function(){navigator.clipboard.writeText(location.href).then(function(){document.getElementById('cp').textContent='Copié !'})};
 })();
 </script></body></html>
