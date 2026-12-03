@@ -1,6 +1,6 @@
 {
-  "version": "3.54.0",
-  "notes": "Poster manuellement un avis sur Discord (modération)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.54.0/app.asar",
-  "sha256": "be9190a9d0e631dd44f39dd45691c48e4e9931ced47d9bf9db38b343eacb2ab9"
+  "version": "3.55.0",
+  "notes": "Matière métal unifiée, profil visible, icônes de l'app",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.55.0/app.asar",
+  "sha256": "882a952134af5274ac3381f13b134cb96e4e049a10d0967d7c0cd505628ee348"
 }
