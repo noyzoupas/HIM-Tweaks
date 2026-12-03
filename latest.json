@@ -1,6 +1,6 @@
 {
-  "version": "3.71.0",
-  "notes": "Fonds d'écran : bords flous au lieu de barres plates",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.71.0/app.asar",
-  "sha256": "5c4316973f89cc78edabb462c240e3d2fa8815053721c673555db852b6f3557b"
+  "version": "3.72.0",
+  "notes": "Ferme le jeu avant diagnostic/optimisation, ferme Steam une fois ROB RUN lancé",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.72.0/app.asar",
+  "sha256": "b686c9219be7cd8210e9fa4a04c85038590bf2757eef40272b4740dc8922074b"
 }
