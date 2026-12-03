@@ -1,6 +1,6 @@
 {
-  "version": "3.53.0",
-  "notes": "Plus de confirmation administrateur à chaque lancement",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.53.0/app.asar",
-  "sha256": "9d7e79276f61062f61dd86cc6e236f33fbfb8e98150e57ac57b0df236460161d"
+  "version": "3.53.1",
+  "notes": "Effet 3D : les cartes et boutons s'inclinent vers la souris",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.53.1/app.asar",
+  "sha256": "30c9ac69bb61ad7975e1a6dfd13843199e038c7d61b002e98173a41418ff7d31"
 }
