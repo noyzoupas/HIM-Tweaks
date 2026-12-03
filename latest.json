@@ -1,6 +1,6 @@
 {
-  "version": "3.21.0",
-  "notes": "Lien de clip plus fiable (plusieurs hébergeurs), pages Ping et Souris refaites",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.21.0/app.asar",
-  "sha256": "00a3b67984f0a73176f916f487e9b892ad6b1edefdeeab5b9cfd80770a4f2a7a"
+  "version": "3.22.0",
+  "notes": "Clavier visuel, lien de clip avec visionneuse",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.22.0/app.asar",
+  "sha256": "9900a1cee76f56aacc4af1f0065839f700db80780ea58787e1eb3d980f6266cc"
 }
