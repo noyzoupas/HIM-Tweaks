@@ -1,6 +1,6 @@
 {
-  "version": "3.39.0",
-  "notes": "Connexion Discord dans le navigateur (captcha)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.39.0/app.asar",
-  "sha256": "b13ab4f3e9c94e8c37faad0bae6a8f3123ca0c15f7eaa4c0a7ae37739038cac1"
+  "version": "3.40.0",
+  "notes": "Filtre de couleurs plus fiable",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.40.0/app.asar",
+  "sha256": "7e52b669875b6935af9dd8eeabddafa6ee45fe42c45eacd669fef0ba264a3227"
 }
