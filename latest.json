@@ -1,6 +1,6 @@
 {
-  "version": "3.14.0",
-  "notes": "Nouvelle interface épurée noir et blanc",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.14.0/app.asar",
-  "sha256": "b7e5dd02d37a3bdfabf7f3063044cc7a6d81e0a19de24327d7aaca8a7f1504c1"
+  "version": "3.14.1",
+  "notes": "Retour à l'ancienne interface",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.14.1/app.asar",
+  "sha256": "a44d61fc12601a2048ef281d5cbb2ac2c8f7795f33b01c82f3d6a64236ef6d50"
 }
