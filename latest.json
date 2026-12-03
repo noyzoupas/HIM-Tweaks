@@ -1,6 +1,6 @@
 {
-  "version": "3.19.0",
-  "notes": "Envoi de clips sur Discord depuis l'éditeur",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.19.0/app.asar",
-  "sha256": "317705d383952cb37d9d2b4ec9aa5be0720830eaa1697d8bbd5f38644d97264f"
+  "version": "3.19.1",
+  "notes": "Choix de la destination des clips (salons perso, messages privés)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.19.1/app.asar",
+  "sha256": "0e254927e119b564cd3bc7a4880ba75bb59ea1d928f447c241f173c0c23a529b"
 }
