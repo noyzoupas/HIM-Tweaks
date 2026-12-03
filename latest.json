@@ -1,6 +1,6 @@
 {
-  "version": "3.63.0",
-  "notes": "Capture Windows (Graphics Capture) pour des clips plus fluides, avec retour automatique",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.63.0/app.asar",
-  "sha256": "7cc3626ed1460320deb32e08ed826eb11cfbb16c0340284be4725cfb278a9a69"
+  "version": "3.64.0",
+  "notes": "Capture de la fenêtre du jeu, fin des notifications répétées",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.64.0/app.asar",
+  "sha256": "d0cf7133fd4e3bcf742d3e36421a179e2e9e595eb7d0c43a0da8d868c2c6f260"
 }
