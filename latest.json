@@ -1,6 +1,6 @@
 {
-  "version": "3.11.2",
-  "notes": "Écran : nouvelle page résolution style NVIDIA",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.11.2/app.asar",
-  "sha256": "1437e4d7e7f6770d9b14fac4ab3cd96100a33e9054d617e996101ec3f6d256ea"
+  "version": "3.12.0",
+  "notes": "Optimisation Discord (mode léger)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.12.0/app.asar",
+  "sha256": "2b140ee0b4a81399c1f9f67954db39460f66d47c471b6bc7e5e266b7b4de8f90"
 }
