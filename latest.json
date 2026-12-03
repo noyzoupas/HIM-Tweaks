@@ -1,6 +1,6 @@
 {
-  "version": "3.23.0",
-  "notes": "Score du PC, réglages carte réseau, overlays, cœurs physiques",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.23.0/app.asar",
-  "sha256": "b7d82710145a2755266a7eac866e93af92202c8f75afc745a19bd2aec4359c79"
+  "version": "3.24.0",
+  "notes": "Code de configuration à partager, raccourcis personnalisables",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.24.0/app.asar",
+  "sha256": "beac41bee57b8c6bf18fcfd7b46805d3800fccbcff7405d2a7a704b7788ca310"
 }
