@@ -1,6 +1,6 @@
 {
-  "version": "3.79.0",
-  "notes": "Enregistreur : encodage CPU (sans GPU) moins gourmand sur les PC faibles",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.79.0/app.asar",
-  "sha256": "bbdd10694e13fbf359126e590833a1f937134ecf5f74850e3850402bfa868eeb"
+  "version": "3.80.0",
+  "notes": "Nouveau viseur : Chevrons",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.80.0/app.asar",
+  "sha256": "4c482db37c1c7bb4b2dce7a97cfa0890db1de2b646114d09ca683af64ef62809"
 }
