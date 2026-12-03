@@ -1,6 +1,6 @@
 {
-  "version": "3.30.0",
-  "notes": "132 fonds d'écran, catégories Cartoons & films et F1",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.30.0/app.asar",
-  "sha256": "f3cadc825d2e3ad8cbf4bb5d52a62aedd95181b023a7c5ee42985a559394d50c"
+  "version": "3.31.0",
+  "notes": "Fonds d'écran en meilleure qualité",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.31.0/app.asar",
+  "sha256": "4b6a446f2c19666f4e6900c196fd0652e572ebb6250c376f22731ea791953d49"
 }
