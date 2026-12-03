@@ -1,6 +1,6 @@
 {
-  "version": "3.66.0",
-  "notes": "Fonds d'écran : taille exacte de l'écran, sans perte",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.66.0/app.asar",
-  "sha256": "780972bf163dc0442a04506e339eb7b774e5813959a5388c83701ebc10a726c0"
+  "version": "3.67.0",
+  "notes": "Outil : historique de protection Windows",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.67.0/app.asar",
+  "sha256": "18dd1c3c02199dcf3d381ef76cf74a7a9d743630be90975604c5850649284cb9"
 }
