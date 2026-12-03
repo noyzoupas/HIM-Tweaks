@@ -1,6 +1,6 @@
 {
-  "version": "3.77.0",
-  "notes": "Overlay : relance PresentMon s'il se ferme tout seul (FPS qui reste bloqué sur --)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.77.0/app.asar",
-  "sha256": "2837ab9e0787babf3596c5ee43ae853cb57711ec530a0c228990f463c270aee0"
+  "version": "3.78.0",
+  "notes": "Ajout d'un bouton Rafraîchir sur l'écran de connexion Discord",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.78.0/app.asar",
+  "sha256": "9d1b47f3fbce06abb2cd0526199e2ace423af900e4f04033860ffd3fcc2f94bd"
 }
