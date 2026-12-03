@@ -1,6 +1,6 @@
 {
-  "version": "3.15.0",
-  "notes": "Page Couleurs complète : température, teinte, gamma, canaux RVB, modes (N&B, sépia, négatif, daltonisme), presets perso et partage par code",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.15.0/app.asar",
-  "sha256": "4e5b5801fca8aca62a2f924e99afe3f963b68a5375cc791f1563c51f4803d7a8"
+  "version": "3.16.0",
+  "notes": "Page Clips refaite : miniatures, favoris, recherche, qualité en préréglages, H.265, résolution, micro + son du PC, notification en jeu, nettoyage automatique",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.16.0/app.asar",
+  "sha256": "d181cd4c04f49ab27e9f9ab63ecfc11c9f84b61cbb2019a58500f7bd5f7c4c9f"
 }
