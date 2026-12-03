@@ -1,6 +1,6 @@
 {
-  "version": "3.56.4",
-  "notes": "ROB RUN se lance correctement depuis l'accueil",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.56.4/app.asar",
-  "sha256": "c8014c5ad6862eea6920f8576a855f7daa8a97ea99fad2c1b9e6038d4887488f"
+  "version": "3.57.0",
+  "notes": "Option interface plate, bouton d'avis verrouillé après publication",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.57.0/app.asar",
+  "sha256": "a3c9c9f36e734e2cea9989208cdf781cee60d896556a91c5c6cc7fa7c52b7506"
 }
