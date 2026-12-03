@@ -1,6 +1,6 @@
 {
-  "version": "3.49.1",
-  "notes": "Enregistrements d'écran instantanés",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.49.1/app.asar",
-  "sha256": "35e166d98642bee416097878cb396311851f8be4d57de6c87c045df5b0a83442"
+  "version": "3.50.0",
+  "notes": "Auto-clicker ultra rapide, enregistrement toujours actif",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.50.0/app.asar",
+  "sha256": "730cee361b6dee2fdb741c77aa9b8c48f1549a7f4395961295a544fcbc17255b"
 }
