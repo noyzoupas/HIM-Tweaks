@@ -1,6 +1,6 @@
 {
-  "version": "3.58.1",
-  "notes": "Barre des catégories de wallpapers plus foncée au défilement",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.58.1/app.asar",
-  "sha256": "a2be2eedafdb59526792569fa642ae1f66d16d63182a75ed0a5eb5ead9314700"
+  "version": "3.59.0",
+  "notes": "Thèmes en dégradé personnalisable sur toute l'interface, choix de l'écran pour les wallpapers",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.59.0/app.asar",
+  "sha256": "b059b38c019d76b5cdd7a3dfc97a885bb70458f9f7eb8623cfa6c675b6d86876"
 }
