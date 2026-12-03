@@ -1,6 +1,6 @@
 {
-  "version": "3.24.0",
-  "notes": "Code de configuration à partager, raccourcis personnalisables",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.24.0/app.asar",
-  "sha256": "beac41bee57b8c6bf18fcfd7b46805d3800fccbcff7405d2a7a704b7788ca310"
+  "version": "3.25.0",
+  "notes": "Progression détaillée du partage de clip",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.25.0/app.asar",
+  "sha256": "86d713eabb4e4b520b7bafb2e21f299f59aeb293e2abd5a51ab69b7986663dfa"
 }
