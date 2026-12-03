@@ -1,6 +1,6 @@
 {
-  "version": "3.19.2",
-  "notes": "Partage de clips simplifié : copier pour Discord ou lien, sans webhook",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.19.2/app.asar",
-  "sha256": "7bcd0689f62c0acb084717014e30f6aaaa054dc6a7ca1576cb1e2d8135bacc8d"
+  "version": "3.20.0",
+  "notes": "Nouvelle barre du haut, relief au survol des cases, app plus légère",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.20.0/app.asar",
+  "sha256": "a1a1c2665ca2e9f67890f3955a41c03816475af1355a04c7c3a94ca11292d2e6"
 }
