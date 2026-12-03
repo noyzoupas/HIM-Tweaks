@@ -1,6 +1,6 @@
 {
-  "version": "3.41.0",
-  "notes": "Correction enregistrement de clips",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.41.0/app.asar",
-  "sha256": "a15b9f5d7ea95af82771b6f5762be1d40b806d8bc84ad0d38de57d0f0ad0b9f6"
+  "version": "3.42.0",
+  "notes": "Couleurs persistantes, erreurs visibles",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.42.0/app.asar",
+  "sha256": "0e3e528d62f4a9d293ce77e7243f890a4a850bf67b24e3c0dbfccde382bd2146"
 }
