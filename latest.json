@@ -1,6 +1,6 @@
 {
   "version": "3.13.1",
-  "notes": "Version de test des mises à jour",
+  "notes": "Correctif du système de mise à jour",
   "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.13.1/app.asar",
-  "sha256": "4b854bf2e4c81d7e6901734cada2e4671c6805e6845a18c798742e535348677e"
+  "sha256": "0225f82161023ca4e4a8f7f965db9f1dfcd933a70375e9813a230c9d543da69f"
 }
