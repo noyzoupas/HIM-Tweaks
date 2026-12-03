@@ -1,6 +1,6 @@
 {
-  "version": "3.60.0",
-  "notes": "Wallpapers adaptés à chaque écran (portrait compris) sans perte de qualité",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.60.0/app.asar",
-  "sha256": "802b3cf14958073e69a62a501e5ae1af36078a97f29e01afef326dbe37c1402d"
+  "version": "3.60.1",
+  "notes": "ROB RUN se lance toujours, barre des catégories corrigée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.60.1/app.asar",
+  "sha256": "6009d8c8a3f7ba831d69f6bc7ea9f160d725d62bd0b64fbd0919c057eff6d9bd"
 }
