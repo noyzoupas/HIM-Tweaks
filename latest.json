@@ -1,6 +1,6 @@
 {
-  "version": "3.16.1",
-  "notes": "Page Couleurs d'origine restaurée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.16.1/app.asar",
-  "sha256": "5c85943d5d17b4e6f7c088c6471e73d98d5271e9b8d902c6bba7e8fc9a1916e9"
+  "version": "3.17.0",
+  "notes": "Son des clips (capteur intégré), option sans Discord, lancement avec Windows, indicateur REC corrigé",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.17.0/app.asar",
+  "sha256": "9329c99f1905143e29d3a81f2309816547d3f98e9219eb2e6369371e51f0ccb9"
 }
