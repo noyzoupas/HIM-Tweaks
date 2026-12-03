@@ -1,6 +1,6 @@
 {
-  "version": "3.61.0",
-  "notes": "Roblox : lancement par nom de jeu (ou lien / ID)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.61.0/app.asar",
-  "sha256": "9e2790f336c19d879a98a72cc1c6017bcd75c7d00e8359d8cb62ab4aeb921634"
+  "version": "3.62.0",
+  "notes": "Capture ultra-fluide des clips (échantillonnage x2 avec retour automatique)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.62.0/app.asar",
+  "sha256": "88fdaa2b506d24c732de5f3dc53d9e913c07275f149d9b8d623d9b584e8119aa"
 }
