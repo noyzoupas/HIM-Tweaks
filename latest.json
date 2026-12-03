@@ -1,6 +1,6 @@
 {
-  "version": "3.11.1",
-  "notes": "Correctif de test des mises à jour",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.11.1/app.asar",
-  "sha256": "d62f0ce59e7acffa01b7932767631d6aa493ae4a591ac0f8bef743f41f90fd21"
+  "version": "3.11.2",
+  "notes": "Écran : nouvelle page résolution style NVIDIA",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.11.2/app.asar",
+  "sha256": "1437e4d7e7f6770d9b14fac4ab3cd96100a33e9054d617e996101ec3f6d256ea"
 }
