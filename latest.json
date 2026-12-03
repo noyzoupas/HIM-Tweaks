@@ -1,6 +1,6 @@
 {
-  "version": "3.14.1",
-  "notes": "Retour à l'ancienne interface",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.14.1/app.asar",
-  "sha256": "a44d61fc12601a2048ef281d5cbb2ac2c8f7795f33b01c82f3d6a64236ef6d50"
+  "version": "3.15.0",
+  "notes": "Page Couleurs complète : température, teinte, gamma, canaux RVB, modes (N&B, sépia, négatif, daltonisme), presets perso et partage par code",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.15.0/app.asar",
+  "sha256": "4e5b5801fca8aca62a2f924e99afe3f963b68a5375cc791f1563c51f4803d7a8"
 }
