@@ -1,6 +1,6 @@
 {
-  "version": "3.10.2",
-  "notes": "Page Processus corrigée, bouton Redémarrer après mise à jour",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.2/app.asar",
-  "sha256": "8b7019d14106e3fdef9eb48b457a44419b0739a601147028ded9daab2d3fc21a"
+  "version": "3.10.3",
+  "notes": "Écran de démarrage simplifié",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.3/app.asar",
+  "sha256": "59b4b5c74fa30f12da2f936ab39d4577fd6e2ded89025fbf2171baf0a4f96f71"
 }
