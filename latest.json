@@ -1,6 +1,6 @@
 {
-  "version": "3.78.0",
-  "notes": "Ajout d'un bouton Rafraîchir sur l'écran de connexion Discord",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.78.0/app.asar",
-  "sha256": "9d1b47f3fbce06abb2cd0526199e2ace423af900e4f04033860ffd3fcc2f94bd"
+  "version": "3.79.0",
+  "notes": "Enregistreur : encodage CPU (sans GPU) moins gourmand sur les PC faibles",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.79.0/app.asar",
+  "sha256": "bbdd10694e13fbf359126e590833a1f937134ecf5f74850e3850402bfa868eeb"
 }
