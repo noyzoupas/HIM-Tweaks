@@ -1,6 +1,6 @@
 {
-  "version": "3.25.0",
-  "notes": "Progression détaillée du partage de clip",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.25.0/app.asar",
-  "sha256": "86d713eabb4e4b520b7bafb2e21f299f59aeb293e2abd5a51ab69b7986663dfa"
+  "version": "3.25.1",
+  "notes": "Diagnostic de la visionneuse de clips",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.25.1/app.asar",
+  "sha256": "bff2214a4a988cf9709e902ba712962057864e19bba7678703acea0fbf3a292c"
 }
