@@ -1,6 +1,6 @@
 {
-  "version": "3.52.2",
-  "notes": "Durée des clips vérifiée et corrigée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.52.2/app.asar",
-  "sha256": "4e33d30a0771a94a3d76f95c6b596c5cf662abd7cb2e2414967a05ff95bf6ddb"
+  "version": "3.52.3",
+  "notes": "Enregistrement d'écran : diagnostic et sécurités",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.52.3/app.asar",
+  "sha256": "75048c1ef535ef348f10f6dddbdd06fbb5292541ae31b1c52f241422402ca289"
 }
