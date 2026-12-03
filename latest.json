@@ -1,6 +1,6 @@
 {
-  "version": "3.57.0",
-  "notes": "Option interface plate, bouton d'avis verrouillé après publication",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.57.0/app.asar",
-  "sha256": "a3c9c9f36e734e2cea9989208cdf781cee60d896556a91c5c6cc7fa7c52b7506"
+  "version": "3.58.0",
+  "notes": "Wallpapers : fond de l'app, mes images, choix de l'écran et de la disposition, 3 nouveaux fonds",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.58.0/app.asar",
+  "sha256": "7e133387ed56afaaa56763649d677ff9307267de239edd9e0202386bc02618f6"
 }
