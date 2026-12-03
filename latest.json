@@ -1,6 +1,6 @@
 {
-  "version": "3.10.0",
-  "notes": "FiveM : options NoBush et NoWater",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.0/app.asar",
-  "sha256": "8f87d3cdee5fe1824968bc5de9ce4d576253d782da9ca63d7e5997922f32a9e3"
+  "version": "3.10.1",
+  "notes": "Clips : suppression et sauvegarde fiabilisées, onglet Wallpapers",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.10.1/app.asar",
+  "sha256": "73827fbaccc793996f079c8c61ecf21803243beaa7af671c5c56b9309d04559c"
 }
