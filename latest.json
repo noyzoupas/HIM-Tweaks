@@ -1,6 +1,6 @@
 {
-  "version": "3.48.1",
-  "notes": "Diagnostic enregistreur, nettoyage des processus orphelins",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.1/app.asar",
-  "sha256": "3ba1839da4f2033c90229f17af9d24c3da9a796eea4f8345acf145fb6b298eca"
+  "version": "3.48.2",
+  "notes": "Correction enregistrement (compatibilité ffmpeg)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.2/app.asar",
+  "sha256": "966858d270100c575e7c2e51ce8f983f094ff559acf7fed0ca96a1543b6c67c8"
 }
