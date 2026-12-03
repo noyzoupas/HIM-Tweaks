@@ -1,6 +1,6 @@
 {
-  "version": "3.13.3",
-  "notes": "Bannière de mise à jour à chaque lancement",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.13.3/app.asar",
-  "sha256": "98772fa787185a97bd351f86866c432635a2acfd7377de048547db5115e58e3d"
+  "version": "3.13.4",
+  "notes": "Profil : bannière Discord de l'utilisateur",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.13.4/app.asar",
+  "sha256": "14ea30a944622b3bf14d665b4b7056f2097122a77dc101d03a4ade2b6b278249"
 }
