@@ -1,6 +1,6 @@
 {
-  "version": "3.64.0",
-  "notes": "Capture de la fenêtre du jeu, fin des notifications répétées",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.64.0/app.asar",
-  "sha256": "d0cf7133fd4e3bcf742d3e36421a179e2e9e595eb7d0c43a0da8d868c2c6f260"
+  "version": "3.65.0",
+  "notes": "Capture Windows désactivée par défaut (bordure jaune)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.65.0/app.asar",
+  "sha256": "c7dcf3d1f02b73f4c0b144d99d71f46917aa341372d2636f6357596eaeb66cdc"
 }
