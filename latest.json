@@ -1,6 +1,6 @@
 {
-  "version": "3.52.4",
-  "notes": "Enregistrement avec écran retourné",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.52.4/app.asar",
-  "sha256": "5443b46b64558829d4e610b73df25a02ef0856aad80f4b0afcddbdf81bb31cb0"
+  "version": "3.53.0",
+  "notes": "Plus de confirmation administrateur à chaque lancement",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.53.0/app.asar",
+  "sha256": "9d7e79276f61062f61dd86cc6e236f33fbfb8e98150e57ac57b0df236460161d"
 }
