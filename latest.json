@@ -1,6 +1,6 @@
 {
-  "version": "3.36.0",
-  "notes": "Onglet Admin réservé au rôle admin",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.36.0/app.asar",
-  "sha256": "ec5af84d545cfd3f5d9b06a313fd32fb26437703266cb8ee245e7748f5e4c7e3"
+  "version": "3.37.0",
+  "notes": "Avis liés aux comptes Discord, 1 par utilisateur",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.37.0/app.asar",
+  "sha256": "379279f378549a6ab1a5d123807ac1bfd8c04c89e2d3235a2e6077306e82e4e8"
 }
