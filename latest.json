@@ -1,6 +1,6 @@
 {
-  "version": "3.73.0",
-  "notes": "Correctif qualité clips (changement de préréglage appliqué), 9 nouveaux fonds d'écran",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.73.0/app.asar",
-  "sha256": "19a123064819cf40b153dd4373d38db2dc249016fc6c4d2a8370df8b1842199a"
+  "version": "3.74.0",
+  "notes": "Photos upscalées en IA, sélection multiple des apps à fermer, démarrage Windows plus fiable + programmes sensibles protégés + fermer la tâche",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.74.0/app.asar",
+  "sha256": "fb55b4d932cfe10758dba72e4bc2af17a9883c0c0430fea69990deded22a0b88"
 }
