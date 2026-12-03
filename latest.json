@@ -1,6 +1,6 @@
 {
-  "version": "3.18.0",
-  "notes": "Nouvelle page de connexion, mise à jour proposée dès le chargement",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.18.0/app.asar",
-  "sha256": "bea27eb1021ef89ca4591969ee09b5fd5facbcd3b32fd0437d7d3300b3084b92"
+  "version": "3.18.1",
+  "notes": "La connexion Discord se fait dans une fenêtre qui se ferme toute seule",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.18.1/app.asar",
+  "sha256": "94bcd9573dacaef7d7ea8909ed1b84a8962b89cfb6ce166c17a2ef8b069fbadb"
 }
