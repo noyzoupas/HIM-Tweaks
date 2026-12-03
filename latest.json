@@ -1,6 +1,6 @@
 {
-  "version": "3.59.1",
-  "notes": "Correction du choix de l'écran pour les wallpapers",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.59.1/app.asar",
-  "sha256": "904b8d184e52b0cbb37e651be86171eacc626886b5abcbe66f71ac93f287b506"
+  "version": "3.59.2",
+  "notes": "Correction du cadre des boutons de la page Impact",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.59.2/app.asar",
+  "sha256": "a3cb7483e28671337c55d811027a22b0a024315e73e47146df2ac17a83ba8ce6"
 }
