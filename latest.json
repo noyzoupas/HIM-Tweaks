@@ -1,6 +1,6 @@
 {
-  "version": "3.13.4",
-  "notes": "Profil : bannière Discord de l'utilisateur",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.13.4/app.asar",
-  "sha256": "14ea30a944622b3bf14d665b4b7056f2097122a77dc101d03a4ade2b6b278249"
+  "version": "3.14.0",
+  "notes": "Nouvelle interface épurée noir et blanc",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.14.0/app.asar",
+  "sha256": "b7e5dd02d37a3bdfabf7f3063044cc7a6d81e0a19de24327d7aaca8a7f1504c1"
 }
