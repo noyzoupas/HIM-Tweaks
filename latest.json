@@ -1,6 +1,6 @@
 {
-  "version": "3.44.0",
-  "notes": "Notifications claires avec le logo",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.44.0/app.asar",
-  "sha256": "5b83db2bbd992ac2c06e24567bbbf061f19b250d5e00c79ef75429ce58efd40e"
+  "version": "3.45.0",
+  "notes": "Partage de clips : hébergement HIM Tweaks",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.45.0/app.asar",
+  "sha256": "c79e3a7ca22cc6f09440d2c3675445ce0d1eff0f10a0e3b090ed5dfa100f2fca"
 }
