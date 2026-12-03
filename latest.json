@@ -1,6 +1,6 @@
 {
-  "version": "3.16.0",
-  "notes": "Page Clips refaite : miniatures, favoris, recherche, qualité en préréglages, H.265, résolution, micro + son du PC, notification en jeu, nettoyage automatique",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.16.0/app.asar",
-  "sha256": "d181cd4c04f49ab27e9f9ab63ecfc11c9f84b61cbb2019a58500f7bd5f7c4c9f"
+  "version": "3.16.1",
+  "notes": "Page Couleurs d'origine restaurée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.16.1/app.asar",
+  "sha256": "5c85943d5d17b4e6f7c088c6471e73d98d5271e9b8d902c6bba7e8fc9a1916e9"
 }
