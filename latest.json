@@ -1,6 +1,6 @@
 {
-  "version": "3.56.0",
-  "notes": "Opacité réglable, FiveM sans droits admin, enregistrement plus léger",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.56.0/app.asar",
-  "sha256": "17bf94b9d46cf185f30aaad35b72b2eb819411e3aaf562d671ad1aa138ba9bb3"
+  "version": "3.56.1",
+  "notes": "Correction du menu de serveur et des coins du panneau score",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.56.1/app.asar",
+  "sha256": "eb1b9f47482f79a274dd454cf10299a45aa8d1070f3a27ffe639914c19b7f346"
 }
