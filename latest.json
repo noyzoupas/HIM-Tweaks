@@ -1,6 +1,6 @@
 {
-  "version": "3.33.0",
-  "notes": "Optimisation : chargement paresseux des fonds, moins d'effets",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.33.0/app.asar",
-  "sha256": "025e71906fda61742fa306b08d0cf75acdcdd26ec3f8fbb75540c9b4eea82615"
+  "version": "3.34.0",
+  "notes": "Clips : enregistrement toujours actif",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.34.0/app.asar",
+  "sha256": "3bd484bb1d1aea32e094d42c0cf0186c0c809f93d142df1506e79dc2247c06ca"
 }
