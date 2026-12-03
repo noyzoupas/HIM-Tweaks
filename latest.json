@@ -1,6 +1,6 @@
 {
-  "version": "3.26.0",
-  "notes": "Fonds d'écran 4K HIM Tweaks",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.26.0/app.asar",
-  "sha256": "6ba996159e0ca3b13d9ad91ad1e8ffc011de04e335fadc891455683cf8ccc204"
+  "version": "3.27.0",
+  "notes": "Clips partagés toujours lisibles (H.264), visionneuse avec lien Discord",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.27.0/app.asar",
+  "sha256": "575d74cae4aa998e1de8ed0634f54949be8136d46c152469e6a6ff43a6cd5376"
 }
