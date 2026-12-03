@@ -1,6 +1,6 @@
 {
-  "version": "3.27.2",
-  "notes": "Hébergeurs de clips corrigés (lecture dans la visionneuse)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.27.2/app.asar",
-  "sha256": "ef506410e68e6af366fefe1b2603c96aee7cd6da76bc9d215ec4a327c1e1b803"
+  "version": "3.28.0",
+  "notes": "28 fonds d'écran classés par catégorie",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.28.0/app.asar",
+  "sha256": "a7f89cb34b5896b1675836b6357390f54d207695eaf80f5a65fbf8aab76e9ad2"
 }
