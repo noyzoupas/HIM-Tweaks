@@ -1,6 +1,6 @@
 {
-  "version": "3.48.2",
-  "notes": "Correction enregistrement (compatibilité ffmpeg)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.2/app.asar",
-  "sha256": "966858d270100c575e7c2e51ce8f983f094ff559acf7fed0ca96a1543b6c67c8"
+  "version": "3.48.3",
+  "notes": "Correction onglet Clavier, suppression rapide de clips",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.3/app.asar",
+  "sha256": "c65d7b8a541987f48274dd7cee2aea520b6bf7641a5ed460350fab15c8982f24"
 }
