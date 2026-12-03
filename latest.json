@@ -1,6 +1,6 @@
 {
-  "version": "3.12.2",
-  "notes": "Démarrage : les applis désactivées ne se réactivent plus",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.12.2/app.asar",
-  "sha256": "9cbb35a4ca48c9cbd8dcf8d5adc738e51623c4799d8bb14f1db53d4c419df354"
+  "version": "3.12.3",
+  "notes": "Profil : bannière corrigée",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.12.3/app.asar",
+  "sha256": "bd444b7ca6d3e632e4c18512f7f5e1eab7f7953b22e2862c6c1857e0137f93a7"
 }
