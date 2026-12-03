@@ -1,6 +1,6 @@
 {
-  "version": "3.20.0",
-  "notes": "Nouvelle barre du haut, relief au survol des cases, app plus légère",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.20.0/app.asar",
-  "sha256": "a1a1c2665ca2e9f67890f3955a41c03816475af1355a04c7c3a94ca11292d2e6"
+  "version": "3.21.0",
+  "notes": "Lien de clip plus fiable (plusieurs hébergeurs), pages Ping et Souris refaites",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.21.0/app.asar",
+  "sha256": "00a3b67984f0a73176f916f487e9b892ad6b1edefdeeab5b9cfd80770a4f2a7a"
 }
