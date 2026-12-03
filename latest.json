@@ -1,6 +1,6 @@
 {
-  "version": "3.53.3",
-  "notes": "Raccourci de la barre des tâches sans confirmation administrateur",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.53.3/app.asar",
-  "sha256": "07212e6e13ec46cca5eff92b05eebe03056272378ba01ecc55bcf41879467d0b"
+  "version": "3.54.0",
+  "notes": "Poster manuellement un avis sur Discord (modération)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.54.0/app.asar",
+  "sha256": "be9190a9d0e631dd44f39dd45691c48e4e9931ced47d9bf9db38b343eacb2ab9"
 }
