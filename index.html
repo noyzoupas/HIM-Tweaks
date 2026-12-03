@@ -20,7 +20,7 @@ small{color:#7c7e8a}
 <script>
 (function(){
 var raw=decodeURIComponent((location.hash||'').slice(1)||new URLSearchParams(location.search).get('v')||'');
-var ok=false,u=null;try{u=new URL(raw);ok=u.protocol==='https:'&&/(^|\.)(catbox\.moe|uguu\.se|tmpfiles\.org|0x0\.st)$/i.test(u.hostname)&&/\.mp4$/i.test(u.pathname)}catch(e){}
+var ok=false,u=null;try{u=new URL(raw);ok=u.protocol==='https:'&&/(^|\.)(catbox\.moe|uguu\.se|tmpfiles\.org|0x0\.st)$|^him-api\.super-poetry-7957\.workers\.dev$/i.test(u.hostname)&&/\.mp4$/i.test(u.pathname)}catch(e){}
 var v=document.getElementById('v');
 if(!ok){document.getElementById('box').outerHTML='<div class="err">Lien de clip invalide ou expiré.</div>';document.getElementById('bar').remove();return}
 v.src=u.href;document.getElementById('dl').href=u.href;
