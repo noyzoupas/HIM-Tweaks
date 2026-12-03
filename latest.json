@@ -1,6 +1,6 @@
 {
-  "version": "3.18.1",
-  "notes": "La connexion Discord se fait dans une fenêtre qui se ferme toute seule",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.18.1/app.asar",
-  "sha256": "94bcd9573dacaef7d7ea8909ed1b84a8962b89cfb6ce166c17a2ef8b069fbadb"
+  "version": "3.19.0",
+  "notes": "Envoi de clips sur Discord depuis l'éditeur",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.19.0/app.asar",
+  "sha256": "317705d383952cb37d9d2b4ec9aa5be0720830eaa1697d8bbd5f38644d97264f"
 }
