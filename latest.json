@@ -1,6 +1,6 @@
 {
-  "version": "3.62.0",
-  "notes": "Capture ultra-fluide des clips (échantillonnage x2 avec retour automatique)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.62.0/app.asar",
-  "sha256": "88fdaa2b506d24c732de5f3dc53d9e913c07275f149d9b8d623d9b584e8119aa"
+  "version": "3.63.0",
+  "notes": "Capture Windows (Graphics Capture) pour des clips plus fluides, avec retour automatique",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.63.0/app.asar",
+  "sha256": "7cc3626ed1460320deb32e08ed826eb11cfbb16c0340284be4725cfb278a9a69"
 }
