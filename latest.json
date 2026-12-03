@@ -1,6 +1,6 @@
 {
-  "version": "3.25.1",
-  "notes": "Diagnostic de la visionneuse de clips",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.25.1/app.asar",
-  "sha256": "bff2214a4a988cf9709e902ba712962057864e19bba7678703acea0fbf3a292c"
+  "version": "3.26.0",
+  "notes": "Fonds d'écran 4K HIM Tweaks",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.26.0/app.asar",
+  "sha256": "6ba996159e0ca3b13d9ad91ad1e8ffc011de04e335fadc891455683cf8ccc204"
 }
