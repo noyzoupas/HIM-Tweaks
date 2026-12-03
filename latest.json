@@ -1,6 +1,6 @@
 {
-  "version": "3.59.0",
-  "notes": "Thèmes en dégradé personnalisable sur toute l'interface, choix de l'écran pour les wallpapers",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.59.0/app.asar",
-  "sha256": "b059b38c019d76b5cdd7a3dfc97a885bb70458f9f7eb8623cfa6c675b6d86876"
+  "version": "3.59.1",
+  "notes": "Correction du choix de l'écran pour les wallpapers",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.59.1/app.asar",
+  "sha256": "904b8d184e52b0cbb37e651be86171eacc626886b5abcbe66f71ac93f287b506"
 }
