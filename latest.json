@@ -1,6 +1,6 @@
 {
-  "version": "3.56.3",
-  "notes": "Clips plus fluides en jeu (priorité de l'enregistrement rétablie)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.56.3/app.asar",
-  "sha256": "6c778f206884f05a8073d398d567002f995aefc231d1f6cce116db05c77680c7"
+  "version": "3.56.4",
+  "notes": "ROB RUN se lance correctement depuis l'accueil",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.56.4/app.asar",
+  "sha256": "c8014c5ad6862eea6920f8576a855f7daa8a97ea99fad2c1b9e6038d4887488f"
 }
