@@ -1,6 +1,6 @@
 {
-  "version": "3.52.3",
-  "notes": "Enregistrement d'écran : diagnostic et sécurités",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.52.3/app.asar",
-  "sha256": "75048c1ef535ef348f10f6dddbdd06fbb5292541ae31b1c52f241422402ca289"
+  "version": "3.52.4",
+  "notes": "Enregistrement avec écran retourné",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.52.4/app.asar",
+  "sha256": "5443b46b64558829d4e610b73df25a02ef0856aad80f4b0afcddbdf81bb31cb0"
 }
