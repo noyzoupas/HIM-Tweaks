@@ -1,6 +1,6 @@
 {
-  "version": "3.65.0",
-  "notes": "Capture Windows désactivée par défaut (bordure jaune)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.65.0/app.asar",
-  "sha256": "c7dcf3d1f02b73f4c0b144d99d71f46917aa341372d2636f6357596eaeb66cdc"
+  "version": "3.66.0",
+  "notes": "Fonds d'écran : taille exacte de l'écran, sans perte",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.66.0/app.asar",
+  "sha256": "780972bf163dc0442a04506e339eb7b774e5813959a5388c83701ebc10a726c0"
 }
