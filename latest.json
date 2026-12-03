@@ -1,6 +1,6 @@
 {
-  "version": "3.48.6",
-  "notes": "Option mode de capture (fenêtres noires)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.6/app.asar",
-  "sha256": "8133db915b885b8ecb3c0ab1bf1741d878c64d5e8fe16c81fd266941449bf211"
+  "version": "3.48.7",
+  "notes": "Sélection multiple des clips, bouton Enregistrer",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.48.7/app.asar",
+  "sha256": "1574530a8aa9ee7ac4a73df75834f9cb15c0118933d7bc51eb926566e53cc211"
 }
