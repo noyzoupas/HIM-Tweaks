@@ -1,6 +1,6 @@
 {
-  "version": "3.80.0",
-  "notes": "Nouveau viseur : Chevrons",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.80.0/app.asar",
-  "sha256": "4c482db37c1c7bb4b2dce7a97cfa0890db1de2b646114d09ca683af64ef62809"
+  "version": "3.81.0",
+  "notes": "Suppression de tous les fonds d'écran de la catégorie Photo",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.81.0/app.asar",
+  "sha256": "54dbe7f8e86250beba1b451cd74ab37be01a9480961ceb20c8aafa4e96f8ce33"
 }
