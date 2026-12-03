@@ -1,6 +1,6 @@
 {
-  "version": "3.12.3",
-  "notes": "Profil : bannière corrigée",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.12.3/app.asar",
-  "sha256": "bd444b7ca6d3e632e4c18512f7f5e1eab7f7953b22e2862c6c1857e0137f93a7"
+  "version": "3.13.1",
+  "notes": "Version de test des mises à jour",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.13.1/app.asar",
+  "sha256": "4b854bf2e4c81d7e6901734cada2e4671c6805e6845a18c798742e535348677e"
 }
