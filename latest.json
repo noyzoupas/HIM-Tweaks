@@ -1,6 +1,6 @@
 {
-  "version": "3.67.0",
-  "notes": "Outil : historique de protection Windows",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.67.0/app.asar",
-  "sha256": "18dd1c3c02199dcf3d381ef76cf74a7a9d743630be90975604c5850649284cb9"
+  "version": "3.68.0",
+  "notes": "Fonds d'écran : mode Ajuster sans recadrage, note overlay/plein écran exclusif",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.68.0/app.asar",
+  "sha256": "3bf9b774308d091dc113435d7e5d8a47cd0a5e0e41070d3f7b5888ca0daf6f64"
 }
