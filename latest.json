@@ -1,6 +1,6 @@
 {
-  "version": "3.74.0",
-  "notes": "Photos upscalées en IA, sélection multiple des apps à fermer, démarrage Windows plus fiable + programmes sensibles protégés + fermer la tâche",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.74.0/app.asar",
-  "sha256": "fb55b4d932cfe10758dba72e4bc2af17a9883c0c0430fea69990deded22a0b88"
+  "version": "3.75.0",
+  "notes": "Bouton Tout activer dans Réglages",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.75.0/app.asar",
+  "sha256": "d176fa51fe00440a5251918388e802185c591fdfac0008efdbbac5057e6ef9ae"
 }
