@@ -1,6 +1,6 @@
 {
-  "version": "3.22.0",
-  "notes": "Clavier visuel, lien de clip avec visionneuse",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.22.0/app.asar",
-  "sha256": "9900a1cee76f56aacc4af1f0065839f700db80780ea58787e1eb3d980f6266cc"
+  "version": "3.23.0",
+  "notes": "Score du PC, réglages carte réseau, overlays, cœurs physiques",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.23.0/app.asar",
+  "sha256": "b7d82710145a2755266a7eac866e93af92202c8f75afc745a19bd2aec4359c79"
 }
