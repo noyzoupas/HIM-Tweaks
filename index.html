@@ -1,0 +1,29 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clip · HIM Tweaks</title><meta name="robots" content="noindex">
+<meta property="og:title" content="Clip HIM Tweaks"><meta property="og:description" content="Regarde ce clip"><meta name="theme-color" content="#0b0b0e">
+<style>
+*{box-sizing:border-box;margin:0}html,body{height:100%}body{background:radial-gradient(1200px 600px at 50% -10%,#1b1b22,#08080a);color:#f2f3f7;font-family:Inter,system-ui,Segoe UI,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px}
+.top{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:2.5px;font-size:13px}.top span{color:#8b8d99;font-weight:700}
+.top i{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 12px #fff}
+.box{width:min(1100px,96vw);border-radius:18px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.14);box-shadow:0 40px 80px -30px #000,inset 0 1px 0 rgba(255,255,255,.1)}
+video{display:block;width:100%;max-height:78vh;background:#000}
+.bar{display:flex;gap:10px;align-items:center}.bar a,.bar button{font:inherit;font-weight:700;font-size:13px;color:#0b0b0e;background:linear-gradient(180deg,#f7f8fb,#a8acb9);border:0;border-radius:10px;padding:10px 18px;text-decoration:none;cursor:pointer}
+.bar button{color:#f2f3f7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.err{color:#ff8c8c;font-size:14px;text-align:center;max-width:520px;line-height:1.5}
+small{color:#7c7e8a}
+</style></head><body>
+<div class="top"><i></i>HIM <span>TWEAKS</span></div>
+<div class="box" id="box"><video id="v" controls autoplay playsinline preload="auto"></video></div>
+<div class="bar" id="bar"><a id="dl" download>Télécharger</a><button id="cp">Copier le lien</button></div>
+<small>Clip partagé avec HIM Tweaks</small>
+<script>
+(function(){
+var raw=decodeURIComponent((location.hash||'').slice(1)||new URLSearchParams(location.search).get('v')||'');
+var ok=false,u=null;try{u=new URL(raw);ok=u.protocol==='https:'&&/(^|\.)(catbox\.moe|uguu\.se|tmpfiles\.org|0x0\.st)$/i.test(u.hostname)&&/\.mp4$/i.test(u.pathname)}catch(e){}
+var v=document.getElementById('v');
+if(!ok){document.getElementById('box').outerHTML='<div class="err">Lien de clip invalide ou expiré.</div>';document.getElementById('bar').remove();return}
+v.src=u.href;document.getElementById('dl').href=u.href;
+v.addEventListener('error',function(){document.getElementById('box').outerHTML='<div class="err">Ce clip n\'est plus disponible (il a expiré).</div>';document.getElementById('bar').remove()});
+document.getElementById('cp').onclick=function(){navigator.clipboard.writeText(location.href).then(function(){document.getElementById('cp').textContent='Copié !'})};
+})();
+</script></body></html>
