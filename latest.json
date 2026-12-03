@@ -1,6 +1,6 @@
 {
-  "version": "3.69.0",
-  "notes": "Qualité NVENC améliorée (multipass, temporal-aq, lookahead)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.69.0/app.asar",
-  "sha256": "d6c73f57ec85b35ca47f531ed0eee0a5ff23b523acab93212b51d4394222f163"
+  "version": "3.70.0",
+  "notes": "Historique de protection : vide aussi le journal d'événements",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.70.0/app.asar",
+  "sha256": "6cedf26aec1b71b4f26bb59f3ed21936491fc93024b961a5a7519d53d9e50c1a"
 }
