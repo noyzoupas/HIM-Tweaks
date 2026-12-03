@@ -1,6 +1,6 @@
 {
-  "version": "3.60.2",
-  "notes": "Fond d'écran par écran corrigé, modération des avis et menus déroulants corrigés",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.60.2/app.asar",
-  "sha256": "1dcb4fedc78ed2b53f08a92ebb3ea35510d27913c06955e621928721cbc8d662"
+  "version": "3.60.3",
+  "notes": "Steam et Roblox sont fermés puis relancés proprement avant le lancement du jeu",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.60.3/app.asar",
+  "sha256": "b1c565f0f51e73e5a20a61f7aad0373baa2371de8bf7156fde8b535b79521d19"
 }
