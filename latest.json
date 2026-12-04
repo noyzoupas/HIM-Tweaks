@@ -1,6 +1,6 @@
 {
-  "version": "3.87.22",
-  "notes": "v3.87.22 : détecteur de bridage CPU/GPU (alerte quand le CPU ou le GPU tourne à fond mais reste bridé par la chaleur ou la conso) ; récap de session en fin de partie (FPS moyen, CPU, GPU, nombre de clips) visible dans l'historique et en notification.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.22/app.asar",
-  "sha256": "77166e3f77214dde0878a36883de270e669cd3e9c2c1971ccfada69648c285e2"
+  "version": "3.87.23",
+  "notes": "v3.87.23 : indicateur réseau avancé dans l'overlay (jitter + perte de paquets), mini graphique FPS avec min/max, nom du serveur FiveM marqué automatiquement sur les clips (visible dans la liste et au survol), et fond animé coupé automatiquement quand l'écran est verrouillé (économie GPU).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.23/app.asar",
+  "sha256": "8d33c48e0b3279b0485871f70453541947cd51e4eba3c61f6668c1ab028a1739"
 }
