@@ -1,6 +1,6 @@
 {
-  "version": "3.87.8",
-  "notes": "ajout : suppression des applications Windows inutiles (Solitaire, Xbox, Skype, King, 3D Builder, etc.) depuis Optimisations > Système",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.8/app.asar",
-  "sha256": "e8b02a78fb4d858be5a53d8f34362c57dbb1b76c811c7a1f12c3f90b02420164"
+  "version": "3.87.9",
+  "notes": "fix : ROB RUN se fermait avec Steam car Steam etait ferme trop vite apres le lancement (ajout d'un delai de stabilisation avant fermeture de Steam)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.9/app.asar",
+  "sha256": "a85fa365fd7555777b852f0eddb71adcbcd7b01de7f2849ddcfbfb686a268953"
 }
