@@ -1,6 +1,6 @@
 {
-  "version": "3.87.23",
-  "notes": "v3.87.23 : indicateur réseau avancé dans l'overlay (jitter + perte de paquets), mini graphique FPS avec min/max, nom du serveur FiveM marqué automatiquement sur les clips (visible dans la liste et au survol), et fond animé coupé automatiquement quand l'écran est verrouillé (économie GPU).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.23/app.asar",
-  "sha256": "8d33c48e0b3279b0485871f70453541947cd51e4eba3c61f6668c1ab028a1739"
+  "version": "3.87.24",
+  "notes": "v3.87.24 : quand un clip ou un enregistrement est long/lourd à assembler, une carte grisée avec un rond qui tourne apparaît tout de suite dans l'onglet Clips le temps que ça se prépare, au lieu de rien afficher.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.24/app.asar",
+  "sha256": "acc7c0ac2b536a775f90983c6f9ee240ad8a0705c7a0ff32785cc0007d30e30d"
 }
