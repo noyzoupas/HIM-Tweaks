@@ -1,6 +1,6 @@
 {
-  "version": "3.87.5",
-  "notes": "fix : l'overlay GPU (util, VRAM, temperature...) ne marchait que sur carte NVIDIA (nvidia-smi) et disparaissait silencieusement chez les autres ; ajout d'un repli universel (compteurs Windows) pour utilisation GPU + VRAM sur toute carte, et affichage -- au lieu de disparaitre quand une info n'est pas dispo",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.5/app.asar",
-  "sha256": "8aa307e935d87ba43222b2deb5168ce018d5434583a8c7e9e77150187f213861"
+  "version": "3.87.6",
+  "notes": "fix : bouton pour redemarrer l'app si un reglage de clip semble ne pas s'appliquer / ajout des reglages utilises affiches quand on ouvre un clip (resolution, fps, bitrate, codec, audio, micro) / ajout du plein ecran pour la lecture des clips (bouton ou touche F)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.6/app.asar",
+  "sha256": "e33fd726c426579c62c1104c88b0aee088c27b95b58d44fdc703b51d2a74d431"
 }
