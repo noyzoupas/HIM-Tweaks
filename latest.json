@@ -1,6 +1,6 @@
 {
-  "version": "3.87.10",
-  "notes": "fix : Spotify n'est plus dans la liste des applis supprimees automatiquement / securite : revalidation du role Discord en direct a chaque lancement de boost + verif toutes les 5 min (au lieu de 20) + a chaque retour sur la fenetre",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.10/app.asar",
-  "sha256": "9da1d9ac71982aade9c81125816d8a20d785d79886dcfdbe8935c603ff32bb1d"
+  "version": "3.87.11",
+  "notes": "fix : la suppression de Game Bar / Outil Capture d'ecran ne touchait que le profil courant et pouvait revenir ; ca enleve maintenant le paquet pour tous les profils + empeche sa reinstallation automatique par Windows",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.11/app.asar",
+  "sha256": "97bd064b0b4afe139fb62548c7bd382fcbbb821769d2c7c3f2eb3fd41efa26fe"
 }
