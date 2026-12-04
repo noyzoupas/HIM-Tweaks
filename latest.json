@@ -1,6 +1,6 @@
 {
-  "version": "3.84.0",
-  "notes": "**Nouvelle mise en page** pour l'écran Nouveautés\n• Les titres de section sont maintenant **en gras**\n• Les puces sont mieux espacées et plus lisibles",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.84.0/app.asar",
-  "sha256": "09495d6fee916afbb79090d11cd289a70497f784cbe706ecf6f7481df638c36f"
+  "version": "3.87.2",
+  "notes": "v3.87.2 : detection automatique des saccades pendant l'enregistrement de clips (bascule methode si images perdues)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.2/app.asar",
+  "sha256": "ce6e2633439e259934c0d4346c4b1f604e2517d7a485ca6a1c4776311791f157"
 }
