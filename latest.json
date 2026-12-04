@@ -1,6 +1,6 @@
 {
-  "version": "3.87.19",
-  "notes": "v3.87.19 : optimisation mémoire supplémentaire (tas JS encore réduit, processus audio et de réserve Chromium désactivés).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.19/app.asar",
-  "sha256": "d71ad7db4fea3e3f7fe8cad2f4ee6598ec505911fac1b954b4468f59ed1082fa"
+  "version": "3.87.20",
+  "notes": "v3.87.20 : correction de « Ne pas enregistrer Discord » (le petit outil qui exclut Discord du son capturé n'avait jamais été redéployé avec son vrai correctif, donc ça n'excluait rien en pratique) ; réduction de bruit du micro renforcée (coupe aussi le ronflement grave et s'adapte en continu au bruit de fond, au lieu d'un seuil fixe).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.20/app.asar",
+  "sha256": "7e4d8c84b92cb5027fd20b60f4588089649aec9bb22924d0ed72df978f1dba0b"
 }
