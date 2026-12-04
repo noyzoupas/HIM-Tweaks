@@ -1,6 +1,6 @@
 {
-  "version": "3.87.13",
-  "notes": "fix : acces admin (page Admin) reconnait maintenant aussi un ID Discord fixe en plus du role, au cas ou le role ne matche plus",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.13/app.asar",
-  "sha256": "71c40eedc24bb63ca68bf7da4660a12093c8c155fc6f436ae352ed6561d687da"
+  "version": "3.87.14",
+  "notes": "ajout : reduction de bruit du micro (comme Discord), option Clavier seul sur les macros (la souris reste libre) / fix : exclusion audio Discord etait inversee (elle ne captait QUE Discord au lieu de l'exclure) / fix : les raccourcis clavier (macros, etc.) passent maintenant par un vrai crochet bas niveau pour marcher meme avec un jeu au premier plan",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.14/app.asar",
+  "sha256": "ce73165dc9afa44675a45b253201f008705f1d8d3319a8216ec3307b784010ec"
 }
