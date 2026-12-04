@@ -1,6 +1,6 @@
 {
-  "version": "3.87.20",
-  "notes": "v3.87.20 : correction de « Ne pas enregistrer Discord » (le petit outil qui exclut Discord du son capturé n'avait jamais été redéployé avec son vrai correctif, donc ça n'excluait rien en pratique) ; réduction de bruit du micro renforcée (coupe aussi le ronflement grave et s'adapte en continu au bruit de fond, au lieu d'un seuil fixe).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.20/app.asar",
-  "sha256": "7e4d8c84b92cb5027fd20b60f4588089649aec9bb22924d0ed72df978f1dba0b"
+  "version": "3.87.21",
+  "notes": "v3.87.21 : lancement au démarrage de Windows corrigé (fini le flash de fenêtre/console déroutant, l'invite d'élévation en double) ; détection portable/fixe + carte graphique affichée dans le diagnostic, certaines optimisations s'adaptent déjà à ta config (Wi-Fi épargné par « jamais en veille » sur portable) ; ajout d'un limiteur de FPS (page Overlay) qui prépare la commande FiveM à coller en jeu.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.21/app.asar",
+  "sha256": "4dbd9ccd8ca4c6639a4e448070121d1a3e7ea8e5ca35d983a641cd95eeb4e3e1"
 }
