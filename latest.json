@@ -1,6 +1,6 @@
 {
-  "version": "3.87.12",
-  "notes": "fix : une simple coupure reseau / limite temporaire de l'API Discord pouvait couper l'acces sans le signaler, laissant l'app dans un etat incoherent (profil affiche comme connecte mais actions bloquees) ; maintenant ca garde l'acces 72h dans ce cas comme une vraie coupure, et le profil se marque visuellement si la connexion doit etre revalidee",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.12/app.asar",
-  "sha256": "f306e77b961a917298459e08263ff7be6398022507e79d6f29ed4c4729992fec"
+  "version": "3.87.13",
+  "notes": "fix : acces admin (page Admin) reconnait maintenant aussi un ID Discord fixe en plus du role, au cas ou le role ne matche plus",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.13/app.asar",
+  "sha256": "71c40eedc24bb63ca68bf7da4660a12093c8c155fc6f436ae352ed6561d687da"
 }
