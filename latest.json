@@ -1,6 +1,6 @@
 {
-  "version": "3.87.3",
-  "notes": "fix : les reglages audio des clips (couper Discord, micro, peripherique son) ne prenaient effet qu'au redemarrage de l'enregistreur ; redemarre maintenant tout de suite quand tu changes ces reglages",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.3/app.asar",
-  "sha256": "92b5ff630fad7c8059d057142f32bf7815000c740172554f726d928c6fdbe520"
+  "version": "3.87.4",
+  "notes": "fix : bug CSS boutons mise a jour qui debordaient de la carte / ajout d'une option pour desactiver Game Bar (Win+G) et l'outil de capture Windows (Win+Maj+S) pour eviter le conflit avec la capture HIM Tweaks",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.4/app.asar",
+  "sha256": "3a5da4bae7459a27cb0571e0f5f3544fb3b0c2eee7636fa2fb122f9365770238"
 }
