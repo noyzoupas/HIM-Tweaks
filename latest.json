@@ -1,6 +1,6 @@
 {
-  "version": "3.87.21",
-  "notes": "v3.87.21 : lancement au démarrage de Windows corrigé (fini le flash de fenêtre/console déroutant, l'invite d'élévation en double) ; détection portable/fixe + carte graphique affichée dans le diagnostic, certaines optimisations s'adaptent déjà à ta config (Wi-Fi épargné par « jamais en veille » sur portable) ; ajout d'un limiteur de FPS (page Overlay) qui prépare la commande FiveM à coller en jeu.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.21/app.asar",
-  "sha256": "4dbd9ccd8ca4c6639a4e448070121d1a3e7ea8e5ca35d983a641cd95eeb4e3e1"
+  "version": "3.87.22",
+  "notes": "v3.87.22 : détecteur de bridage CPU/GPU (alerte quand le CPU ou le GPU tourne à fond mais reste bridé par la chaleur ou la conso) ; récap de session en fin de partie (FPS moyen, CPU, GPU, nombre de clips) visible dans l'historique et en notification.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.22/app.asar",
+  "sha256": "77166e3f77214dde0878a36883de270e669cd3e9c2c1971ccfada69648c285e2"
 }
