@@ -1,6 +1,6 @@
 {
-  "version": "3.83.0",
-  "notes": "Écran Nouveautés au lancement après mise à jour\n• Mises à jour 100% automatiques\n• Nouveau viseur Chevrons\n• Enregistreur plus léger sur PC avec processeur faible\n• Fonds d'écran Photo nettoyés",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.83.0/app.asar",
-  "sha256": "389d612c85c75beca4ecbfc80c20411b3fec8af5330690991406c261464bb158"
+  "version": "3.84.0",
+  "notes": "**Nouvelle mise en page** pour l'écran Nouveautés\n• Les titres de section sont maintenant **en gras**\n• Les puces sont mieux espacées et plus lisibles",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.84.0/app.asar",
+  "sha256": "09495d6fee916afbb79090d11cd289a70497f784cbe706ecf6f7481df638c36f"
 }
