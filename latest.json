@@ -1,6 +1,6 @@
 {
-  "version": "3.87.7",
-  "notes": "fix : FOV Flawless Widescreen est maintenant lance AVANT FiveM (plus apres), ce qui causait le bug au lancement / fix bug CSS qui ecrasait la mise en page des reglages de clips (Qualite en colonne au lieu d'une grille) / ajout : choisir de capturer une seule fenetre au lieu de l'ecran entier / Game Bar et Outil Capture Windows desormais desactives automatiquement par defaut sur toutes les installations",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.7/app.asar",
-  "sha256": "60e621322446641947a1ce5e54735bd12cd73983edc371260bc5b8bf1a758f9e"
+  "version": "3.87.8",
+  "notes": "ajout : suppression des applications Windows inutiles (Solitaire, Xbox, Skype, King, 3D Builder, etc.) depuis Optimisations > Système",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.8/app.asar",
+  "sha256": "e8b02a78fb4d858be5a53d8f34362c57dbb1b76c811c7a1f12c3f90b02420164"
 }
