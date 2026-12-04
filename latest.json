@@ -1,6 +1,6 @@
 {
-  "version": "3.87.2",
-  "notes": "v3.87.2 : detection automatique des saccades pendant l'enregistrement de clips (bascule methode si images perdues)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.2/app.asar",
-  "sha256": "ce6e2633439e259934c0d4346c4b1f604e2517d7a485ca6a1c4776311791f157"
+  "version": "3.87.3",
+  "notes": "fix : les reglages audio des clips (couper Discord, micro, peripherique son) ne prenaient effet qu'au redemarrage de l'enregistreur ; redemarre maintenant tout de suite quand tu changes ces reglages",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.3/app.asar",
+  "sha256": "92b5ff630fad7c8059d057142f32bf7815000c740172554f726d928c6fdbe520"
 }
