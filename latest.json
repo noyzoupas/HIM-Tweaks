@@ -1,6 +1,6 @@
 {
-  "version": "3.87.17",
-  "notes": "v3.87.17 : correction du panneau admin (et de la déconnexion/verrouillage intermittent de l'appli) qui se déclenchait parfois sans vraie raison côté Discord ; le score PC affiché ne redescend plus jamais (il reflète le meilleur résultat mesuré) ; la suppression d'un clip insiste beaucoup plus longtemps si le fichier est momentanément verrouillé par un autre programme.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.17/app.asar",
-  "sha256": "7587ea401b53c94596869cfda34bd49f6a5163b35fa25ba33e66d95bc17306a4"
+  "version": "3.87.18",
+  "notes": "v3.87.18 : vrai correctif du panneau admin qui disparaissait au démarrage / par intermittence (le statut admin n'était pas restauré correctement au lancement) ; allègement mémoire supplémentaire (processus de rendu partagés, tas JS réduit, plusieurs fonctionnalités Chromium inutiles désactivées).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.18/app.asar",
+  "sha256": "f4581a324178f3acbf787595381f0fff7298592eb00f5021607690e5ab57ce08"
 }
