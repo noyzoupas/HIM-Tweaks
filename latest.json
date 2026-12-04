@@ -1,6 +1,6 @@
 {
-  "version": "3.87.16",
-  "notes": "Correctif important : les raccourcis clavier des macros pouvaient se redeclencher tout seuls en boucle a cause des touches rejouees par une macro (SendInput), provoquant des clics/coches tout seuls dans l'appli et parfois sa fermeture. Le crochet clavier bas niveau ignore maintenant les touches injectees par les macros.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.16/app.asar",
-  "sha256": "4e367e6e8117a2d74ec8c89767e2c020086cbde205eb6e7aed6afd1f9f7f9428"
+  "version": "3.87.17",
+  "notes": "v3.87.17 : correction du panneau admin (et de la déconnexion/verrouillage intermittent de l'appli) qui se déclenchait parfois sans vraie raison côté Discord ; le score PC affiché ne redescend plus jamais (il reflète le meilleur résultat mesuré) ; la suppression d'un clip insiste beaucoup plus longtemps si le fichier est momentanément verrouillé par un autre programme.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.17/app.asar",
+  "sha256": "7587ea401b53c94596869cfda34bd49f6a5163b35fa25ba33e66d95bc17306a4"
 }
