@@ -1,6 +1,6 @@
 {
-  "version": "3.81.0",
-  "notes": "Suppression de tous les fonds d'écran de la catégorie Photo",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.81.0/app.asar",
-  "sha256": "54dbe7f8e86250beba1b451cd74ab37be01a9480961ceb20c8aafa4e96f8ce33"
+  "version": "3.82.0",
+  "notes": "Mises à jour automatiques et obligatoires (plus de bouton Plus tard, non désactivable)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.82.0/app.asar",
+  "sha256": "df80bbdb0a4cd8ff8ee258fa68261a0a9766caf8385e58b3555dee4e77f9d027"
 }
