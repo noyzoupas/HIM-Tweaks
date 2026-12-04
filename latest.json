@@ -1,6 +1,6 @@
 {
-  "version": "3.87.11",
-  "notes": "fix : la suppression de Game Bar / Outil Capture d'ecran ne touchait que le profil courant et pouvait revenir ; ca enleve maintenant le paquet pour tous les profils + empeche sa reinstallation automatique par Windows",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.11/app.asar",
-  "sha256": "97bd064b0b4afe139fb62548c7bd382fcbbb821769d2c7c3f2eb3fd41efa26fe"
+  "version": "3.87.12",
+  "notes": "fix : une simple coupure reseau / limite temporaire de l'API Discord pouvait couper l'acces sans le signaler, laissant l'app dans un etat incoherent (profil affiche comme connecte mais actions bloquees) ; maintenant ca garde l'acces 72h dans ce cas comme une vraie coupure, et le profil se marque visuellement si la connexion doit etre revalidee",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.12/app.asar",
+  "sha256": "f306e77b961a917298459e08263ff7be6398022507e79d6f29ed4c4729992fec"
 }
