@@ -1,6 +1,6 @@
 {
-  "version": "3.87.24",
-  "notes": "v3.87.24 : quand un clip ou un enregistrement est long/lourd à assembler, une carte grisée avec un rond qui tourne apparaît tout de suite dans l'onglet Clips le temps que ça se prépare, au lieu de rien afficher.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.24/app.asar",
-  "sha256": "acc7c0ac2b536a775f90983c6f9ee240ad8a0705c7a0ff32785cc0007d30e30d"
+  "version": "3.87.25",
+  "notes": "v3.87.25 : catalogue de fonds animes en ligne (les admins ajoutent des fonds sans mise a jour de l'app), 4 fonds communautaires ajoutes",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.25/app.asar",
+  "sha256": "9f1ca28005a1d2754ce81ba9b8268fc6c8fd4ead2c6ba4910f8a1be8a0075015"
 }
