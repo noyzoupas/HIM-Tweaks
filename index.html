@@ -25,6 +25,31 @@
 <body>
 
 <style>
+  #clipView{display:none;min-height:100vh;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px;text-align:center}
+  #clipView video{width:100%;max-width:720px;border-radius:16px;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  #clipView .cv-actions{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;justify-content:center}
+  #clipView .cv-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;font-weight:700;font-size:13px;text-decoration:none}
+  #clipView .cv-dl{background:var(--grad);color:#111}
+  #clipView .cv-home{border:1px solid var(--border-2);color:var(--muted)}
+  #clipView .cv-err{color:var(--muted);font-size:14px;max-width:420px;margin:0 auto}
+  #clipView .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:2px;font-size:13px;margin-bottom:28px}
+  #clipView .ic{width:30px;height:30px;border-radius:9px;background:var(--metal);border:1px solid var(--border-2);display:grid;place-items:center}
+  #clipView .ic svg{width:16px;height:16px}
+  body.clip-mode #site{display:none}
+  body.clip-mode #clipView{display:flex}
+</style>
+<div id="clipView">
+  <div class="logo"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="1.8"><path d="M4 18 L9 7 L12 13 L15 5 L20 18" stroke-linecap="round" stroke-linejoin="round"/></svg></div>HIM TWEAKS — CLIP</div>
+  <video id="clipVideo" controls autoplay playsinline></video>
+  <p id="clipErr" class="cv-err" style="display:none">Ce lien de clip n'est plus valide (il a peut-être expiré, les hébergeurs gratuits gardent les clips un temps limité) ou n'est pas un lien de clip HIM Tweaks.</p>
+  <div class="cv-actions">
+    <a id="clipDl" class="cv-btn cv-dl" download>Télécharger le clip</a>
+    <a class="cv-btn cv-home" href="./">Voir le site</a>
+  </div>
+</div>
+<div id="site">
+
+<style>
   nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rgba(5,5,6,.6);border-bottom:1px solid var(--border)}
   nav .bar{display:flex;align-items:center;justify-content:space-between;padding:16px 24px}
   nav .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:2px;font-size:13px}
@@ -56,7 +81,7 @@
   .btn-ghost:hover{color:var(--text);border-color:rgba(255,255,255,.35)}
 </style>
 <header class="hero wrap">
-  <span class="ver"><i></i> v3.87.10 — mise à jour automatique incluse</span>
+  <span class="ver"><i></i> v3.87.9 — mise à jour automatique incluse</span>
   <h1>Optimise ton PC pour<br><span>FiveM, Roblox &amp; ROB RUN</span></h1>
   <p>Tweaks système, FPS, enregistrement de clips, macros — tout en un, en Onyx. Gratuit, et toujours à jour tout seul.</p>
   <div class="hero-ctas">
@@ -115,7 +140,7 @@
     </a>
     <div class="alt"><a href="HIM-Tweaks-Setup.zip">Télécharger en .zip à la place</a></div>
     <div class="meta"><span>Windows 10 / 11</span><span>64 bits</span><span>~90 Mo</span></div>
-    <div class="hash">SHA-256 : 0bf98718bf827b526ed44ead261216f3d5dc159e8378bd29662c822b06f36de7</div>
+    <div class="hash">SHA-256 : 61edadb800e14671eb3483ac7596f0ba06a10fd0fcbb85ce75e22f00a83183ef</div>
   </div>
 </section>
 
@@ -151,6 +176,23 @@
   footer{border-top:1px solid var(--border);padding:28px 24px;text-align:center;color:var(--dim);font-size:11.5px}
 </style>
 <footer>HIM Tweaks n'est pas affilié à Microsoft, Valve, Rockstar Games ou Roblox Corporation.</footer>
+
+</div>
+
+<script>
+(function () {
+  var raw = location.hash.slice(1);
+  if (!raw) return;
+  var u = null;
+  try { u = decodeURIComponent(raw); } catch (e) { u = raw; }
+  if (!/^https:\/\/[^\s"']+$/i.test(u)) return;
+  document.body.classList.add('clip-mode');
+  var v = document.getElementById('clipVideo'), err = document.getElementById('clipErr'), dl = document.getElementById('clipDl');
+  dl.href = u;
+  v.src = u;
+  v.addEventListener('error', function () { v.style.display = 'none'; err.style.display = 'block'; });
+})();
+</script>
 
 </body>
 </html>
