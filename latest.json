@@ -1,6 +1,6 @@
 {
-  "version": "3.87.14",
-  "notes": "ajout : reduction de bruit du micro (comme Discord), option Clavier seul sur les macros (la souris reste libre) / fix : exclusion audio Discord etait inversee (elle ne captait QUE Discord au lieu de l'exclure) / fix : les raccourcis clavier (macros, etc.) passent maintenant par un vrai crochet bas niveau pour marcher meme avec un jeu au premier plan",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.14/app.asar",
-  "sha256": "ce73165dc9afa44675a45b253201f008705f1d8d3319a8216ec3307b784010ec"
+  "version": "3.87.15",
+  "notes": "Ajout : miniature + page d'apercu type Medal.tv quand tu partages un clip (titre, miniature, lecteur) au lieu d'un lien brut qui fait peur. Clips conserves 7 jours au lieu de 72h. Fix : le panneau admin pouvait disparaitre si une verification Discord echouait une fois (retente maintenant en continu + garde le dernier statut connu).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.15/app.asar",
+  "sha256": "66528239e0c133f2dde11eeb3b8237af3de1208386cd5f6199a171a0dcfd68f4"
 }
