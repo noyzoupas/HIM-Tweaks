@@ -1,6 +1,6 @@
 {
-  "version": "3.87.6",
-  "notes": "fix : bouton pour redemarrer l'app si un reglage de clip semble ne pas s'appliquer / ajout des reglages utilises affiches quand on ouvre un clip (resolution, fps, bitrate, codec, audio, micro) / ajout du plein ecran pour la lecture des clips (bouton ou touche F)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.6/app.asar",
-  "sha256": "e33fd726c426579c62c1104c88b0aee088c27b95b58d44fdc703b51d2a74d431"
+  "version": "3.87.7",
+  "notes": "fix : FOV Flawless Widescreen est maintenant lance AVANT FiveM (plus apres), ce qui causait le bug au lancement / fix bug CSS qui ecrasait la mise en page des reglages de clips (Qualite en colonne au lieu d'une grille) / ajout : choisir de capturer une seule fenetre au lieu de l'ecran entier / Game Bar et Outil Capture Windows desormais desactives automatiquement par defaut sur toutes les installations",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.7/app.asar",
+  "sha256": "60e621322446641947a1ce5e54735bd12cd73983edc371260bc5b8bf1a758f9e"
 }
