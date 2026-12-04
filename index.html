@@ -41,7 +41,7 @@
 <div id="clipView">
   <div class="logo"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="1.8"><path d="M4 18 L9 7 L12 13 L15 5 L20 18" stroke-linecap="round" stroke-linejoin="round"/></svg></div>HIM TWEAKS — CLIP</div>
   <video id="clipVideo" controls autoplay playsinline></video>
-  <p id="clipErr" class="cv-err" style="display:none">Ce lien de clip n'est plus valide (il a peut-être expiré, les hébergeurs gratuits gardent les clips un temps limité) ou n'est pas un lien de clip HIM Tweaks.</p>
+  <p id="clipErr" class="cv-err" style="display:none">Ce lien de clip n'est plus valide (il a peut-être expiré) ou n'est pas un lien de clip HIM Tweaks.</p>
   <div class="cv-actions">
     <a id="clipDl" class="cv-btn cv-dl" download>Télécharger le clip</a>
     <a class="cv-btn cv-home" href="./">Voir le site</a>
@@ -57,13 +57,13 @@
   nav .logo .ic svg{width:15px;height:15px}
   nav .links{display:flex;gap:28px;font-size:13px;color:var(--muted);font-weight:600}
   nav .links a:hover{color:var(--text)}
-  nav .cta{background:var(--grad);color:#111;font-weight:800;font-size:12.5px;padding:9px 18px;border-radius:99px;text-decoration:none}
+  nav .cta{background:var(--grad);color:#111;font-weight:800;font-size:12.5px;padding:9px 18px;border-radius:99px;text-decoration:none;white-space:nowrap}
   @media (max-width:640px){nav .links{display:none}}
 </style>
 <nav><div class="wrap bar">
   <div class="logo"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="1.8"><path d="M4 18 L9 7 L12 13 L15 5 L20 18" stroke-linecap="round" stroke-linejoin="round"/></svg></div>HIM TWEAKS</div>
-  <div class="links"><a href="#features">Fonctionnalités</a><a href="#download">Télécharger</a><a href="#faq">FAQ</a></div>
-  <a class="cta" href="#download">Télécharger</a>
+  <div class="links"><a href="#telecharger">Télécharger</a><a href="#onglets" data-go="features">Fonctionnalités</a><a href="#onglets" data-go="avis">Avis</a><a href="#onglets" data-go="stats">Statistiques</a></div>
+  <a class="cta" href="#telecharger">Télécharger</a>
 </div></nav>
 
 <style>
@@ -79,58 +79,36 @@
   .btn-primary svg{width:17px;height:17px}
   .btn-ghost{display:flex;align-items:center;padding:15px 22px;border-radius:14px;border:1px solid var(--border-2);color:var(--muted);font-weight:700;font-size:14.5px;text-decoration:none}
   .btn-ghost:hover{color:var(--text);border-color:rgba(255,255,255,.35)}
+  .trust{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:40px;color:var(--muted);font-size:12.5px;font-weight:700}
+  .trust b{color:var(--text);font-size:17px;display:block;font-weight:800}
+  .trust span{display:block;margin-top:2px}
 </style>
 <header class="hero wrap">
-  <span class="ver"><i></i> v3.87.15 — mise à jour automatique incluse</span>
+  <span class="ver"><i></i> v3.87.16 — mise à jour automatique incluse</span>
   <h1>Optimise ton PC pour<br><span>FiveM, Roblox &amp; ROB RUN</span></h1>
   <p>Tweaks système, FPS, enregistrement de clips, macros — tout en un, en Onyx. Gratuit, et toujours à jour tout seul.</p>
   <div class="hero-ctas">
-    <a class="btn-primary" id="dlMain" href="#download">
+    <a class="btn-primary" href="#telecharger">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" stroke-linecap="round" stroke-linejoin="round"/></svg>
       Télécharger pour Windows
     </a>
-    <a class="btn-ghost" href="#features">Voir les fonctionnalités</a>
+    <a class="btn-ghost" href="#onglets" data-go="avis">Voir les avis</a>
   </div>
+  <div class="trust" id="heroTrust"><!-- rempli en JS depuis /public-stats --></div>
 </header>
 
 <style>
-  #features{padding:20px 24px 80px}
-  .f-head{text-align:center;margin-bottom:44px}
-  .f-head h2{margin:0 0 10px;font-size:28px;font-weight:800;letter-spacing:-.5px}
-  .f-head p{margin:0;color:var(--muted);font-size:14.5px}
-  .f-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-  .f-card{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:24px}
-  .f-card .ic{width:40px;height:40px;border-radius:12px;background:var(--panel-2);border:1px solid var(--border-2);display:grid;place-items:center;margin-bottom:16px}
-  .f-card .ic svg{width:20px;height:20px;color:#ddd}
-  .f-card h3{margin:0 0 6px;font-size:15px;font-weight:750}
-  .f-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
-</style>
-<section id="features" class="wrap">
-  <div class="f-head"><h2>Tout ce qu'il faut, rien de superflu</h2><p>Pensé pour les joueurs FiveM, Roblox et ROB RUN</p></div>
-  <div class="f-grid">
-    <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" stroke-linejoin="round"/></svg></div><h3>Optimisation en un clic</h3><p>Libère la RAM, priorise le jeu, coupe le superflu Windows. Profils Léger / Équilibré / Extrême.</p></div>
-    <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><h3>Enregistreur de clips</h3><p>Capture en continu façon Shadowplay, découpe et partage instantanément, fenêtre unique ou écran entier.</p></div>
-    <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6m0 0V4m0 10l-4-4m4 4l4-4M4 20h16" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Superposition FPS</h3><p>FPS, GPU, VRAM, CPU en direct par-dessus ton jeu — compatible NVIDIA, AMD et Intel.</p></div>
-    <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3" stroke-linecap="round"/></svg></div><h3>Lancement intelligent</h3><p>FOV Flawless Widescreen lancé avant le jeu, priorité CPU automatique, session chronométrée.</p></div>
-    <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg></div><h3>Macros &amp; auto-clicker</h3><p>Automatise tes actions répétitives directement depuis l'app.</p></div>
-    <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z" stroke-linejoin="round"/></svg></div><h3>Thème Onyx</h3><p>Interface sobre, fluide, légère — personnalisable (opacité, dégradé, couleurs).</p></div>
-  </div>
-</section>
-
-<style>
-  #download{padding:10px 24px 90px}
+  #telecharger{padding:10px 24px 70px}
   .dl-card{max-width:480px;margin:0 auto;background:var(--panel);border:1px solid var(--border);border-radius:22px;padding:40px 34px;text-align:center}
   .dl-card h2{margin:0 0 10px;font-size:23px;font-weight:800;letter-spacing:-.3px}
   .dl-card .notes{margin:0 0 28px;color:var(--muted);font-size:13px;line-height:1.55}
   .dl-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px;border-radius:14px;background:var(--grad);color:#111;font-weight:800;font-size:15px;text-decoration:none;box-shadow:0 10px 28px rgba(255,255,255,.08);transition:transform .15s,box-shadow .15s}
   .dl-btn:hover{transform:translateY(-1px);box-shadow:0 14px 34px rgba(255,255,255,.14)}
   .dl-btn svg{width:18px;height:18px}
-  .alt{margin-top:14px}
-  .alt a{color:var(--dim);font-size:12px;text-decoration:underline;text-decoration-color:rgba(255,255,255,.2)}
   .meta{display:flex;justify-content:center;gap:18px;margin-top:20px;color:var(--dim);font-size:11.5px}
   .hash{margin-top:10px;color:var(--dim);font-size:10px;font-family:Consolas,monospace;word-break:break-all;opacity:.7}
 </style>
-<section id="download" class="wrap">
+<section id="telecharger" class="wrap">
   <div class="dl-card">
     <h2>Télécharger HIM Tweaks</h2>
     <p class="notes">Télécharge le .exe, double-clique dessus pour lancer HIM Tweaks (pas d'installeur classique pour cette version). L'app se met à jour toute seule ensuite — plus besoin de revenir ici.</p>
@@ -139,13 +117,48 @@
       Télécharger pour Windows
     </a>
     <div class="meta"><span>Windows 10 / 11</span><span>64 bits</span><span>~87 Mo</span></div>
-    <div class="hash">SHA-256 : 45d1c837027e66c5e5312387411e039febad95d5eb5a2aace10b6c0f942ca192</div>
+    <div class="hash">SHA-256 : 16aff5adc6da4db19bd79f4e41d5c3b6936b630eb835521ab5eaf6d40de35b67</div>
   </div>
 </section>
 
 <style>
-  #faq{padding:10px 24px 90px}
-  .faq-wrap{max-width:640px;margin:0 auto}
+  #onglets{padding:10px 24px 90px}
+  .tab-head{text-align:center;margin-bottom:34px}
+  .tab-head h2{margin:0 0 10px;font-size:28px;font-weight:800;letter-spacing:-.5px}
+  .tab-head p{margin:0;color:var(--muted);font-size:14.5px}
+  .tab-bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:36px;border-bottom:1px solid var(--border);padding-bottom:0}
+  .tab-btn{appearance:none;background:none;border:none;color:var(--muted);font:inherit;font-weight:700;font-size:13.5px;padding:12px 18px;cursor:pointer;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+  .tab-btn:hover{color:var(--text)}
+  .tab-btn.active{color:var(--text);border-bottom-color:#ddd}
+  .tab-panel{display:none}
+  .tab-panel.active{display:block}
+
+  .f-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .f-card{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:24px}
+  .f-card .ic{width:40px;height:40px;border-radius:12px;background:var(--panel-2);border:1px solid var(--border-2);display:grid;place-items:center;margin-bottom:16px}
+  .f-card .ic svg{width:20px;height:20px;color:#ddd}
+  .f-card h3{margin:0 0 6px;font-size:15px;font-weight:750}
+  .f-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+
+  .rv-summary{display:flex;align-items:center;gap:18px;justify-content:center;margin-bottom:30px;flex-wrap:wrap}
+  .rv-summary .big{font-size:40px;font-weight:800}
+  .rv-summary .stars{color:#f3c74a;font-size:16px;letter-spacing:2px}
+  .rv-summary .n{color:var(--muted);font-size:13px}
+  .rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .rv-card{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:18px}
+  .rv-card .h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .rv-card img{width:32px;height:32px;border-radius:50%;background:var(--panel-2)}
+  .rv-card .who{font-weight:700;font-size:13px}
+  .rv-card .stars{color:#f3c74a;font-size:12px;letter-spacing:1.5px}
+  .rv-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+  .rv-empty,.st-empty{text-align:center;color:var(--muted);font-size:13.5px;padding:30px 0}
+
+  .st-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+  .st-card{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:26px 20px;text-align:center}
+  .st-card b{display:block;font-size:30px;font-weight:800;letter-spacing:-.5px}
+  .st-card span{display:block;margin-top:6px;color:var(--muted);font-size:12.5px;font-weight:600}
+
+  #faqPanel{max-width:640px;margin:0 auto}
   details{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px 20px;margin-bottom:10px}
   summary{cursor:pointer;font-weight:700;font-size:14px;list-style:none;display:flex;justify-content:space-between;align-items:center}
   summary::-webkit-details-marker{display:none}
@@ -153,21 +166,54 @@
   details[open] summary::after{content:"–"}
   details p{margin:12px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
 </style>
-<section id="faq" class="wrap">
-  <div class="f-head"><h2>Questions fréquentes</h2></div>
-  <div class="faq-wrap">
-    <details open>
-      <summary>Windows affiche un écran bleu "SmartScreen", c'est dangereux ?</summary>
-      <p>Non. C'est normal pour un installateur qui n'est pas signé par un éditeur payant (plusieurs centaines d'euros par an). Clique sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>.</p>
-    </details>
-    <details>
-      <summary>Comment je sais que mon fichier n'est pas corrompu ?</summary>
-      <p>Compare le SHA-256 de ton fichier téléchargé avec celui affiché au-dessus. S'ils ne correspondent pas, retélécharge-le (ça arrive si la connexion coupe en plein téléchargement).</p>
-    </details>
-    <details>
-      <summary>Est-ce que je dois revenir ici à chaque mise à jour ?</summary>
-      <p>Non, l'application se met à jour automatiquement toute seule au lancement. Ce site ne sert qu'à la toute première installation.</p>
-    </details>
+<section id="onglets" class="wrap">
+  <div class="tab-head"><h2>Fait pour inspirer confiance</h2><p>Avis et statistiques en direct, tirés de l'application elle-même</p></div>
+  <div class="tab-bar" role="tablist">
+    <button class="tab-btn active" data-tab="features">Fonctionnalités</button>
+    <button class="tab-btn" data-tab="avis">Avis</button>
+    <button class="tab-btn" data-tab="stats">Statistiques</button>
+    <button class="tab-btn" data-tab="faq">FAQ</button>
+  </div>
+
+  <div class="tab-panel active" data-panel="features">
+    <div class="f-grid">
+      <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" stroke-linejoin="round"/></svg></div><h3>Optimisation en un clic</h3><p>Libère la RAM, priorise le jeu, coupe le superflu Windows. Profils Léger / Équilibré / Extrême.</p></div>
+      <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div><h3>Enregistreur de clips</h3><p>Capture en continu façon Shadowplay, découpe et partage instantanément, fenêtre unique ou écran entier.</p></div>
+      <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20v-6m0 0V4m0 10l-4-4m4 4l4-4M4 20h16" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Superposition FPS</h3><p>FPS, GPU, VRAM, CPU en direct par-dessus ton jeu — compatible NVIDIA, AMD et Intel.</p></div>
+      <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3" stroke-linecap="round"/></svg></div><h3>Lancement intelligent</h3><p>FOV Flawless Widescreen lancé avant le jeu, priorité CPU automatique, session chronométrée.</p></div>
+      <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg></div><h3>Macros &amp; auto-clicker</h3><p>Automatise tes actions répétitives directement depuis l'app.</p></div>
+      <div class="f-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z" stroke-linejoin="round"/></svg></div><h3>Thème Onyx</h3><p>Interface sobre, fluide, légère — personnalisable (opacité, dégradé, couleurs).</p></div>
+    </div>
+  </div>
+
+  <div class="tab-panel" data-panel="avis">
+    <div id="rvSummary" class="rv-summary"></div>
+    <div id="rvGrid" class="rv-grid"><div class="rv-empty">Chargement des avis…</div></div>
+  </div>
+
+  <div class="tab-panel" data-panel="stats">
+    <div id="stGrid" class="st-grid"><div class="st-empty">Chargement des statistiques…</div></div>
+  </div>
+
+  <div class="tab-panel" data-panel="faq">
+    <div id="faqPanel">
+      <details open>
+        <summary>Windows affiche un écran bleu "SmartScreen", c'est dangereux ?</summary>
+        <p>Non. C'est normal pour un installateur qui n'est pas signé par un éditeur payant (plusieurs centaines d'euros par an). Clique sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>.</p>
+      </details>
+      <details>
+        <summary>Comment je sais que mon fichier n'est pas corrompu ?</summary>
+        <p>Compare le SHA-256 de ton fichier téléchargé avec celui affiché plus haut. S'ils ne correspondent pas, retélécharge-le (ça arrive si la connexion coupe en plein téléchargement).</p>
+      </details>
+      <details>
+        <summary>Est-ce que je dois revenir ici à chaque mise à jour ?</summary>
+        <p>Non, l'application se met à jour automatiquement toute seule au lancement. Ce site ne sert qu'à la toute première installation.</p>
+      </details>
+      <details>
+        <summary>Comment laisser un avis ?</summary>
+        <p>Directement depuis l'application, dans la page Avis (connexion Discord requise). Il apparaît ensuite ici automatiquement.</p>
+      </details>
+    </div>
   </div>
 </section>
 
@@ -190,6 +236,69 @@
   dl.href = u;
   v.src = u;
   v.addEventListener('error', function () { v.style.display = 'none'; err.style.display = 'block'; });
+})();
+</script>
+
+<script>
+(function () {
+  var API = 'https://him-api.super-poetry-7957.workers.dev';
+
+  // --- onglets ---
+  var tabBtns = document.querySelectorAll('.tab-btn'), panels = document.querySelectorAll('.tab-panel');
+  function showTab(name) {
+    tabBtns.forEach(function (b) { b.classList.toggle('active', b.dataset.tab === name); });
+    panels.forEach(function (p) { p.classList.toggle('active', p.dataset.panel === name); });
+  }
+  tabBtns.forEach(function (b) { b.addEventListener('click', function () { showTab(b.dataset.tab); }); });
+  document.querySelectorAll('[data-go]').forEach(function (a) {
+    a.addEventListener('click', function () { showTab(a.dataset.go); });
+  });
+
+  function esc(s) { return String(s || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function stars(n) { n = Math.max(0, Math.min(5, Math.round(n || 0))); return '★'.repeat(n) + '☆'.repeat(5 - n); }
+  function timeAgo(ts) {
+    var s = (Date.now() - ts) / 1000;
+    if (s < 3600) return 'il y a ' + Math.max(1, Math.round(s / 60)) + ' min';
+    if (s < 86400) return 'il y a ' + Math.round(s / 3600) + ' h';
+    return 'il y a ' + Math.round(s / 86400) + ' j';
+  }
+
+  // --- avis (en direct, /reviews) ---
+  fetch(API + '/reviews').then(function (r) { return r.json(); }).then(function (j) {
+    if (!j || !j.ok) throw 0;
+    var sum = document.getElementById('rvSummary');
+    if (j.count) {
+      sum.innerHTML = '<div class="big">' + (j.avg || 0).toFixed(1).replace('.0', '') + '</div>' +
+        '<div><div class="stars">' + stars(j.avg) + '</div><div class="n">' + j.count + ' avis</div></div>';
+    } else { sum.innerHTML = ''; }
+    var grid = document.getElementById('rvGrid');
+    if (!j.list || !j.list.length) { grid.innerHTML = '<div class="rv-empty">Pas encore d\'avis — sois le premier depuis l\'application !</div>'; return; }
+    grid.innerHTML = j.list.slice(0, 12).map(function (x) {
+      var av = x.av ? '<img src="' + esc(x.av) + '" alt="">' : '<img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2732%27 height=%2732%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23222%27/%3E%3C/svg%3E" alt="">';
+      return '<div class="rv-card"><div class="h">' + av + '<div><div class="who">' + esc(x.name) + '</div><div class="stars">' + stars(x.stars) + '</div></div></div>' +
+        (x.text ? '<p>' + esc(x.text) + '</p>' : '<p style="opacity:.6">Sans commentaire</p>') + '</div>';
+    }).join('');
+  }).catch(function () {
+    document.getElementById('rvGrid').innerHTML = '<div class="rv-empty">Avis indisponibles pour le moment.</div>';
+  });
+
+  // --- statistiques (en direct, /public-stats) ---
+  fetch(API + '/public-stats').then(function (r) { return r.json(); }).then(function (j) {
+    if (!j || !j.ok) throw 0;
+    var cards = [
+      [j.total, 'installations'],
+      [j.week, 'actifs cette semaine'],
+      [j.day, 'actifs aujourd\'hui'],
+      [j.reviews + (j.avg ? ' · ' + j.avg + '★' : ''), 'avis'],
+    ];
+    document.getElementById('stGrid').innerHTML = cards.map(function (c) {
+      return '<div class="st-card"><b>' + esc(c[0]) + '</b><span>' + esc(c[1]) + '</span></div>';
+    }).join('');
+    var ht = document.getElementById('heroTrust');
+    if (ht && j.total) ht.innerHTML = '<div><b>' + esc(j.total) + '</b><span>installations</span></div>' + (j.avg ? '<div><b>' + j.avg + '★</b><span>' + j.reviews + ' avis</span></div>' : '');
+  }).catch(function () {
+    document.getElementById('stGrid').innerHTML = '<div class="st-empty">Statistiques indisponibles pour le moment.</div>';
+  });
 })();
 </script>
 
