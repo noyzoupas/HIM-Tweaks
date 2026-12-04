@@ -1,6 +1,6 @@
 {
-  "version": "3.87.4",
-  "notes": "fix : bug CSS boutons mise a jour qui debordaient de la carte / ajout d'une option pour desactiver Game Bar (Win+G) et l'outil de capture Windows (Win+Maj+S) pour eviter le conflit avec la capture HIM Tweaks",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.4/app.asar",
-  "sha256": "3a5da4bae7459a27cb0571e0f5f3544fb3b0c2eee7636fa2fb122f9365770238"
+  "version": "3.87.5",
+  "notes": "fix : l'overlay GPU (util, VRAM, temperature...) ne marchait que sur carte NVIDIA (nvidia-smi) et disparaissait silencieusement chez les autres ; ajout d'un repli universel (compteurs Windows) pour utilisation GPU + VRAM sur toute carte, et affichage -- au lieu de disparaitre quand une info n'est pas dispo",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.87.5/app.asar",
+  "sha256": "8aa307e935d87ba43222b2deb5168ce018d5434583a8c7e9e77150187f213861"
 }
