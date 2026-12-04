@@ -1,6 +1,6 @@
 {
-  "version": "3.87.15",
-  "notes": "Ajout : miniature + page d'apercu type Medal.tv quand tu partages un clip (titre, miniature, lecteur) au lieu d'un lien brut qui fait peur. Clips conserves 7 jours au lieu de 72h. Fix : le panneau admin pouvait disparaitre si une verification Discord echouait une fois (retente maintenant en continu + garde le dernier statut connu).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.15/app.asar",
-  "sha256": "66528239e0c133f2dde11eeb3b8237af3de1208386cd5f6199a171a0dcfd68f4"
+  "version": "3.87.16",
+  "notes": "Correctif important : les raccourcis clavier des macros pouvaient se redeclencher tout seuls en boucle a cause des touches rejouees par une macro (SendInput), provoquant des clics/coches tout seuls dans l'appli et parfois sa fermeture. Le crochet clavier bas niveau ignore maintenant les touches injectees par les macros.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.16/app.asar",
+  "sha256": "4e367e6e8117a2d74ec8c89767e2c020086cbde205eb6e7aed6afd1f9f7f9428"
 }
