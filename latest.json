@@ -1,6 +1,6 @@
 {
-  "version": "3.82.0",
-  "notes": "Mises à jour automatiques et obligatoires (plus de bouton Plus tard, non désactivable)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.82.0/app.asar",
-  "sha256": "df80bbdb0a4cd8ff8ee258fa68261a0a9766caf8385e58b3555dee4e77f9d027"
+  "version": "3.83.0",
+  "notes": "Écran Nouveautés au lancement après mise à jour\n• Mises à jour 100% automatiques\n• Nouveau viseur Chevrons\n• Enregistreur plus léger sur PC avec processeur faible\n• Fonds d'écran Photo nettoyés",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/main/releases/v3.83.0/app.asar",
+  "sha256": "389d612c85c75beca4ecbfc80c20411b3fec8af5330690991406c261464bb158"
 }
