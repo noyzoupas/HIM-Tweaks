@@ -1,6 +1,6 @@
 {
-  "version": "3.87.44",
-  "notes": "Correctif important : le redémarrage après mise à jour (automatique ou bouton manuel) pouvait ne rien faire si l'ancienne instance de l'app mettait un peu de temps à se fermer complètement (le drapeau de réessai du verrou n'était jamais transmis au redémarrage). C'est corrigé : le redémarrage réessaie maintenant correctement pendant quelques secondes. Si ton app est restée bloquée sur une ancienne version après une mise à jour, ferme-la complètement (clic droit sur l'icône près de l'horloge > Quitter, si elle est en arrière-plan) puis relance-la : la mise à jour déjà téléchargée sera prise en compte normalement.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.44/app.asar",
-  "sha256": "50b92bf3fe75f44ccfdc7d21a224da832bbbc6aa813c757245a3e9dc5e173e16"
+  "version": "3.87.45",
+  "notes": "Correctif supplémentaire : le réessai de verrou au lancement se déclenche maintenant dans tous les cas (pas seulement après une mise à jour), pour éviter qu'un lancement normal échoue silencieusement si une ancienne instance traîne encore quelques secondes.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.45/app.asar",
+  "sha256": "530df38838aa8572ef3ce7a10405b8f6f5fb5fc72bdec5b52e3fff7ff3442863"
 }
