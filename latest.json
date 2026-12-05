@@ -1,6 +1,6 @@
 {
-  "version": "3.87.51",
-  "notes": "Gros correctif FPS en clip : la qualité choisie (ex. Ultra / détection auto) s'appliquait même quand la capture retombait sur l'encodage CPU (pas de carte compatible dispo à ce moment, ou méthode matérielle en échec) — résolution native + 60 i/s + gros débit encodés par le processeur en même temps que le jeu, ça faisait chuter les FPS très fort. Qualité maintenant automatiquement plafonnée à des valeurs que le CPU encaisse vraiment dès qu'on est en encodage logiciel. Détection automatique de qualité aussi rendue moins agressive sur les configs modestes avec carte graphique faible (re-détection forcée une fois pour tout le monde).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.51/app.asar",
-  "sha256": "d9eca9412e988063c922369f0a6d588c8417f98dac8da6fef2c2c07b98968054"
+  "version": "3.87.52",
+  "notes": "Qualité améliorée pour les configs avec carte graphique compatible (encodage matériel) : débit vidéo augmenté sans toucher à la résolution/fps — ça coûte très peu en charge GPU donc pas de risque pour les FPS, juste une meilleure image (couleurs, détails, mouvements rapides). Le plafond de sécurité en encodage CPU (sans carte compatible) reste inchangé pour protéger les FPS dans ce cas-là.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.52/app.asar",
+  "sha256": "2e5d4df0695a586b408019dc2d7a1fe4232e2050a320afb85521cef96110e084"
 }
