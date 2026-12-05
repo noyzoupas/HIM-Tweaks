@@ -1,6 +1,6 @@
 {
-  "version": "3.87.43",
-  "notes": "Couleurs des enregistrements corrigées (balisage colorimétrique correct, fini le rendu délavé/décalé), qualité d'enregistrement généreuse appliquée automatiquement à tout le monde selon la config (60 Mbps en natif avec carte GPU dédiée compatible, réglage adapté sinon).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.43/app.asar",
-  "sha256": "d8ef0c9853d89db87b5689bb39907db4becc4f2b7b7aa84b32beeadc466ca5a4"
+  "version": "3.87.44",
+  "notes": "Correctif important : le redémarrage après mise à jour (automatique ou bouton manuel) pouvait ne rien faire si l'ancienne instance de l'app mettait un peu de temps à se fermer complètement (le drapeau de réessai du verrou n'était jamais transmis au redémarrage). C'est corrigé : le redémarrage réessaie maintenant correctement pendant quelques secondes. Si ton app est restée bloquée sur une ancienne version après une mise à jour, ferme-la complètement (clic droit sur l'icône près de l'horloge > Quitter, si elle est en arrière-plan) puis relance-la : la mise à jour déjà téléchargée sera prise en compte normalement.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.44/app.asar",
+  "sha256": "50b92bf3fe75f44ccfdc7d21a224da832bbbc6aa813c757245a3e9dc5e173e16"
 }
