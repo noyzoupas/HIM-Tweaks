@@ -1,6 +1,6 @@
 {
-  "version": "3.87.50",
-  "notes": "Correctif important : un réglage désactivé manuellement dans Réglages (ex. Game Bar) pouvait se réactiver tout seul au lancement suivant du jeu — la séquence de boost ignorait les désactivations volontaires. Corrigé : ce qui est désactivé reste désactivé. Correctif performance : l'enregistrement de clips passait en priorité CPU haute même en encodage logiciel (sans carte GPU compatible), ce qui pouvait faire chuter fortement les FPS pendant la capture — priorité haute réservée maintenant au cas où le GPU encode. Miniatures ajoutées pour les vidéos importées en fond animé.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.50/app.asar",
-  "sha256": "6e8d6effae87f62884b782b9b8403514960c0b157017407be82c08e9f9bca834"
+  "version": "3.87.51",
+  "notes": "Gros correctif FPS en clip : la qualité choisie (ex. Ultra / détection auto) s'appliquait même quand la capture retombait sur l'encodage CPU (pas de carte compatible dispo à ce moment, ou méthode matérielle en échec) — résolution native + 60 i/s + gros débit encodés par le processeur en même temps que le jeu, ça faisait chuter les FPS très fort. Qualité maintenant automatiquement plafonnée à des valeurs que le CPU encaisse vraiment dès qu'on est en encodage logiciel. Détection automatique de qualité aussi rendue moins agressive sur les configs modestes avec carte graphique faible (re-détection forcée une fois pour tout le monde).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.51/app.asar",
+  "sha256": "d9eca9412e988063c922369f0a6d588c8417f98dac8da6fef2c2c07b98968054"
 }
