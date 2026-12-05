@@ -1,6 +1,6 @@
 {
-  "version": "3.87.26",
-  "notes": "v3.87.26 : correction d'un bug d'enregistrement AMD AMF (Desktop Duplication) qui pouvait produire un clip corrompu / tout noir avec un fichier anormalement enorme",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.26/app.asar",
-  "sha256": "87017a509ddc996bb8f7102478f4a3d2455d56f1ff8e628bc0bf9dea2dc4a237"
+  "version": "3.87.27",
+  "notes": "v3.87.27 : renforcement general des encodeurs GPU (NVENC/AMF/QSV) contre les bugs de corruption silencieuse type clip noir/taille anormale, alerte automatique si ca se reproduit",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.27/app.asar",
+  "sha256": "fc44cc4b07c63682b9380b53fbd8529d52381ab10281477ae0d2e25b7662d108"
 }
