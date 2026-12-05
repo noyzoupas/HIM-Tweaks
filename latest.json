@@ -1,6 +1,6 @@
 {
-  "version": "3.87.45",
-  "notes": "Correctif supplémentaire : le réessai de verrou au lancement se déclenche maintenant dans tous les cas (pas seulement après une mise à jour), pour éviter qu'un lancement normal échoue silencieusement si une ancienne instance traîne encore quelques secondes.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.45/app.asar",
-  "sha256": "530df38838aa8572ef3ce7a10405b8f6f5fb5fc72bdec5b52e3fff7ff3442863"
+  "version": "3.87.46",
+  "notes": "Retrait de la fonctionnalité RVB périphériques (OpenRGB) : elle alourdissait trop l'app et semble liée aux soucis de lancement rencontrés par certains. Si ton app ne se lançait plus du tout ou restait bloquée sur une ancienne version, fais Ctrl+Maj+Échap, vérifie qu'aucun « HIM Tweaks » ne traîne en tâche de fond, puis relance l'app (ou utilise directement le fichier portable envoyé).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.46/app.asar",
+  "sha256": "d310a9a45a938dea7e9dea1e6261515fcd77e2ef7eb93a5f2631f807af937a15"
 }
