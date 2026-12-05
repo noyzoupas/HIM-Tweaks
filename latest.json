@@ -1,6 +1,6 @@
 {
-  "version": "3.87.53",
-  "notes": "Correctif visuel : un léger contour rectangulaire pouvait rester visible autour des notifications à l'écran (clip enregistré, etc.), de l'overlay FPS/ping et du viseur personnalisé — fenêtres maintenant réglées en transparence totale pour que seule la carte arrondie reste visible, sans bord parasite.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.53/app.asar",
-  "sha256": "b98f76e84afbbf77f7b0488758ef991433f82b357a77243e0ec836e306618aa4"
+  "version": "3.87.54",
+  "notes": "Ajout d'un accès par code manuel pour les personnes qui ne peuvent pas se connecter avec Discord (compte bloqué, pas de compte...). Les admins peuvent générer un code à usage unique depuis l'onglet Admin ; la personne l'entre sur l'écran de connexion.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.54/app.asar",
+  "sha256": "5f815cb3fe194cf7fc5ab9bbca99fd310204d36e17cf3ea08af0ee45df194923"
 }
