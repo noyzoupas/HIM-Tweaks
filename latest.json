@@ -1,6 +1,6 @@
 {
-  "version": "3.87.31",
-  "notes": "Ajout d'un résumé de qualité bien visible en haut de la page Clips (résolution, images/seconde, débit, encodeur utilisé) sans avoir besoin d'aller dans Réglages — cliquable pour y accéder directement.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.31/app.asar",
-  "sha256": "30a51b97debbb9813ac7282e6adf1b2eeee4e90b6c9957de4a162aa505c92c18"
+  "version": "3.87.32",
+  "notes": "Correction d'un bug où le titre d'une fenêtre choisie pour l'enregistrement (avec emoji, ex. salon Discord) pouvait être corrompu par PowerShell et faire planter l'enregistrement (I/O error). Filet de sécurité ajouté si un titre déjà corrompu était enregistré.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.32/app.asar",
+  "sha256": "c5f58cda0ac4a98c4481114f1243cede608827c487774f405f10a7667906c083"
 }
