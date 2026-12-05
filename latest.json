@@ -1,6 +1,6 @@
 {
-  "version": "3.87.27",
-  "notes": "v3.87.27 : renforcement general des encodeurs GPU (NVENC/AMF/QSV) contre les bugs de corruption silencieuse type clip noir/taille anormale, alerte automatique si ca se reproduit",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.27/app.asar",
-  "sha256": "fc44cc4b07c63682b9380b53fbd8529d52381ab10281477ae0d2e25b7662d108"
+  "version": "3.87.56",
+  "notes": "v3.87.56 : 8 nouveaux fonds d'écran ajoutés au catalogue (Photo, Abstrait, Anime, Noir & blanc...) + nouveautés esthetique : transparence de la barre des taches reglable et option pour masquer les icones du bureau, pour un Windows plus propre",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.56/app.asar",
+  "sha256": "c9ed300c421cafe822be35352f283dde40dce0abd5401cac7a0096e6ad3aba6f"
 }
