@@ -1,6 +1,6 @@
 {
-  "version": "3.87.34",
-  "notes": "Correction de 3 bugs signalés : une fenêtre cmd noire avec \"OK\" écrit dedans qui s'affichait au démarrage de Windows (le petit programme du filtre couleur était lancé en mode console au lieu d'être silencieux) ; la RAM libérée affichée à 0 Mo après une optimisation alors qu'elle avait bien été libérée (Windows met parfois jusqu'à 1-2s à mettre à jour son compteur, on relit maintenant plusieurs fois avant d'afficher le résultat) ; et une deuxième fenêtre (fond d'écran animé/overlays) qui pouvait apparaître dans l'aperçu de la barre des tâches à côté de l'app.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.34/app.asar",
-  "sha256": "bda55de4f41a64db9af5ab8f98531e5cf0c9fab666d91dc854142ba2f1c79247"
+  "version": "3.87.35",
+  "notes": "Correction du bug de raccourci cassé (\"HIM Launcher.exe a été modifié ou déplacé\") qui pouvait revenir même après avoir cliqué sur Réparer les raccourcis : c'était probablement un antivirus qui supprimait ce petit programme après coup. Les raccourcis (Bureau, menu Démarrer, barre des tâches) passent maintenant directement par un outil Windows signé à la place, qui ne peut plus être mis en quarantaine.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.35/app.asar",
+  "sha256": "c2f47cb75c6c2cfedb4fc19accab90c21f0dc52ef8aeae96f4e42932f1b2b83e"
 }
