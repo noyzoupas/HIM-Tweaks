@@ -1,6 +1,6 @@
 {
-  "version": "3.87.33",
-  "notes": "Correction d'un bug important : les mises à jour ne se proposaient jamais (le lien de vérification pointait vers la mauvaise branche GitHub, restée bloquée sur une très vieille version depuis longtemps) — corrigé pour de bon, plus aucune raison que ça se reproduise. Flawless Widescreen : au lancement via le bouton Lancer, l'app ne fait plus que régler le script si besoin — elle n'ouvre plus l'interface, ne change plus d'onglet et ne minimise/ferme plus la fenêtre toute seule.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.33/app.asar",
-  "sha256": "5ba310b3a7b9dadd79d402c3f6812d431c795ac66d12c46bab622938adfaa098"
+  "version": "3.87.34",
+  "notes": "Correction de 3 bugs signalés : une fenêtre cmd noire avec \"OK\" écrit dedans qui s'affichait au démarrage de Windows (le petit programme du filtre couleur était lancé en mode console au lieu d'être silencieux) ; la RAM libérée affichée à 0 Mo après une optimisation alors qu'elle avait bien été libérée (Windows met parfois jusqu'à 1-2s à mettre à jour son compteur, on relit maintenant plusieurs fois avant d'afficher le résultat) ; et une deuxième fenêtre (fond d'écran animé/overlays) qui pouvait apparaître dans l'aperçu de la barre des tâches à côté de l'app.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.34/app.asar",
+  "sha256": "bda55de4f41a64db9af5ab8f98531e5cf0c9fab666d91dc854142ba2f1c79247"
 }
