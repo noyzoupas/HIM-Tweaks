@@ -1,6 +1,6 @@
 {
-  "version": "3.87.37",
-  "notes": "3.87.37 : correctif viseur FiveM qui disparaissait en réduisant HIM Tweaks, désactivation définitive du contournement UAC au relancement",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.37/app.asar",
-  "sha256": "9f94c827ff05b0939d6bd3a5ebd2a514daff3486e7197ddfe0867b9cc8b7e5cf"
+  "version": "3.87.38",
+  "notes": "3.87.38 : chiffre FPS de l'overlay lissé (il sautait trop d'une seconde à l'autre)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.38/app.asar",
+  "sha256": "fe3e6a30c3a42d15483415caba63927fb9c0117ca27d8e566e19465e285adf6c"
 }
