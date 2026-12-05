@@ -1,6 +1,6 @@
 {
-  "version": "3.87.47",
-  "notes": "Ajout d'un journal diagnostic pour le redémarrage après mise à jour (Réglages > Mises à jour > « Copier le journal ») : si ça recoince encore, ce journal dira exactement où ça bloque.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.47/app.asar",
-  "sha256": "bb07b89da53b7105a0fa0dda87809a49cb7e7c328e58801fc852317769a8826a"
+  "version": "3.87.48",
+  "notes": "Correctif fond d'écran : si un fond animé était actif, il reprenait le dessus quelques secondes après l'application d'un fond statique (écran qui redevient noir). Le fond animé est maintenant bien arrêté avant d'appliquer un fond statique.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.48/app.asar",
+  "sha256": "92e406ab935e83038cdfa23ea190a497ef1064409f9924481cd96a4f62f0e7bb"
 }
