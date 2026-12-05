@@ -1,6 +1,6 @@
 {
-  "version": "3.87.39",
-  "notes": "3.87.39 : nouvelle page RVB périphériques (clavier/souris/tapis, toutes marques) — change la couleur sans Synapse/iCUE/G HUB, se réapplique automatiquement à chaque lancement",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.39/app.asar",
-  "sha256": "45bc4005bc2bee59213f0335c31c5e207b6f8c6368b94555162fbc349ac96e6b"
+  "version": "3.87.40",
+  "notes": "3.87.40 : correctif enregistrement en double avec VoiceMeeter (un bus de sortie VoiceMeeter pouvait être pris pour un micro)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.40/app.asar",
+  "sha256": "8fde596866fee62b4a2d1fd1cc6412466c0544b4e349fcd41b798e21627515c5"
 }
