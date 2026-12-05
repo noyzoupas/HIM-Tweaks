@@ -1,6 +1,6 @@
 {
-  "version": "3.87.25",
-  "notes": "v3.87.25 : catalogue de fonds animes en ligne (les admins ajoutent des fonds sans mise a jour de l'app), 4 fonds communautaires ajoutes",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.25/app.asar",
-  "sha256": "9f1ca28005a1d2754ce81ba9b8268fc6c8fd4ead2c6ba4910f8a1be8a0075015"
+  "version": "3.87.26",
+  "notes": "v3.87.26 : correction d'un bug d'enregistrement AMD AMF (Desktop Duplication) qui pouvait produire un clip corrompu / tout noir avec un fichier anormalement enorme",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.26/app.asar",
+  "sha256": "87017a509ddc996bb8f7102478f4a3d2455d56f1ff8e628bc0bf9dea2dc4a237"
 }
