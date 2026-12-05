@@ -1,6 +1,6 @@
 {
-  "version": "3.87.46",
-  "notes": "Retrait de la fonctionnalité RVB périphériques (OpenRGB) : elle alourdissait trop l'app et semble liée aux soucis de lancement rencontrés par certains. Si ton app ne se lançait plus du tout ou restait bloquée sur une ancienne version, fais Ctrl+Maj+Échap, vérifie qu'aucun « HIM Tweaks » ne traîne en tâche de fond, puis relance l'app (ou utilise directement le fichier portable envoyé).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.46/app.asar",
-  "sha256": "d310a9a45a938dea7e9dea1e6261515fcd77e2ef7eb93a5f2631f807af937a15"
+  "version": "3.87.47",
+  "notes": "Ajout d'un journal diagnostic pour le redémarrage après mise à jour (Réglages > Mises à jour > « Copier le journal ») : si ça recoince encore, ce journal dira exactement où ça bloque.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.47/app.asar",
+  "sha256": "bb07b89da53b7105a0fa0dda87809a49cb7e7c328e58801fc852317769a8826a"
 }
