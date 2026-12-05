@@ -1,6 +1,6 @@
 {
-  "version": "3.87.28",
-  "notes": "Correction d'un bug sur l'enregistrement manuel (start/stop) : le clip pouvait ne pas apparaître ou être corrompu si on arrêtait/relançait vite. On attend maintenant que le fichier soit vraiment fini d'écrire avant de l'afficher, et on évite qu'un nouvel enregistrement démarre pendant qu'un GPU encode encore l'ancien clip.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.28/app.asar",
-  "sha256": "db30ca1745f9a9d7581aa55d9322160d8673925f785ab6d87268e507ec46bae2"
+  "version": "3.87.29",
+  "notes": "Ajout du partage de clips avec vrais boutons Discord (Télécharger / Voir le clip) via un salon configurable dans Paramètres > Stockage. Page d'aperçu des clips repensée (bouton Télécharger visible, nom du partageur). Upload de clip plus rapide (miniature préparée en même temps que l'envoi, compression plus rapide).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.29/app.asar",
+  "sha256": "069668b68841e6a0cef06feaebd062d20f504ed010c68029472640d4c26c8314"
 }
