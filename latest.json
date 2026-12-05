@@ -1,0 +1,6 @@
+{
+  "version": "3.87.28",
+  "notes": "Correction d'un bug sur l'enregistrement manuel (start/stop) : le clip pouvait ne pas apparaître ou être corrompu si on arrêtait/relançait vite. On attend maintenant que le fichier soit vraiment fini d'écrire avant de l'afficher, et on évite qu'un nouvel enregistrement démarre pendant qu'un GPU encode encore l'ancien clip.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.28/app.asar",
+  "sha256": "db30ca1745f9a9d7581aa55d9322160d8673925f785ab6d87268e507ec46bae2"
+}
