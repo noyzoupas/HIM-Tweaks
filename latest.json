@@ -1,6 +1,6 @@
 {
-  "version": "3.87.52",
-  "notes": "Qualité améliorée pour les configs avec carte graphique compatible (encodage matériel) : débit vidéo augmenté sans toucher à la résolution/fps — ça coûte très peu en charge GPU donc pas de risque pour les FPS, juste une meilleure image (couleurs, détails, mouvements rapides). Le plafond de sécurité en encodage CPU (sans carte compatible) reste inchangé pour protéger les FPS dans ce cas-là.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.52/app.asar",
-  "sha256": "2e5d4df0695a586b408019dc2d7a1fe4232e2050a320afb85521cef96110e084"
+  "version": "3.87.53",
+  "notes": "Correctif visuel : un léger contour rectangulaire pouvait rester visible autour des notifications à l'écran (clip enregistré, etc.), de l'overlay FPS/ping et du viseur personnalisé — fenêtres maintenant réglées en transparence totale pour que seule la carte arrondie reste visible, sans bord parasite.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.53/app.asar",
+  "sha256": "b98f76e84afbbf77f7b0488758ef991433f82b357a77243e0ec836e306618aa4"
 }
