@@ -1,6 +1,6 @@
 {
-  "version": "3.87.55",
-  "notes": "Clips bien plus légers : le débit vidéo a été nettement baissé (en dessous des réglages recommandés par Medal à résolution équivalente) pour que les fichiers restent faciles à partager sur Discord, tout en resserrant la qualité de l'encodeur pour garder une image aussi nette malgré le débit plus bas. Un clip de 30s passe d'environ 130-260 Mo à environ 25-70 Mo selon la config, contre 30-50 Mo chez Medal.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.55/app.asar",
-  "sha256": "8b17dc4c5c7059c3062fdc7c9db323a014a43a2d53057a4e5cbea102c7125c5e"
+  "version": "3.87.56",
+  "notes": "v3.87.56 : 8 nouveaux fonds d'écran ajoutés au catalogue (Photo, Abstrait, Anime, Noir & blanc...) + nouveautés esthetique : transparence de la barre des taches reglable et option pour masquer les icones du bureau, pour un Windows plus propre",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.56/app.asar",
+  "sha256": "c9ed300c421cafe822be35352f283dde40dce0abd5401cac7a0096e6ad3aba6f"
 }
