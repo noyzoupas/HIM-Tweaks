@@ -1,6 +1,6 @@
 {
-  "version": "3.87.49",
-  "notes": "Fonds d'écran animés : tu peux maintenant importer tes propres vidéos (.mp4/.webm) en plus du catalogue, bouton « Ajouter mes vidéos (mp4) » dans Wallpapers.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.49/app.asar",
-  "sha256": "51941cf0da32d4de9611921c1b9d4c1c735dae39d0828a4e5dcd66efdfddd1c8"
+  "version": "3.87.50",
+  "notes": "Correctif important : un réglage désactivé manuellement dans Réglages (ex. Game Bar) pouvait se réactiver tout seul au lancement suivant du jeu — la séquence de boost ignorait les désactivations volontaires. Corrigé : ce qui est désactivé reste désactivé. Correctif performance : l'enregistrement de clips passait en priorité CPU haute même en encodage logiciel (sans carte GPU compatible), ce qui pouvait faire chuter fortement les FPS pendant la capture — priorité haute réservée maintenant au cas où le GPU encode. Miniatures ajoutées pour les vidéos importées en fond animé.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.50/app.asar",
+  "sha256": "6e8d6effae87f62884b782b9b8403514960c0b157017407be82c08e9f9bca834"
 }
