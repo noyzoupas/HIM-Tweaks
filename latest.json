@@ -1,6 +1,6 @@
 {
-  "version": "3.87.32",
-  "notes": "Correction d'un bug où le titre d'une fenêtre choisie pour l'enregistrement (avec emoji, ex. salon Discord) pouvait être corrompu par PowerShell et faire planter l'enregistrement (I/O error). Filet de sécurité ajouté si un titre déjà corrompu était enregistré.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.32/app.asar",
-  "sha256": "c5f58cda0ac4a98c4481114f1243cede608827c487774f405f10a7667906c083"
+  "version": "3.87.33",
+  "notes": "Correction d'un bug important : les mises à jour ne se proposaient jamais (le lien de vérification pointait vers la mauvaise branche GitHub, restée bloquée sur une très vieille version depuis longtemps) — corrigé pour de bon, plus aucune raison que ça se reproduise. Flawless Widescreen : au lancement via le bouton Lancer, l'app ne fait plus que régler le script si besoin — elle n'ouvre plus l'interface, ne change plus d'onglet et ne minimise/ferme plus la fenêtre toute seule.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.33/app.asar",
+  "sha256": "5ba310b3a7b9dadd79d402c3f6812d431c795ac66d12c46bab622938adfaa098"
 }
