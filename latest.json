@@ -1,6 +1,6 @@
 {
-  "version": "3.87.38",
-  "notes": "3.87.38 : chiffre FPS de l'overlay lissé (il sautait trop d'une seconde à l'autre)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.38/app.asar",
-  "sha256": "fe3e6a30c3a42d15483415caba63927fb9c0117ca27d8e566e19465e285adf6c"
+  "version": "3.87.39",
+  "notes": "3.87.39 : nouvelle page RVB périphériques (clavier/souris/tapis, toutes marques) — change la couleur sans Synapse/iCUE/G HUB, se réapplique automatiquement à chaque lancement",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.39/app.asar",
+  "sha256": "45bc4005bc2bee59213f0335c31c5e207b6f8c6368b94555162fbc349ac96e6b"
 }
