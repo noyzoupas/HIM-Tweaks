@@ -1,6 +1,6 @@
 {
-  "version": "3.87.41",
-  "notes": "3.87.41 : éditeur de clips — possibilité de scinder un clip et supprimer des passages au milieu ; nettoyage mémoire périodique pour réduire la consommation de RAM sur les longues sessions",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.41/app.asar",
-  "sha256": "a974dcd24195c0c30cc1288acc4c3529879d7233248a611be1688eab6a8131c3"
+  "version": "3.87.42",
+  "notes": "Suppression des onglets Souris (test Hz) et Clavier (test touches), qualité NVENC légèrement améliorée (B-frames + lookahead), détection automatique de la meilleure qualité d'enregistrement selon ta config PC (bouton dans Clips > Réglages, + réglage auto si ton PC risque de freezer avec les réglages actuels).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.42/app.asar",
+  "sha256": "558e18bd1be643c22f74a9fe3b86d31d5141bc0a6c6c60d383d25c866f59aed0"
 }
