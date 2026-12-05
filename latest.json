@@ -1,6 +1,6 @@
 {
-  "version": "3.87.40",
-  "notes": "3.87.40 : correctif enregistrement en double avec VoiceMeeter (un bus de sortie VoiceMeeter pouvait être pris pour un micro)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.40/app.asar",
-  "sha256": "8fde596866fee62b4a2d1fd1cc6412466c0544b4e349fcd41b798e21627515c5"
+  "version": "3.87.41",
+  "notes": "3.87.41 : éditeur de clips — possibilité de scinder un clip et supprimer des passages au milieu ; nettoyage mémoire périodique pour réduire la consommation de RAM sur les longues sessions",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.41/app.asar",
+  "sha256": "a974dcd24195c0c30cc1288acc4c3529879d7233248a611be1688eab6a8131c3"
 }
