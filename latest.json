@@ -1,6 +1,6 @@
 {
-  "version": "3.87.42",
-  "notes": "Suppression des onglets Souris (test Hz) et Clavier (test touches), qualité NVENC légèrement améliorée (B-frames + lookahead), détection automatique de la meilleure qualité d'enregistrement selon ta config PC (bouton dans Clips > Réglages, + réglage auto si ton PC risque de freezer avec les réglages actuels).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.42/app.asar",
-  "sha256": "558e18bd1be643c22f74a9fe3b86d31d5141bc0a6c6c60d383d25c866f59aed0"
+  "version": "3.87.43",
+  "notes": "Couleurs des enregistrements corrigées (balisage colorimétrique correct, fini le rendu délavé/décalé), qualité d'enregistrement généreuse appliquée automatiquement à tout le monde selon la config (60 Mbps en natif avec carte GPU dédiée compatible, réglage adapté sinon).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.43/app.asar",
+  "sha256": "d8ef0c9853d89db87b5689bb39907db4becc4f2b7b7aa84b32beeadc466ca5a4"
 }
