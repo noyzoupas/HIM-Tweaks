@@ -1,6 +1,6 @@
 {
-  "version": "3.87.48",
-  "notes": "Correctif fond d'écran : si un fond animé était actif, il reprenait le dessus quelques secondes après l'application d'un fond statique (écran qui redevient noir). Le fond animé est maintenant bien arrêté avant d'appliquer un fond statique.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.48/app.asar",
-  "sha256": "92e406ab935e83038cdfa23ea190a497ef1064409f9924481cd96a4f62f0e7bb"
+  "version": "3.87.49",
+  "notes": "Fonds d'écran animés : tu peux maintenant importer tes propres vidéos (.mp4/.webm) en plus du catalogue, bouton « Ajouter mes vidéos (mp4) » dans Wallpapers.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.49/app.asar",
+  "sha256": "51941cf0da32d4de9611921c1b9d4c1c735dae39d0828a4e5dcd66efdfddd1c8"
 }
