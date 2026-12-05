@@ -1,6 +1,6 @@
 {
-  "version": "3.87.29",
-  "notes": "Ajout du partage de clips avec vrais boutons Discord (Télécharger / Voir le clip) via un salon configurable dans Paramètres > Stockage. Page d'aperçu des clips repensée (bouton Télécharger visible, nom du partageur). Upload de clip plus rapide (miniature préparée en même temps que l'envoi, compression plus rapide).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.29/app.asar",
-  "sha256": "069668b68841e6a0cef06feaebd062d20f504ed010c68029472640d4c26c8314"
+  "version": "3.87.30",
+  "notes": "Correction d'un bug où relancer vite une macro différente ou l'auto-clicker juste après l'avoir arrêté pouvait faire tourner l'ancien et le nouveau processus en même temps (actions en double pendant une fraction de seconde).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/main/releases/v3.87.30/app.asar",
+  "sha256": "01c7234ac86cde2125c05f7ed9c1510e535f07b7aea9d71875bc3a2faa2a8cb5"
 }
