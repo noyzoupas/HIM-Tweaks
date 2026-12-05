@@ -1,6 +1,6 @@
 {
-  "version": "3.87.35",
-  "notes": "Correction du bug de raccourci cassé (\"HIM Launcher.exe a été modifié ou déplacé\") qui pouvait revenir même après avoir cliqué sur Réparer les raccourcis : c'était probablement un antivirus qui supprimait ce petit programme après coup. Les raccourcis (Bureau, menu Démarrer, barre des tâches) passent maintenant directement par un outil Windows signé à la place, qui ne peut plus être mis en quarantaine.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.35/app.asar",
-  "sha256": "c2f47cb75c6c2cfedb4fc19accab90c21f0dc52ef8aeae96f4e42932f1b2b83e"
+  "version": "3.87.36",
+  "notes": "3.87.36 : correctif FPS/bugs Flawless Widescreen (remise en place du réglage qui débloque le FPS), raccourcis clavier fiables sur tout type de clavier (certains caractères comme ! ne s'enregistraient pas)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.36/app.asar",
+  "sha256": "ad2b61c38f9914b8deda1bac796f0412e000a88f2c17705e9766df3066b0f0b9"
 }
