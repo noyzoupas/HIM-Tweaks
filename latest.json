@@ -1,6 +1,6 @@
 {
-  "version": "3.87.36",
-  "notes": "3.87.36 : correctif FPS/bugs Flawless Widescreen (remise en place du réglage qui débloque le FPS), raccourcis clavier fiables sur tout type de clavier (certains caractères comme ! ne s'enregistraient pas)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.36/app.asar",
-  "sha256": "ad2b61c38f9914b8deda1bac796f0412e000a88f2c17705e9766df3066b0f0b9"
+  "version": "3.87.37",
+  "notes": "3.87.37 : correctif viseur FiveM qui disparaissait en réduisant HIM Tweaks, désactivation définitive du contournement UAC au relancement",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.37/app.asar",
+  "sha256": "9f94c827ff05b0939d6bd3a5ebd2a514daff3486e7197ddfe0867b9cc8b7e5cf"
 }
