@@ -1,6 +1,6 @@
 {
-  "version": "3.87.64",
-  "notes": "v3.87.64 : correction de l'enregistrement - 'Capturer uniquement > L'ecran entier' capturait parfois seulement la fenetre du jeu (FiveM etc) a la place quand la capture Windows experimentale etait activee",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.64/app.asar",
-  "sha256": "288d7e9618c307247941faaaa5b090c0912a5a45dfd575dcc6d74feff0c24a21"
+  "version": "3.87.65",
+  "notes": "v3.87.65 : correction du viseur personnalise - un viseur importe en noir (tres courant) ressortait invisible a cause d'un filtre de luminosite trop strict, on juge maintenant seulement sur la transparence de l'image",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.65/app.asar",
+  "sha256": "713dad73408c6dc3570913e75a97421c161f4b466972c7b09e13f35c081cc6d8"
 }
