@@ -1,6 +1,6 @@
 {
-  "version": "3.87.56",
-  "notes": "v3.87.56 : 8 nouveaux fonds d'écran ajoutés au catalogue (Photo, Abstrait, Anime, Noir & blanc...) + nouveautés esthetique : transparence de la barre des taches reglable et option pour masquer les icones du bureau, pour un Windows plus propre",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.56/app.asar",
-  "sha256": "c9ed300c421cafe822be35352f283dde40dce0abd5401cac7a0096e6ad3aba6f"
+  "version": "3.87.57",
+  "notes": "v3.87.57 : correction du bug \"Moteur indisponible (NO_WORKERW)\" qui empêchait certains PC d'activer un fond d'écran animé — le moteur retente plusieurs fois et a maintenant un plan B fiable si Explorer ne crée pas la fenêtre habituelle",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.57/app.asar",
+  "sha256": "6068e3040070d91814fb1efa557d5f3c1796bbff02a39f32488f45b3574363b3"
 }
