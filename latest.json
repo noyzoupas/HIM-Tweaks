@@ -1,6 +1,6 @@
 {
-  "version": "3.87.71",
-  "notes": "Fix : l'app pouvait se fermer en silence sans rien afficher si le verrou anti-double-lancement n'était jamais récupéré (ça donnait l'impression que l'app ne s'ouvrait plus du tout) — un message clair s'affiche maintenant à la place. Fix : en rouvrant l'app pendant qu'un jeu tourne en plein écran, elle repasse maintenant correctement devant.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.71/app.asar",
-  "sha256": "6ef217f100ce58a09fbc6ad9d45e5ae04dfbdeb6b91205968a8b6d8872e56275"
+  "version": "3.87.72",
+  "notes": "Fix : le correctif FOV de Flawless Widescreen (FOV premiere/troisieme personne, pillarboxing...) pouvait planter avec « MSVCP100.dll introuvable » (fasm_wrapper.exe) sur les PC qui n'ont jamais eu le Visual C++ 2010 Redistribuable — il s'installe maintenant automatiquement en silence avant d'ouvrir/appliquer un correctif Flawless Widescreen.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.72/app.asar",
+  "sha256": "aa5a5f7624fc2936177bfe22842f5b2514c5c64006aab56379c75b127b1dce5b"
 }
