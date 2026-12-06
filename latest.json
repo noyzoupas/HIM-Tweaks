@@ -1,6 +1,6 @@
 {
-  "version": "3.87.57",
-  "notes": "v3.87.57 : correction du bug \"Moteur indisponible (NO_WORKERW)\" qui empêchait certains PC d'activer un fond d'écran animé — le moteur retente plusieurs fois et a maintenant un plan B fiable si Explorer ne crée pas la fenêtre habituelle",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.57/app.asar",
-  "sha256": "6068e3040070d91814fb1efa557d5f3c1796bbff02a39f32488f45b3574363b3"
+  "version": "3.87.58",
+  "notes": "v3.87.58 : correction d'un bug interne — deux réglages différents de la carte réseau partageaient le même identifiant, ce qui pouvait fausser leur statut (actif/inactif) et leur sauvegarde de restauration. Chacun a maintenant son propre identifiant, aucune autre conséquence pour toi",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.58/app.asar",
+  "sha256": "c4a9413f90ac4907bfaa66c6d883589fbc3a269280ea813ad46f726b1c280c6d"
 }
