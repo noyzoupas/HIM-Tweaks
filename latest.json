@@ -1,6 +1,6 @@
 {
-  "version": "3.87.61",
-  "notes": "v3.87.61 : nouveau réglage « Mode MSI pour la carte graphique » (réduit les micro-saccades/latence GPU sur beaucoup de configs Nvidia/AMD, redémarrage requis)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.61/app.asar",
-  "sha256": "c518e33a55b2816c7b0272e2d123e8e1a72075698aa87666d90cea739530ab7e"
+  "version": "3.87.62",
+  "notes": "v3.87.62 : nouveaux réglages réseau avancés — RSC désactivé + RSS réparti sur plusieurs cœurs (ping plus stable), et mode MSI pour la carte réseau",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.62/app.asar",
+  "sha256": "d0dbc0f6d9fe74c5a82427349bbeaa9cf93a49429fb3fb5b4f92a8b62855ed77"
 }
