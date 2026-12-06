@@ -1,6 +1,6 @@
 {
-  "version": "3.87.69",
-  "notes": "Correction : la transparence de la barre des tâches ne faisait souvent rien, car le tweak « Désactiver la transparence Windows » coupe un réglage global que Windows fait toujours passer avant le réglage par appli. Le slider réactive maintenant ce réglage global automatiquement si besoin.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.69/app.asar",
-  "sha256": "2e6fd2d84dccc1b5c38e5fc64b3552883c4e2895eeafb550828ff50bcf07f7ee"
+  "version": "3.87.70",
+  "notes": "Audit complet du moteur d'optimisation (60+ réglages Windows/réseau/FiveM/Roblox/ROB RUN relus un par un) : rien de cassé trouvé en plus de ce qui a déjà été corrigé cette semaine. Nouveau réglage manuel : désactivation des services Xbox Live en arrière-plan (XblAuthManager, XblGameSave, XboxGipSvc, XboxNetApiSvc), recommandation officielle Microsoft/CIS pour un PC qui ne joue pas sur Xbox Live.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.70/app.asar",
+  "sha256": "d70b1cb71f3f3e9c4db64ad539fb1f66e900d200ffae1b9b1c9b5c0476141052"
 }
