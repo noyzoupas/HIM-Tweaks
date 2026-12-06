@@ -1,6 +1,6 @@
 {
-  "version": "3.87.60",
-  "notes": "v3.87.60 : détection auto des CPU Intel hybrides (cœurs P/E) pour l'épinglage sur cœurs physiques en jeu (FiveM/Roblox/ROB RUN), + correction des fonds d'écran animés qui s'appliquaient sans erreur mais restaient invisibles sur certaines configs Windows 11",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.60/app.asar",
-  "sha256": "0c7fbcde74854fbeef8b0381902f09337a4d954cd01ec0287d9f10fd74ef980b"
+  "version": "3.87.61",
+  "notes": "v3.87.61 : nouveau réglage « Mode MSI pour la carte graphique » (réduit les micro-saccades/latence GPU sur beaucoup de configs Nvidia/AMD, redémarrage requis)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.61/app.asar",
+  "sha256": "c518e33a55b2816c7b0272e2d123e8e1a72075698aa87666d90cea739530ab7e"
 }
