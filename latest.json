@@ -1,6 +1,6 @@
 {
-  "version": "3.87.58",
-  "notes": "v3.87.58 : correction d'un bug interne — deux réglages différents de la carte réseau partageaient le même identifiant, ce qui pouvait fausser leur statut (actif/inactif) et leur sauvegarde de restauration. Chacun a maintenant son propre identifiant, aucune autre conséquence pour toi",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.58/app.asar",
-  "sha256": "c4a9413f90ac4907bfaa66c6d883589fbc3a269280ea813ad46f726b1c280c6d"
+  "version": "3.87.59",
+  "notes": "v3.87.59 : gain de FPS pour FiveM/Roblox/ROB RUN sur CPU Intel recent (coeurs P+E, 12e gen et plus) — l'option \"Jeu sur les coeurs physiques\" epinglait le jeu nulle part sur ces puces (ignoree silencieusement), elle detecte desormais le vrai type de coeur via Windows et epingle le jeu sur les coeurs P uniquement (les plus rapides), ce qui evite les micro-saccades quand le planificateur Windows colle un thread du jeu sur un coeur E",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.59/app.asar",
+  "sha256": "34356d4428c6f6b1928aa88b3717522c9614258f4b82452e5f57da315beeb046"
 }
