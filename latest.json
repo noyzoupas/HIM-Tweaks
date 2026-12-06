@@ -1,6 +1,6 @@
 {
-  "version": "3.87.70",
-  "notes": "Audit complet du moteur d'optimisation (60+ réglages Windows/réseau/FiveM/Roblox/ROB RUN relus un par un) : rien de cassé trouvé en plus de ce qui a déjà été corrigé cette semaine. Nouveau réglage manuel : désactivation des services Xbox Live en arrière-plan (XblAuthManager, XblGameSave, XboxGipSvc, XboxNetApiSvc), recommandation officielle Microsoft/CIS pour un PC qui ne joue pas sur Xbox Live.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.70/app.asar",
-  "sha256": "d70b1cb71f3f3e9c4db64ad539fb1f66e900d200ffae1b9b1c9b5c0476141052"
+  "version": "3.87.71",
+  "notes": "Fix : l'app pouvait se fermer en silence sans rien afficher si le verrou anti-double-lancement n'était jamais récupéré (ça donnait l'impression que l'app ne s'ouvrait plus du tout) — un message clair s'affiche maintenant à la place. Fix : en rouvrant l'app pendant qu'un jeu tourne en plein écran, elle repasse maintenant correctement devant.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.71/app.asar",
+  "sha256": "6ef217f100ce58a09fbc6ad9d45e5ae04dfbdeb6b91205968a8b6d8872e56275"
 }
