@@ -1,6 +1,6 @@
 {
-  "version": "3.87.68",
-  "notes": "Correction majeure : les raccourcis bureau/barre des tâches et le lancement avec Windows pouvaient casser tout seuls après un redémarrage de l'app (surtout en version portable, qui s'extrait dans un dossier temporaire différent à chaque lancement). Les tâches planifiées visent maintenant un chemin stable. Bandeau de mise à jour disponible enfin affiché quand une nouvelle version sort.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.68/app.asar",
-  "sha256": "24b888ca62af9279077a5a5fd8fcdd782a00adde71b762840f87921e4c9e8166"
+  "version": "3.87.69",
+  "notes": "Correction : la transparence de la barre des tâches ne faisait souvent rien, car le tweak « Désactiver la transparence Windows » coupe un réglage global que Windows fait toujours passer avant le réglage par appli. Le slider réactive maintenant ce réglage global automatiquement si besoin.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.69/app.asar",
+  "sha256": "2e6fd2d84dccc1b5c38e5fc64b3552883c4e2895eeafb550828ff50bcf07f7ee"
 }
