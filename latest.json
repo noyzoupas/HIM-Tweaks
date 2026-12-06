@@ -1,6 +1,6 @@
 {
-  "version": "3.87.65",
-  "notes": "v3.87.65 : correction du viseur personnalise - un viseur importe en noir (tres courant) ressortait invisible a cause d'un filtre de luminosite trop strict, on juge maintenant seulement sur la transparence de l'image",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.65/app.asar",
-  "sha256": "713dad73408c6dc3570913e75a97421c161f4b466972c7b09e13f35c081cc6d8"
+  "version": "3.87.66",
+  "notes": "v3.87.66 : correction du lancement par raccourci - si l'app etait minimisee (demarrage auto avec Windows), recliquer sur le raccourci ne la restaurait pas (impression de double lancement)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.66/app.asar",
+  "sha256": "9af37f0f0067bb29aeab05728734122ea2afbe27e7d8766843181d1e470d83f0"
 }
