@@ -1,6 +1,6 @@
 {
-  "version": "3.87.66",
-  "notes": "v3.87.66 : correction du lancement par raccourci - si l'app etait minimisee (demarrage auto avec Windows), recliquer sur le raccourci ne la restaurait pas (impression de double lancement)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.66/app.asar",
-  "sha256": "9af37f0f0067bb29aeab05728734122ea2afbe27e7d8766843181d1e470d83f0"
+  "version": "3.87.68",
+  "notes": "Correction majeure : les raccourcis bureau/barre des tâches et le lancement avec Windows pouvaient casser tout seuls après un redémarrage de l'app (surtout en version portable, qui s'extrait dans un dossier temporaire différent à chaque lancement). Les tâches planifiées visent maintenant un chemin stable. Bandeau de mise à jour disponible enfin affiché quand une nouvelle version sort.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.68/app.asar",
+  "sha256": "24b888ca62af9279077a5a5fd8fcdd782a00adde71b762840f87921e4c9e8166"
 }
