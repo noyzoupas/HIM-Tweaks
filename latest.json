@@ -1,6 +1,6 @@
 {
-  "version": "3.87.59",
-  "notes": "v3.87.59 : gain de FPS pour FiveM/Roblox/ROB RUN sur CPU Intel recent (coeurs P+E, 12e gen et plus) — l'option \"Jeu sur les coeurs physiques\" epinglait le jeu nulle part sur ces puces (ignoree silencieusement), elle detecte desormais le vrai type de coeur via Windows et epingle le jeu sur les coeurs P uniquement (les plus rapides), ce qui evite les micro-saccades quand le planificateur Windows colle un thread du jeu sur un coeur E",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.59/app.asar",
-  "sha256": "34356d4428c6f6b1928aa88b3717522c9614258f4b82452e5f57da315beeb046"
+  "version": "3.87.60",
+  "notes": "v3.87.60 : détection auto des CPU Intel hybrides (cœurs P/E) pour l'épinglage sur cœurs physiques en jeu (FiveM/Roblox/ROB RUN), + correction des fonds d'écran animés qui s'appliquaient sans erreur mais restaient invisibles sur certaines configs Windows 11",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.60/app.asar",
+  "sha256": "0c7fbcde74854fbeef8b0381902f09337a4d954cd01ec0287d9f10fd74ef980b"
 }
