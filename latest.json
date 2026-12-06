@@ -1,6 +1,6 @@
 {
-  "version": "3.87.62",
-  "notes": "v3.87.62 : nouveaux réglages réseau avancés — RSC désactivé + RSS réparti sur plusieurs cœurs (ping plus stable), et mode MSI pour la carte réseau",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.62/app.asar",
-  "sha256": "d0dbc0f6d9fe74c5a82427349bbeaa9cf93a49429fb3fb5b4f92a8b62855ed77"
+  "version": "3.87.63",
+  "notes": "v3.87.63 : debits d'enregistrement nettement revus a la baisse (ex: Haute qualite 40->18 Mbps, Standard 20->10 Mbps) pour des clips 2 a 4x plus legers a qualite quasi identique",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.63/app.asar",
+  "sha256": "934029bd027d81cb040b9f7712a28da3dbfd93374d7e55d057c1d39765e17b02"
 }
