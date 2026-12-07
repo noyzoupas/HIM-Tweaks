@@ -1,6 +1,6 @@
 {
-  "version": "3.87.73",
-  "notes": "Fix important : le redémarrage interne de l'app (bouton Redémarrer / après une mise à jour) pouvait échouer en silence en version portable — aucune fenêtre, rien dans les journaux (course avec le nettoyage du dossier temporaire d'extraction). Fix important : l'optimisation mémoire au lancement (Boost + FiveM) vidait la RAM active de TOUS les processus en arriere-plan y compris ceux ouverts (Discord, Voicemeeter, overlays...), ce qui faisait ramer/geler tout le PC au moment de lancer le jeu — elle ne touche plus qu'aux processus sans fenêtre visible.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.87.73/app.asar",
-  "sha256": "89bf3bb7d0f12185f4d9ceb834ede1c4101ab9ce8a330a42978080779413ec56"
+  "version": "3.88.0",
+  "notes": "Nouveauté : Aimlabs intégré ! 5 modes d'entraînement (Gridshot, Flick, Switch, Tracking, Esquive PvP façon FiveM), sensibilité et taille des cibles réglables, historique de tes parties avec carte de chaleur et relecture, classement public mensuel lié à ton compte Discord (bientôt en ligne, le serveur arrive dans les prochains jours).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.88.0/app.asar",
+  "sha256": "4b93d4d6c37a23348b23a1ca81f028a93ad351db2541bb13b12023fbf95a614e"
 }
