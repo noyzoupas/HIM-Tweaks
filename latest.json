@@ -1,6 +1,6 @@
 {
-  "version": "3.89.5",
-  "notes": "Aimlabs : les nouvelles cibles se recentrent maintenant en direct sur l'endroit où tu regardes à l'instant où elles apparaissent (au lieu d'un point fixe choisi au tout début), pour ne plus jamais apparaître hors de ton champ de vision pendant une partie. Zone de jeu légèrement réduite pour rester toujours bien visible, même sur un écran moins large.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.5/app.asar",
-  "sha256": "2d6b40abb9d2528086b6907a89c6301eb1307ce2af104cd433b4df9001876e57"
+  "version": "3.89.6",
+  "notes": "Correctif enregistrement : quand le réglage « Capturer uniquement une fenêtre précise » (ex: FiveM) était actif et que cette méthode plantait (erreur I/O ponctuelle, ça arrive), tout l'enregistrement s'arrêtait net sans aucun secours. Bascule automatique maintenant sur la capture plein écran classique si ça arrive, au lieu de tout arrêter.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.6/app.asar",
+  "sha256": "c06e4169c22c2d7cd252ee4440ac2107719a873007de701b17d48e33ece15900"
 }
