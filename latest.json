@@ -1,6 +1,6 @@
 {
-  "version": "3.89.0",
-  "notes": "Nouveau : zone d'entraînement Aimlabs en vraie 3D (type Aimlabs), grande fenêtre dédiée, choix de cible sphère ou mannequin, mouvement souris FPS avec verrouillage du curseur. Correctifs : fenêtre introuvable après mise à jour (verrou), relance qui échouait silencieusement sur les builds portables, gros ralentissements de tout le PC au lancement du Boost FiveM, et crash du FOV Flawless Widescreen (MSVCP100.dll).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.0/app.asar",
-  "sha256": "28192fa8fc247cb3da2489e67b029626f7bd5e05de4828a84fdac51818043d64"
+  "version": "3.89.1",
+  "notes": "Correctif : le bouton « Cliquer pour commencer » de la zone d'entraînement Aimlabs ne faisait rien pour certains (le script 3D ne se chargeait pas correctement une fois l'app installée). Le moteur 3D est maintenant livré en un seul fichier classique, sans ce risque de chargement. Ajout d'un message d'erreur visible à l'écran si jamais un souci survient encore, pour pouvoir le diagnostiquer vite.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.1/app.asar",
+  "sha256": "f96ad35ed5702f81129f8fe9e1ca3f2b5f9645b3d5fa18e137ce8fd6516e8219"
 }
