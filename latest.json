@@ -1,6 +1,6 @@
 {
-  "version": "3.88.0",
-  "notes": "Nouveauté : Aimlabs intégré ! 5 modes d'entraînement (Gridshot, Flick, Switch, Tracking, Esquive PvP façon FiveM), sensibilité et taille des cibles réglables, historique de tes parties avec carte de chaleur et relecture, classement public mensuel lié à ton compte Discord (bientôt en ligne, le serveur arrive dans les prochains jours).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.88.0/app.asar",
-  "sha256": "4b93d4d6c37a23348b23a1ca81f028a93ad351db2541bb13b12023fbf95a614e"
+  "version": "3.89.0",
+  "notes": "Nouveau : zone d'entraînement Aimlabs en vraie 3D (type Aimlabs), grande fenêtre dédiée, choix de cible sphère ou mannequin, mouvement souris FPS avec verrouillage du curseur. Correctifs : fenêtre introuvable après mise à jour (verrou), relance qui échouait silencieusement sur les builds portables, gros ralentissements de tout le PC au lancement du Boost FiveM, et crash du FOV Flawless Widescreen (MSVCP100.dll).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.0/app.asar",
+  "sha256": "28192fa8fc247cb3da2489e67b029626f7bd5e05de4828a84fdac51818043d64"
 }
