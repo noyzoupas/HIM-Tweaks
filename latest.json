@@ -1,6 +1,6 @@
 {
-  "version": "3.89.4",
-  "notes": "Aimlabs : les cibles apparaissent maintenant de façon régulière (plus de chevauchement entre cibles en mode Switch, plus de réapparitions au même endroit coup sur coup). Ajout d'un hit marker (petit X blanc) et d'un son grave à l'impact quand tu touches une cible, comme dans Aimlabs.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.4/app.asar",
-  "sha256": "a493e2bd0ad9e1fb4dede9d6acc42c3f39ccec51a6429acd401cccfb28ebb701"
+  "version": "3.89.5",
+  "notes": "Aimlabs : les nouvelles cibles se recentrent maintenant en direct sur l'endroit où tu regardes à l'instant où elles apparaissent (au lieu d'un point fixe choisi au tout début), pour ne plus jamais apparaître hors de ton champ de vision pendant une partie. Zone de jeu légèrement réduite pour rester toujours bien visible, même sur un écran moins large.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.5/app.asar",
+  "sha256": "2d6b40abb9d2528086b6907a89c6301eb1307ce2af104cd433b4df9001876e57"
 }
