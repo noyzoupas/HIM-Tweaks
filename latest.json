@@ -1,6 +1,6 @@
 {
-  "version": "3.89.6",
-  "notes": "Correctif enregistrement : quand le réglage « Capturer uniquement une fenêtre précise » (ex: FiveM) était actif et que cette méthode plantait (erreur I/O ponctuelle, ça arrive), tout l'enregistrement s'arrêtait net sans aucun secours. Bascule automatique maintenant sur la capture plein écran classique si ça arrive, au lieu de tout arrêter.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.6/app.asar",
-  "sha256": "c06e4169c22c2d7cd252ee4440ac2107719a873007de701b17d48e33ece15900"
+  "version": "3.89.7",
+  "notes": "Correctif enregistrement : si la détection de la carte graphique (NVENC/AMF/QuickSync) échouait une seule fois (pilote pas encore réveillé, session GPU prise par un autre programme, etc.), l'appli restait bloquée en encodage processeur jusqu'au redémarrage du PC. Maintenant ça retente automatiquement après quelques secondes au lieu de rester bloqué.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.7/app.asar",
+  "sha256": "b484a5fd40da2d9b9b75b039e9ed343f884c59bf4f618229501d5a823f332253"
 }
