@@ -1,6 +1,6 @@
 {
-  "version": "3.90.0",
-  "notes": "Aimlabs : impossible maintenant de tourner la caméra derrière toi — la zone d'entraînement reste bien devant, avec deux murs qui matérialisent visuellement la limite (comme une vraie salle fermée).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.90.0/app.asar",
-  "sha256": "93bf03e7897bb391555220c7cd5145f6d677b82463b553de7754e45b3c152e1c"
+  "version": "3.91.0",
+  "notes": "Nouveau : Mode Potato. Pousse les graphismes de FiveM, Roblox et ROB RUN au minimum directement dans le pilote NVIDIA (filtrage de texture, anisotropie, gestion d'énergie, V-Sync) — rien à installer, tout se fait depuis l'app en un clic (Low / Ultra Low). Fonctionne sur carte NVIDIA uniquement.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.91.0/app.asar",
+  "sha256": "49fb5d8959055e472ed913af58f9fdbbc493335e3abd908d822aa95c65bbf79b"
 }
