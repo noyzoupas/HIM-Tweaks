@@ -1,6 +1,6 @@
 {
-  "version": "3.92.0",
-  "notes": "🥔 Mode Potato : fini le bug « ERR createapp » (le pilote NVIDIA gère maintenant les profils déjà existants + vrais codes d'erreur si ça recoince) et la page a été refaite pour être claire (statut en haut, étapes 1-2-3). ✅ Fortnite et Valorant ajoutés partout : Mode Potato, boost + lancement direct depuis l'app. 🎯 Aimlabs : fix des cibles qui apparaissaient hors de portée sur le bord de l'écran (impossibles à toucher).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.92.0/app.asar",
-  "sha256": "a2981d06781e6eccc51775bd397801fcd6bf1de653f5cdb3f0f3faa2fa0490cb"
+  "version": "3.93.0",
+  "notes": "🛠️ Correctifs : fini le code -167 (exécutable déjà utilisé par un autre profil) en Mode Potato, le verrou « boost déjà en cours » qui pouvait rester bloqué, le message « FiveM détecté » qui s'affichait à tort sur les autres jeux, et le réglage « Optimiser avant de lancer » renommé car il s'applique à tous les jeux (pas que FiveM). 🎯 Indicateur de sélection de jeu plus clair en Mode Potato.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.93.0/app.asar",
+  "sha256": "4be2f656ffbf8282f828c4fd90e6fa6900f349ceff3b6a1dda26817eb842f302"
 }
