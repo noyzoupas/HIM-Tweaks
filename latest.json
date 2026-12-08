@@ -1,6 +1,6 @@
 {
-  "version": "3.93.0",
-  "notes": "🛠️ Correctifs : fini le code -167 (exécutable déjà utilisé par un autre profil) en Mode Potato, le verrou « boost déjà en cours » qui pouvait rester bloqué, le message « FiveM détecté » qui s'affichait à tort sur les autres jeux, et le réglage « Optimiser avant de lancer » renommé car il s'applique à tous les jeux (pas que FiveM). 🎯 Indicateur de sélection de jeu plus clair en Mode Potato.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.93.0/app.asar",
-  "sha256": "4be2f656ffbf8282f828c4fd90e6fa6900f349ceff3b6a1dda26817eb842f302"
+  "version": "3.94.0",
+  "notes": "🔧 Valorant introuvable corrigé : le vrai chemin d'installation de Riot Client est maintenant détecté automatiquement (plus besoin qu'il soit dans Program Files). 🔄 Mises à jour : l'app ne revérifiait plus rien une fois minimisée (donc jamais après avoir lancé un jeu) — corrigé. 🎮 GPU à 100% à l'ouverture de l'app : l'enregistreur de clips tournait en permanence par erreur (encodage GPU 24/7, même hors jeu) — corrigé, il ne tourne plus que pendant une vraie partie.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.94.0/app.asar",
+  "sha256": "bc46338ac1e888cef5515d2b88bb8b008f9c002c4021cded25c22f3574e7766d"
 }
