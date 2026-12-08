@@ -1,6 +1,6 @@
 {
-  "version": "3.89.7",
-  "notes": "Correctif enregistrement : si la détection de la carte graphique (NVENC/AMF/QuickSync) échouait une seule fois (pilote pas encore réveillé, session GPU prise par un autre programme, etc.), l'appli restait bloquée en encodage processeur jusqu'au redémarrage du PC. Maintenant ça retente automatiquement après quelques secondes au lieu de rester bloqué.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.89.7/app.asar",
-  "sha256": "b484a5fd40da2d9b9b75b039e9ed343f884c59bf4f618229501d5a823f332253"
+  "version": "3.90.0",
+  "notes": "Aimlabs : impossible maintenant de tourner la caméra derrière toi — la zone d'entraînement reste bien devant, avec deux murs qui matérialisent visuellement la limite (comme une vraie salle fermée).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.90.0/app.asar",
+  "sha256": "93bf03e7897bb391555220c7cd5145f6d677b82463b553de7754e45b3c152e1c"
 }
