@@ -1,6 +1,6 @@
 {
-  "version": "3.99.0",
-  "notes": "Correction d'un bug de fond important : l'enregistreur de clips pouvait rester actif en continu (encodeur GPU + ventilateurs à fond) même après avoir quitté le jeu, tant que le lanceur du jeu (FiveM, l'appli Roblox...) restait ouvert en arrière-plan — la vérification qui devait l'arrêter se basait sur la mauvaise information. Corrigé, avec une double vérification de sécurité en plus toutes les 2 minutes.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.99.0/app.asar",
-  "sha256": "0ab116a7927ce64b9b3e269c38dab9987469233c12c027e2d22f8b7ff910fc36"
+  "version": "3.100.0",
+  "notes": "Mode Potato Fortnite : le vrai effet « potato graphics » (textures plates, 0 input delay) ne vient pas du réglage pilote NVIDIA, qui ne fait qu'une différence subtile — il vient du fichier de réglages du jeu lui-même. HIM Tweaks édite maintenant directement ce fichier (comme le font les configs potato trouvées sur les réseaux), en plus du réglage pilote. Le jeu est fermé automatiquement pendant l'écriture (sinon Fortnite écraserait le changement en se fermant) ; les réglages d'origine sont sauvegardés pour pouvoir les restaurer en désactivant le Mode Potato.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.100.0/app.asar",
+  "sha256": "22c642ddd0f1fba75966fcfeeca5f212b18700e6605cea3895aa5d19e2544f63"
 }
