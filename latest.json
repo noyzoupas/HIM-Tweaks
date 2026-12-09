@@ -1,6 +1,6 @@
 {
-  "version": "3.96.0",
-  "notes": "Correction du bug Mode Potato (code -167) : le pilote NVIDIA stocke parfois des milliers de jeux dans son profil de base, et l'ancienne recherche ne regardait que les 64 premiers — Fortnite (et d'autres) pouvaient être plus loin dans la liste. La recherche parcourt maintenant toute la liste. Détection automatique de la carte graphique : sur AMD ou Intel, le mode Potato affiche maintenant clairement pourquoi ce n'est pas possible automatiquement (AMD ne propose pas d'équivalent public à l'API NVIDIA utilisée ici) au lieu d'essayer et d'échouer, avec l'astuce manuelle équivalente à faire soi-même.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.96.0/app.asar",
-  "sha256": "6afd8dde0c2eef7dbb547d387b59a277e225667fa065277d0bd3ca3e1f10e97d"
+  "version": "3.98.0",
+  "notes": "Correctifs Mode Potato : Fortnite/Valorant n'étaient jamais vraiment ciblés (une limite interne les faisait retomber sur FiveM), c'est corrigé. ROB RUN : son .exe peut s'appeler différemment selon la version installée, donc on exige maintenant qu'il tourne déjà pour lire son vrai nom (comme FiveM) au lieu de deviner et risquer le bug -167. Avertissement clair si le jeu était déjà ouvert au moment d'activer le Mode Potato (le pilote NVIDIA ne relit le réglage qu'au prochain lancement, donc il faut fermer puis relancer le jeu). Messages d'erreur plus détaillés en cas de nouveau blocage pour pouvoir le corriger plus vite.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.98.0/app.asar",
+  "sha256": "54174a2aadd492da7630a0416fe0a348c13c36f88170389c2eeb37aff83c4910"
 }
