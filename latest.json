@@ -1,6 +1,6 @@
 {
-  "version": "3.103.0",
-  "notes": "v3.103.0 : piste sérieuse pour le bruit/GPU à 100% même sans jeu ouvert. En creusant avec toi (ni fond animé, ni jeu lancé, juste Discord à 19%, et le fait qu'ouvrir le Gestionnaire des tâches arrête tout instantanément), j'ai trouvé que l'animation de neige de Noël dans la fenêtre principale ne se mettait en pause que via des événements du navigateur qui ne se déclenchent pas toujours de façon fiable selon comment la fenêtre est masquée/réduite sur certaines configs Windows - du coup l'animation (jusqu'à 160 flocons à chaque image, en continu) pouvait tourner pour rien pendant des heures. Ouvrir le Gestionnaire des tâches force Windows à recomposer les fenêtres, ce qui 'débloquait' la pause au passage - d'où l'impression que ça réparait le souci. J'ai ajouté un arrêt forcé, fiable, dès que la fenêtre perd le focus ou se réduit/masque. Je ne suis pas certain à 100% que c'était LA cause exacte vu que je ne peux rien tester sur Windows de mon côté, donc dis-moi si le bruit persiste après cette mise à jour - sinon on continue à chercher ensemble.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.103.0/app.asar",
-  "sha256": "c367e675535f58a7ef9f6c1941b1697fc82180abd4e0f207b762fa693e468ba1"
+  "version": "3.104.0",
+  "notes": "Correctif important : la zone d'entraînement Aimlabs faisait tourner la carte graphique à fond en arrière-plan en continu, même une fois l'entraînement terminé et la fenêtre cachée/minimisée (c'était la vraie cause du bruit de ventilo et de la charge GPU à 100% qui revenait sans raison apparente). Le rendu 3D s'arrête maintenant dès que la fenêtre n'est plus active/visible, et après quelques secondes d'inactivité.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.104.0/app.asar",
+  "sha256": "a35a78caaa55da55c9b77d2f823fac40753e41acbdc03368af1a98cbb99c8b64"
 }
