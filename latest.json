@@ -1,6 +1,6 @@
 {
-  "version": "3.95.0",
-  "notes": "Refonte complète de l'onglet Aimlabs : 4 nouveaux modes (Micro-flicks, Strafe tracking, Scénario FiveM, Chrono), mannequin plus détaillé (toujours générique, sans visage), personnalisation couleur/style de cible et son de hit (avec aperçu), nouvel onglet Progression (rang, défi du jour avec série, records personnels, courbe de progression), interface entièrement redessinée.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.95.0/app.asar",
-  "sha256": "ff5b09312e76fda22a66b20595d191d4ec7f174cc5067fc3af4055ab2d81b8be"
+  "version": "3.96.0",
+  "notes": "Correction du bug Mode Potato (code -167) : le pilote NVIDIA stocke parfois des milliers de jeux dans son profil de base, et l'ancienne recherche ne regardait que les 64 premiers — Fortnite (et d'autres) pouvaient être plus loin dans la liste. La recherche parcourt maintenant toute la liste. Détection automatique de la carte graphique : sur AMD ou Intel, le mode Potato affiche maintenant clairement pourquoi ce n'est pas possible automatiquement (AMD ne propose pas d'équivalent public à l'API NVIDIA utilisée ici) au lieu d'essayer et d'échouer, avec l'astuce manuelle équivalente à faire soi-même.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.96.0/app.asar",
+  "sha256": "6afd8dde0c2eef7dbb547d387b59a277e225667fa065277d0bd3ca3e1f10e97d"
 }
