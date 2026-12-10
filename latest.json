@@ -1,6 +1,6 @@
 {
-  "version": "3.105.0",
-  "notes": "Aimlabs : fini le double écran de réglages avant de lancer (mode/taille/durée/viseur étaient redemandés alors que déjà choisis dans l'onglet Jouer), viseur qui restait toujours affiché malgré le réglage, et couleur/style/son de cible qui pouvaient ne pas être pris en compte si cliqués juste avant de lancer.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.105.0/app.asar",
-  "sha256": "feda8ff7a362be9a5c5d4ea7fc7e348b2634b4cc4aed64af40c4e9c84b9a68fb"
+  "version": "3.106.0",
+  "notes": "Mode Potato : vrai réglage graphique (comme Fortnite/ROB RUN) pour FiveM aussi, en modifiant directement gta5_settings.xml — avant ça ne faisait qu'un réglage pilote NVIDIA subtil qui ne se voyait presque pas.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.106.0/app.asar",
+  "sha256": "cd984e787562f22b80a61f35686a9ac64fb252ce11fbcd517d0ab8e1677d6f56"
 }
