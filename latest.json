@@ -1,6 +1,6 @@
 {
-  "version": "3.104.0",
-  "notes": "Correctif important : la zone d'entraînement Aimlabs faisait tourner la carte graphique à fond en arrière-plan en continu, même une fois l'entraînement terminé et la fenêtre cachée/minimisée (c'était la vraie cause du bruit de ventilo et de la charge GPU à 100% qui revenait sans raison apparente). Le rendu 3D s'arrête maintenant dès que la fenêtre n'est plus active/visible, et après quelques secondes d'inactivité.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.104.0/app.asar",
-  "sha256": "a35a78caaa55da55c9b77d2f823fac40753e41acbdc03368af1a98cbb99c8b64"
+  "version": "3.105.0",
+  "notes": "Aimlabs : fini le double écran de réglages avant de lancer (mode/taille/durée/viseur étaient redemandés alors que déjà choisis dans l'onglet Jouer), viseur qui restait toujours affiché malgré le réglage, et couleur/style/son de cible qui pouvaient ne pas être pris en compte si cliqués juste avant de lancer.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.105.0/app.asar",
+  "sha256": "feda8ff7a362be9a5c5d4ea7fc7e348b2634b4cc4aed64af40c4e9c84b9a68fb"
 }
