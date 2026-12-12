@@ -1,6 +1,6 @@
 {
-  "version": "3.106.0",
-  "notes": "Mode Potato : vrai réglage graphique (comme Fortnite/ROB RUN) pour FiveM aussi, en modifiant directement gta5_settings.xml — avant ça ne faisait qu'un réglage pilote NVIDIA subtil qui ne se voyait presque pas.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.106.0/app.asar",
-  "sha256": "cd984e787562f22b80a61f35686a9ac64fb252ce11fbcd517d0ab8e1677d6f56"
+  "version": "3.106.1",
+  "notes": "Correctif important : l'optimisation FiveM pouvait faire planter/bloquer l'appli (HIM Tweaks semblait ne plus répondre) dans deux cas précis — fermeture trop brutale de FiveM pour le mode Potato (ferme maintenant le jeu en douceur d'abord), et un plantage Windows (DLL manquante) qui bloquait toute la séquence quand Flawless Widescreen n'a pas pu s'installer correctement (gère maintenant ça proprement avec un message clair au lieu de rester coincé).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.106.1/app.asar",
+  "sha256": "7ae4b6890a667c9e1ef118438a515ab6a3033d31f1bf93abc4f7813d39369ea7"
 }
