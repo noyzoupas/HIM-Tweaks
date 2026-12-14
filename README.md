@@ -1,7 +1,7 @@
 # HIM Tweaks — Téléchargement
 
 ## Windows
-Télécharge [`HIM-Tweaks-Windows.exe`](https://github.com/noyzoupas/HIM-Tweaks/raw/downloads/HIM-Tweaks-Windows.exe) (version portable, lance-le direct, rien à installer).
+Télécharge [`HIM-Tweaks-Setup.exe`](https://github.com/noyzoupas/HIM-Tweaks/raw/downloads/HIM-Tweaks-Setup.exe) (version portable, lance-le direct, rien à installer), ou passe par le [site](https://noyzoupas.github.io/HIM-Tweaks/).
 Si Windows SmartScreen affiche un avertissement : clique sur **Informations complémentaires** puis **Exécuter quand même**.
 
 L'app se met à jour automatiquement toute seule ensuite.
