@@ -1,6 +1,6 @@
 {
-  "version": "3.108.0",
-  "notes": "v3.108.0 : version Mac bien plus complète — réglages système natifs (animations, transparence, Dock, économiseur d'état...), gestion des applications au démarrage, aperçu de l'espace disque par volume, et actions rapides (libérer la mémoire, vider le DNS, relancer Finder/Dock). La page Optimiser (score + bouton tout optimiser) est maintenant visible sur Mac.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.108.0/app.asar",
-  "sha256": "81d04a3b30b4ef7b355b251d83c6cdb446d7b24f0bb0a0994395d633127e42e1"
+  "version": "3.109.0",
+  "notes": "v3.109.0 : nouveautés Mac — widget flottant déplaçable (CPU/RAM/batterie/heure), personnalisation complète du Dock (taille, position, effet, magnétisme, masquage auto...), volume système + pause Spotify/Musique, icône dans la barre de menu avec actions rapides.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.109.0/app.asar",
+  "sha256": "af09e1c006b5c2596b19deeb085f6b4ad4faf6a99d3f67b47145ddd0f3f67f00"
 }
