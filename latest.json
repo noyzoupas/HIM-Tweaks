@@ -1,6 +1,6 @@
 {
-  "version": "3.117.0",
-  "notes": "Île dynamique : repli expérimental pour afficher la lecture en cours de n'importe quelle appli (Deezer, YouTube dans le navigateur, VLC, etc.), pas seulement Spotify/Musique",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.117.0/app.asar",
-  "sha256": "b0d9f7133c9bebdf2f5dd237469b90f09290f95fd087bc3d1c1ca6443ef94f11"
+  "version": "3.118.0",
+  "notes": "Île dynamique : bascules rapides Wi-Fi, Bluetooth, AirDrop et mode avion directement depuis le panneau déplié",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.118.0/app.asar",
+  "sha256": "5aa744ed18e434ceee5e60d446836dc033544a5662ffacfcfe922c542b446001"
 }
