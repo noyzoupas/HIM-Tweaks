@@ -1,6 +1,6 @@
 {
-  "version": "3.113.0",
-  "notes": "v3.113.0 : HIM Tweaks peut se lancer tout seul à l'ouverture de session Mac, couleur d'accent et mode clair/sombre/auto du système, et CPU en direct affichable dans la barre de menu. Les réglages propres à Windows (démarrage planifié, cœurs physiques) sont masqués sur Mac.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.113.0/app.asar",
-  "sha256": "89865d9df7dfabf4a0f36b37270e0a70be6a4bccc9d2054ca0cf60b6dcbff5e0"
+  "version": "3.114.1",
+  "notes": "Widget personnalisable (CPU/RAM/batterie/réseau/ping/heure, taille et opacité réglables, couleur CPU selon la charge), carte Statut système (version macOS, puce, espace disque, dernière optimisation), et correction d'un bug où le changement de fond d'écran pouvait afficher à tort une erreur « Serveur de mise à jour »",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.114.1/app.asar",
+  "sha256": "216a6f6d1cd3b6df1352152d52fa6fcf55389ab880db8e7fc3f890d32bb06c38"
 }
