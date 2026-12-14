@@ -1,6 +1,6 @@
 {
-  "version": "3.118.0",
-  "notes": "Île dynamique : bascules rapides Wi-Fi, Bluetooth, AirDrop et mode avion directement depuis le panneau déplié",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.118.0/app.asar",
-  "sha256": "5aa744ed18e434ceee5e60d446836dc033544a5662ffacfcfe922c542b446001"
+  "version": "3.119.0",
+  "notes": "Sélecteur de fenêtres façon Windows (Option+Tab, avec Échap pour annuler et Entrée pour valider), et personnalisation de l'île dynamique (opacité réglable, icônes Wi-Fi/Bluetooth/AirDrop/mode avion réorganisables à la souris)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.119.0/app.asar",
+  "sha256": "0c66eaf7ef73c92ffe2c598e869d3ed95a2516ecf8bbb6ea67a5a3820bc4395d"
 }
