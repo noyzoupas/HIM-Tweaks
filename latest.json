@@ -1,6 +1,6 @@
 {
-  "version": "3.112.0",
-  "notes": "v3.112.0 : mise à jour automatique désormais disponible sur Mac aussi (comme sur Windows) — l'app n'a plus aucune dépendance spécifique à une plateforme dans son code, donc le même mécanisme (téléchargement + vérification + application au redémarrage, sans jamais toucher à l'appli installée tant que ce n'est pas vérifié) marche pour les deux. Cette version précise doit encore être téléchargée à la main une dernière fois sur Mac ; toutes les suivantes s'installeront seules.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.112.0/app.asar",
-  "sha256": "c48884de1700cfe998ee603ac9eab115184f7b8c2ee486d1b4ac42e147752e24"
+  "version": "3.113.0",
+  "notes": "v3.113.0 : HIM Tweaks peut se lancer tout seul à l'ouverture de session Mac, couleur d'accent et mode clair/sombre/auto du système, et CPU en direct affichable dans la barre de menu. Les réglages propres à Windows (démarrage planifié, cœurs physiques) sont masqués sur Mac.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.113.0/app.asar",
+  "sha256": "89865d9df7dfabf4a0f36b37270e0a70be6a4bccc9d2054ca0cf60b6dcbff5e0"
 }
