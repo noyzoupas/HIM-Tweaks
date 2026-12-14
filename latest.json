@@ -1,6 +1,6 @@
 {
-  "version": "3.109.0",
-  "notes": "v3.109.0 : nouveautés Mac — widget flottant déplaçable (CPU/RAM/batterie/heure), personnalisation complète du Dock (taille, position, effet, magnétisme, masquage auto...), volume système + pause Spotify/Musique, icône dans la barre de menu avec actions rapides.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.109.0/app.asar",
-  "sha256": "af09e1c006b5c2596b19deeb085f6b4ad4faf6a99d3f67b47145ddd0f3f67f00"
+  "version": "3.110.0",
+  "notes": "v3.110.0 : encore plus de réglages Mac — barre de menu (masquage auto, horloge 24h, secondes, % batterie), 10 nouveaux réglages (Finder, trackpad, corrections auto, corbeille, captures d'écran, coin actif), et un anti-veille manuel pour les sessions de jeu.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.110.0/app.asar",
+  "sha256": "53b5ecfb63f9a71fe732824aa5ecc531981c3a64effa62505f95cbf517ee3609"
 }
