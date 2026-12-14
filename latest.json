@@ -1,6 +1,6 @@
 {
-  "version": "3.107.0",
-  "notes": "Mac : la fermeture d'applications, le nettoyage (caches + corbeille), la mémoire, le réseau et le lancement de Roblox fonctionnent vraiment maintenant (adapté spécifiquement pour macOS, pas une copie de Windows). Les fonctionnalités qui n'existent pas sur Mac (FiveM, Fortnite, Valorant, ROB RUN, enregistreur de clips, diagnostic, outils avancés) sont masquées proprement au lieu d'afficher une erreur. Fonds d'écran : marche aussi sur Mac maintenant (version simplifiée).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.107.0/app.asar",
-  "sha256": "79250dec3431783f24688c2679b33bbaa0fd5328c3741b0cc13fe224471915f5"
+  "version": "3.108.0",
+  "notes": "v3.108.0 : version Mac bien plus complète — réglages système natifs (animations, transparence, Dock, économiseur d'état...), gestion des applications au démarrage, aperçu de l'espace disque par volume, et actions rapides (libérer la mémoire, vider le DNS, relancer Finder/Dock). La page Optimiser (score + bouton tout optimiser) est maintenant visible sur Mac.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.108.0/app.asar",
+  "sha256": "81d04a3b30b4ef7b355b251d83c6cdb446d7b24f0bb0a0994395d633127e42e1"
 }
