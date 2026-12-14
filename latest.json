@@ -1,6 +1,6 @@
 {
-  "version": "3.110.0",
-  "notes": "v3.110.0 : encore plus de réglages Mac — barre de menu (masquage auto, horloge 24h, secondes, % batterie), 10 nouveaux réglages (Finder, trackpad, corrections auto, corbeille, captures d'écran, coin actif), et un anti-veille manuel pour les sessions de jeu.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.110.0/app.asar",
-  "sha256": "53b5ecfb63f9a71fe732824aa5ecc531981c3a64effa62505f95cbf517ee3609"
+  "version": "3.111.0",
+  "notes": "v3.111.0 : rafraîchissement en direct des réglages Mac (disque, démarrage, batterie toutes les 6s + vérification immédiate après chaque changement), nettoyage encore plus poussé (logs, cache Xcode en plus des caches/corbeille).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.111.0/app.asar",
+  "sha256": "22cdbd6881da45d26385cf0c9cedaab8d5c2692ab04231f899a860a03d836a7b"
 }
