@@ -1,6 +1,6 @@
 {
-  "version": "3.115.0",
-  "notes": "Île dynamique Mac : une pilule animée en haut de l'écran (style Dynamic Island de l'iPhone) qui s'étend au survol pour afficher CPU/RAM/batterie/réseau/ping, indépendante du widget flottant existant",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.115.0/app.asar",
-  "sha256": "090cb3f8593fc97e31df62d5cbafe5996cfea885589ab60ee6be2df0d65ab572"
+  "version": "3.116.0",
+  "notes": "Île dynamique : affiche maintenant la lecture en cours (Spotify ou Musique/Apple Music) avec pochette, titre, artiste, barre de progression et contrôles précédent/lecture-pause/suivant",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.116.0/app.asar",
+  "sha256": "2f9706931841457275248fce856be200d75b73f7ad0bdfc6216a3f1b7d7f449f"
 }
