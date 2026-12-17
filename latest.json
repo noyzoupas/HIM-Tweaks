@@ -1,6 +1,6 @@
 {
-  "version": "3.125.0",
-  "notes": "v3.125.0 : salons vocaux d'équipe, modérateurs (déplacer en glisser-déposer, rendre muet, expulser), barres de connexion par pote, chrono du vocal, appels entrants avec sonnerie au choix, correctif d'affichage du champ « Ajouter un ami »",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.0/app.asar",
-  "sha256": "7541dd77d115a4aeee441a624051bdb5d0429ec14b9bba4cb5c262c5f19a9bd6"
+  "version": "3.125.1",
+  "notes": "v3.125.1 : le partage d'écran s'ouvre dans sa propre fenêtre (déplaçable, redimensionnable, épinglable au-dessus, plusieurs à la fois)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.1/app.asar",
+  "sha256": "ce02d1543f18abfc274bf78564b00f5ad51a3ca7b86087e867c9fe3ab345cef8"
 }
