@@ -1,6 +1,6 @@
 {
-  "version": "3.126.0",
-  "notes": "v3.126.0 : Mode Potato refait pour tous les jeux (Fortnite en mode Performance, FiveM, Roblox, ROB RUN corrigé) et sur toutes les cartes graphiques ; ajout d'amis et demandes rangés dans un petit panneau discret",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.126.0/app.asar",
-  "sha256": "6c5d7bf2a87fc8f48514d3208d95d3cb3ec4bb7fe742cfcfa085bb18b2ba968a"
+  "version": "3.126.1",
+  "notes": "v3.126.1 : nouvelle qualité de clips « Extrême » pour les gros PC (natif jusqu'en 4K, 120 i/s, 70 Mbps, H.265, encodeur réglé qualité, son 320 kbit/s)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.126.1/app.asar",
+  "sha256": "75cd8f6a0ebf3fdc9ba99964a160a8c3757a9122e7f54fd4df09e11866a29a27"
 }
