@@ -1,6 +1,6 @@
 {
-  "version": "3.121.0",
-  "notes": "Accueil : nouveautés avec les notes de version et état des services (serveur HIM, mises à jour, Discord, FiveM). Historique complet des mises à jour (accueil et Paramètres). Aimlabs déplacé dans Outils. Nouvelle carte « Gains réels par config » sur la page Optimiser. L'icône épinglée dans la barre des tâches ne demande plus les droits administrateur à chaque clic.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.121.0/app.asar",
-  "sha256": "a430d5c6c6d9ee09428252e437dc2ee8ac8c7d0503011bcfb3cc3e56c47ea2ea"
+  "version": "3.121.1",
+  "notes": "Correctif voix : l'optimisation ne ferme plus Discord (ça éjectait du vocal) et ne baisse plus sa priorité, et la purge de RAM ne touche plus au moteur audio de Windows ni aux logiciels audio/vocal (Voicemeeter, SteelSeries Sonar, NVIDIA Broadcast…).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.121.1/app.asar",
+  "sha256": "42bf1eb956dbf33987aa12dfbb93c90379be5d4b959bbd3c0afe2566897e9df7"
 }
