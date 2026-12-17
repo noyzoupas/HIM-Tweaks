@@ -1,6 +1,6 @@
 {
-  "version": "3.124.1",
-  "notes": "v3.124.1 : partage d'écran, équipes et pseudos : message clair si le serveur n'est pas à jour, erreurs de partage affichées",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.1/app.asar",
-  "sha256": "799c405fe93f23539d6b7c60367797bd999cad7e9ddb32265cd5fa83b93cc158"
+  "version": "3.124.2",
+  "notes": "v3.124.2 : connexion au vocal bien plus rapide, partage d'écran en meilleure qualité (jusqu'à 1440p 60 i/s), plus bloqué après la fin d'un partage",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.2/app.asar",
+  "sha256": "303caefb717f0915183b9baf20b344b64dc141ff89cb801257e0aed44f92314f"
 }
