@@ -1,6 +1,6 @@
 {
-  "version": "3.125.3",
-  "notes": "v3.125.3 : overlay du vocal stable (la liste ne se réaffiche plus à chaque prise de parole, seule la couleur change)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.3/app.asar",
-  "sha256": "b0364daf7b11d10eceb5feb1f68079bc040505fcd1b19be8b8ecce43d38547d9"
+  "version": "3.125.4",
+  "notes": "v3.125.4 : overlay « EN DIRECT » avec qui regarde ton partage, page Amis bien plus fluide et réactive, vocal plus léger en mémoire",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.4/app.asar",
+  "sha256": "d724af051b9ab11a93f0bb30bd4a440603e75646399598521bba70926358ee40"
 }
