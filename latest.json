@@ -1,6 +1,6 @@
 {
-  "version": "3.120.1",
-  "notes": "Correctif : les raccourcis (bureau, menu Démarrer, barre des tâches) ouvrent de nouveau HIM Tweaks même quand il tourne en arrière-plan, et un simple clic sur l'icône près de l'horloge suffit pour l'ouvrir",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.120.1/app.asar",
-  "sha256": "998a039fc191cd636c5c8cbcd1bc0ad6409998eec27a48e94f78a616dc54f8cd"
+  "version": "3.120.2",
+  "notes": "Les mises à jour se proposent de nouveau : dès qu'une nouvelle version est téléchargée, un bandeau « Mise à jour prête » propose de redémarrer tout de suite ou plus tard. Corrige aussi un blocage possible du redémarrage sur Mac.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.120.2/app.asar",
+  "sha256": "e5ec24ddeb5028063abdc4b1f377faf9f4bbd95401f07f3dd3862a4bdba4cf48"
 }
