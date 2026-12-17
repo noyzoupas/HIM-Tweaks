@@ -1,6 +1,6 @@
 {
-  "version": "3.123.0",
-  "notes": "v3.123.0 : onglet Amis (code ami, qui joue à quoi) + groupes vocaux entre potes, réglages synchronisés entre PC, rôles Discord automatiques",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.123.0/app.asar",
-  "sha256": "51037a1a301485ca9c2fc1f5f4f0fef8bcd976ae09b8da457f0bb1bc6015e980"
+  "version": "3.123.1",
+  "notes": "v3.123.1 : Mode Potato réparé (un seul interrupteur, réglages du tuto NVIDIA, Fortnite passé en DirectX 11) + vrais sons du vocal (rejoindre, micro, casque, invitations)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.123.1/app.asar",
+  "sha256": "e8a9ed5fe8d164a8807611a7f2c231352bb1f6c9d91ab9aef0a5ea58406c7a02"
 }
