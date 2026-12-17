@@ -1,6 +1,6 @@
 {
-  "version": "3.125.1",
-  "notes": "v3.125.1 : le partage d'écran s'ouvre dans sa propre fenêtre (déplaçable, redimensionnable, épinglable au-dessus, plusieurs à la fois)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.1/app.asar",
-  "sha256": "ce02d1543f18abfc274bf78564b00f5ad51a3ca7b86087e867c9fe3ab345cef8"
+  "version": "3.125.2",
+  "notes": "v3.125.2 : nouvelle fenêtre d'appel entrant, plus sobre et dans le style de l'app",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.2/app.asar",
+  "sha256": "1858f874e1f3f4c4f42e8e8797c414c7adec1f98f34784d3e9b1c52247415f0e"
 }
