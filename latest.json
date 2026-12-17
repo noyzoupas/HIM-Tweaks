@@ -1,6 +1,6 @@
 {
-  "version": "3.122.0",
-  "notes": "Accès discret au panneau admin par mot de passe (vérifié par le serveur). Clips : tu peux garder ton ancien pilote NVIDIA, l'appli installe et teste une version de l'enregistreur compatible avec les anciens pilotes pour enregistrer quand même avec ta carte graphique.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.122.0/app.asar",
-  "sha256": "f0dfa5a04b5cd2bd48aa6e4d2b47d7df77ed218e54f24a9ea60c85f39356eb86"
+  "version": "3.122.1",
+  "notes": "Accès admin discret déplacé dans Paramètres → À propos (sur la barre du haut, les clics agrandissaient la fenêtre). Texte « À propos » corrigé sur les données envoyées.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.122.1/app.asar",
+  "sha256": "607d77159512490cc6457284758ea29fc3dc7a99d4dafbce813bb5c200d03c3f"
 }
