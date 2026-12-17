@@ -1,6 +1,6 @@
 {
-  "version": "3.121.2",
-  "notes": "Admin : graphiques refaits (axes, dates, valeurs au survol, période 7/30/90 jours, connectés par heure, répartition versions/pays/systèmes/cartes graphiques) et vrais joueurs actifs par jour. Codes d'accès réparés (plus de « undefined ») avec liste et révocation. Correctif de sécurité : un code d'accès inventé n'ouvre plus l'appli.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.121.2/app.asar",
-  "sha256": "60f3a2d7c5459fce6a0dadacb2b86076e845358dce56e6592e129b2ffc7a158e"
+  "version": "3.121.3",
+  "notes": "Clips : quand le pilote NVIDIA est trop ancien pour enregistrer avec la carte graphique, l'appli le dit clairement (pilote installé et version nécessaire), propose de le mettre à jour et de retester en un clic, au lieu de proposer seulement le processeur sans explication.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.121.3/app.asar",
+  "sha256": "1d58c472be4a3ff3958b4b84049b1e56c909d12b9d0ddbfb89112abd0285ac6b"
 }
