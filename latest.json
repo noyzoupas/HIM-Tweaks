@@ -1,6 +1,6 @@
 {
-  "version": "3.121.1",
-  "notes": "Correctif voix : l'optimisation ne ferme plus Discord (ça éjectait du vocal) et ne baisse plus sa priorité, et la purge de RAM ne touche plus au moteur audio de Windows ni aux logiciels audio/vocal (Voicemeeter, SteelSeries Sonar, NVIDIA Broadcast…).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.121.1/app.asar",
-  "sha256": "42bf1eb956dbf33987aa12dfbb93c90379be5d4b959bbd3c0afe2566897e9df7"
+  "version": "3.121.2",
+  "notes": "Admin : graphiques refaits (axes, dates, valeurs au survol, période 7/30/90 jours, connectés par heure, répartition versions/pays/systèmes/cartes graphiques) et vrais joueurs actifs par jour. Codes d'accès réparés (plus de « undefined ») avec liste et révocation. Correctif de sécurité : un code d'accès inventé n'ouvre plus l'appli.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.121.2/app.asar",
+  "sha256": "60f3a2d7c5459fce6a0dadacb2b86076e845358dce56e6592e129b2ffc7a158e"
 }
