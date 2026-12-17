@@ -1,6 +1,6 @@
 {
-  "version": "3.124.0",
-  "notes": "v3.124.0 : amis par pseudo, équipes avec vocal permanent, partage d'écran, overlay en jeu, appuyer pour parler, suppression de bruit IA, rejoindre la partie d'un pote (FiveM, Roblox, ROB RUN)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.0/app.asar",
-  "sha256": "6becfdb6cccac55ac6a4400d5c583a637e15af1a329715c5563383df4d3e60c8"
+  "version": "3.124.1",
+  "notes": "v3.124.1 : partage d'écran, équipes et pseudos : message clair si le serveur n'est pas à jour, erreurs de partage affichées",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.1/app.asar",
+  "sha256": "799c405fe93f23539d6b7c60367797bd999cad7e9ddb32265cd5fa83b93cc158"
 }
