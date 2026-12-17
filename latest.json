@@ -1,6 +1,6 @@
 {
-  "version": "3.126.1",
-  "notes": "v3.126.1 : nouvelle qualité de clips « Extrême » pour les gros PC (natif jusqu'en 4K, 120 i/s, 70 Mbps, H.265, encodeur réglé qualité, son 320 kbit/s)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.126.1/app.asar",
-  "sha256": "75cd8f6a0ebf3fdc9ba99964a160a8c3757a9122e7f54fd4df09e11866a29a27"
+  "version": "3.126.2",
+  "notes": "Interface mise en veille quand HIM Tweaks est caché ou réduit : beaucoup moins de RAM en arrière-plan et en jeu",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.126.2/app.asar",
+  "sha256": "406712176103be30c6987039dfc2ee8d1ada0155533f93eb253959440c1ce890"
 }
