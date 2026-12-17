@@ -1,6 +1,6 @@
 {
-  "version": "3.122.2",
-  "notes": "v3.122.2 : clips réparés (le tampon ne redémarre plus en boucle, clips à la bonne durée)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.122.2/app.asar",
-  "sha256": "edb91ed8524f56b640693498cef642f807c149e49e539ea79c32343d29c436f0"
+  "version": "3.122.3",
+  "notes": "v3.122.3 : cliquer sur la version en haut n'agrandit plus la fenêtre (5 clics = accès admin)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.122.3/app.asar",
+  "sha256": "d88ab1d31acc1eb4c30c4af32b95da8ad1a33906f2b0b97bc049b5d350fbcbe2"
 }
