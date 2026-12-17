@@ -1,6 +1,6 @@
 {
-  "version": "3.122.3",
-  "notes": "v3.122.3 : cliquer sur la version en haut n'agrandit plus la fenêtre (5 clics = accès admin)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.122.3/app.asar",
-  "sha256": "d88ab1d31acc1eb4c30c4af32b95da8ad1a33906f2b0b97bc049b5d350fbcbe2"
+  "version": "3.123.0",
+  "notes": "v3.123.0 : onglet Amis (code ami, qui joue à quoi) + groupes vocaux entre potes, réglages synchronisés entre PC, rôles Discord automatiques",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.123.0/app.asar",
+  "sha256": "51037a1a301485ca9c2fc1f5f4f0fef8bcd976ae09b8da457f0bb1bc6015e980"
 }
