@@ -1,6 +1,6 @@
 {
-  "version": "3.127.0",
-  "notes": "Nouvel onglet Mode Potato : une carte par jeu, un bouton, l'état actif bien visible",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.127.0/app.asar",
-  "sha256": "5b63c0bf93add140378c03f028b3a884a24885367ff3921c75721d0da579ec54"
+  "version": "3.127.2",
+  "notes": "Mode Potato : images des jeux sur les cartes, profil NVIDIA façon Profile Inspector prêt dès le premier lancement, réglages encore plus bas sur Fortnite, FiveM et Roblox",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.127.2/app.asar",
+  "sha256": "ed9ed2d46a32b015be1fa30bd347b201202fc89817a6a0e07c1ac919d6cfdf44"
 }
