@@ -1,6 +1,6 @@
 {
-  "version": "3.120.3",
-  "notes": "53 nouveaux fonds d'écran : animes (Sasuke, Zoro, Luffy, Tanjiro, Akaza, Evangelion…), football, photos et abstrait. Focus, Samouraï aux cornes et Garage de supercars passent en 4K. Tous les nouveaux fonds sont en 16:9 : ils remplissent l'écran sans bandes noires.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.120.3/app.asar",
-  "sha256": "def48794d46bb32a3667edf798382f74133e549888f0cf971c26c72ac96b5b00"
+  "version": "3.121.0",
+  "notes": "Accueil : nouveautés avec les notes de version et état des services (serveur HIM, mises à jour, Discord, FiveM). Historique complet des mises à jour (accueil et Paramètres). Aimlabs déplacé dans Outils. Nouvelle carte « Gains réels par config » sur la page Optimiser. L'icône épinglée dans la barre des tâches ne demande plus les droits administrateur à chaque clic.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.121.0/app.asar",
+  "sha256": "a430d5c6c6d9ee09428252e437dc2ee8ac8c7d0503011bcfb3cc3e56c47ea2ea"
 }
