@@ -1,6 +1,6 @@
 {
-  "version": "3.124.4",
-  "notes": "v3.124.4 : vocal optimisé (suppression de bruit sur le fil audio temps réel, overlay caché quand personne ne parle pour ne pas gêner le jeu, partage d'écran en H.264 meilleure qualité) + les 53 nouveaux fonds d'écran",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.4/app.asar",
-  "sha256": "213b8665fdb898a9684264e4c816753d3e57c6907f982a9389a7b2643ee35a7c"
+  "version": "3.124.5",
+  "notes": "v3.124.5 : réglages du vocal épurés (boutons d'écoute des sons retirés)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.5/app.asar",
+  "sha256": "0a2fd4152a44b54c610db58037a44b6677b9cdc39014abc33c2b6a12ee79ee84"
 }
