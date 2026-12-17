@@ -1,6 +1,6 @@
 {
-  "version": "3.125.4",
-  "notes": "v3.125.4 : overlay « EN DIRECT » avec qui regarde ton partage, page Amis bien plus fluide et réactive, vocal plus léger en mémoire",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.4/app.asar",
-  "sha256": "d724af051b9ab11a93f0bb30bd4a440603e75646399598521bba70926358ee40"
+  "version": "3.126.0",
+  "notes": "v3.126.0 : Mode Potato refait pour tous les jeux (Fortnite en mode Performance, FiveM, Roblox, ROB RUN corrigé) et sur toutes les cartes graphiques ; ajout d'amis et demandes rangés dans un petit panneau discret",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.126.0/app.asar",
+  "sha256": "6c5d7bf2a87fc8f48514d3208d95d3cb3ec4bb7fe742cfcfa085bb18b2ba968a"
 }
