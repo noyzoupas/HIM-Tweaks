@@ -1,6 +1,6 @@
 {
-  "version": "3.126.3",
-  "notes": "Détection des jeux, stats GPU et ping de l'overlay sans relancer de programmes en boucle (moins de micro-saccades), optimisations Fortnite",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.126.3/app.asar",
-  "sha256": "d57592cbd16c979749e5cfdd9c9ff22bd4b67d9fe473dd4e5259822a183111bb"
+  "version": "3.127.0",
+  "notes": "Nouvel onglet Mode Potato : une carte par jeu, un bouton, l'état actif bien visible",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.127.0/app.asar",
+  "sha256": "5b63c0bf93add140378c03f028b3a884a24885367ff3921c75721d0da579ec54"
 }
