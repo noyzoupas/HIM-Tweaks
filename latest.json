@@ -1,6 +1,6 @@
 {
-  "version": "3.121.3",
-  "notes": "Clips : quand le pilote NVIDIA est trop ancien pour enregistrer avec la carte graphique, l'appli le dit clairement (pilote installé et version nécessaire), propose de le mettre à jour et de retester en un clic, au lieu de proposer seulement le processeur sans explication.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.121.3/app.asar",
-  "sha256": "1d58c472be4a3ff3958b4b84049b1e56c909d12b9d0ddbfb89112abd0285ac6b"
+  "version": "3.122.0",
+  "notes": "Accès discret au panneau admin par mot de passe (vérifié par le serveur). Clips : tu peux garder ton ancien pilote NVIDIA, l'appli installe et teste une version de l'enregistreur compatible avec les anciens pilotes pour enregistrer quand même avec ta carte graphique.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.122.0/app.asar",
+  "sha256": "f0dfa5a04b5cd2bd48aa6e4d2b47d7df77ed218e54f24a9ea60c85f39356eb86"
 }
