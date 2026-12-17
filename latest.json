@@ -1,6 +1,6 @@
 {
-  "version": "3.124.5",
-  "notes": "v3.124.5 : réglages du vocal épurés (boutons d'écoute des sons retirés)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.5/app.asar",
-  "sha256": "0a2fd4152a44b54c610db58037a44b6677b9cdc39014abc33c2b6a12ee79ee84"
+  "version": "3.125.0",
+  "notes": "v3.125.0 : salons vocaux d'équipe, modérateurs (déplacer en glisser-déposer, rendre muet, expulser), barres de connexion par pote, chrono du vocal, appels entrants avec sonnerie au choix, correctif d'affichage du champ « Ajouter un ami »",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.0/app.asar",
+  "sha256": "7541dd77d115a4aeee441a624051bdb5d0429ec14b9bba4cb5c262c5f19a9bd6"
 }
