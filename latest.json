@@ -1,6 +1,6 @@
 {
-  "version": "3.120.2",
-  "notes": "Les mises à jour se proposent de nouveau : dès qu'une nouvelle version est téléchargée, un bandeau « Mise à jour prête » propose de redémarrer tout de suite ou plus tard. Corrige aussi un blocage possible du redémarrage sur Mac.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.120.2/app.asar",
-  "sha256": "e5ec24ddeb5028063abdc4b1f377faf9f4bbd95401f07f3dd3862a4bdba4cf48"
+  "version": "3.120.3",
+  "notes": "53 nouveaux fonds d'écran : animes (Sasuke, Zoro, Luffy, Tanjiro, Akaza, Evangelion…), football, photos et abstrait. Focus, Samouraï aux cornes et Garage de supercars passent en 4K. Tous les nouveaux fonds sont en 16:9 : ils remplissent l'écran sans bandes noires.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.120.3/app.asar",
+  "sha256": "def48794d46bb32a3667edf798382f74133e549888f0cf971c26c72ac96b5b00"
 }
