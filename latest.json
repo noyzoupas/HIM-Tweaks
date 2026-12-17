@@ -1,6 +1,6 @@
 {
-  "version": "3.120.0",
-  "notes": "Avis plus intuitifs : étoiles dorées qui s'allument au survol, ton propre avis épinglé en haut de la liste, petite bulle discrète pour donner ton avis (Plus tard / Ne plus demander), texte de confidentialité adapté au Mac",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.120.0/app.asar",
-  "sha256": "2052018da80c399a9f4ed8a8a35c1f9a62dce106d9afaeb4a4ac2de1be53a7da"
+  "version": "3.120.1",
+  "notes": "Correctif : les raccourcis (bureau, menu Démarrer, barre des tâches) ouvrent de nouveau HIM Tweaks même quand il tourne en arrière-plan, et un simple clic sur l'icône près de l'horloge suffit pour l'ouvrir",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.120.1/app.asar",
+  "sha256": "998a039fc191cd636c5c8cbcd1bc0ad6409998eec27a48e94f78a616dc54f8cd"
 }
