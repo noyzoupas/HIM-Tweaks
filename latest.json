@@ -1,6 +1,6 @@
 {
-  "version": "3.126.2",
-  "notes": "Interface mise en veille quand HIM Tweaks est caché ou réduit : beaucoup moins de RAM en arrière-plan et en jeu",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.126.2/app.asar",
-  "sha256": "406712176103be30c6987039dfc2ee8d1ada0155533f93eb253959440c1ce890"
+  "version": "3.126.3",
+  "notes": "Détection des jeux, stats GPU et ping de l'overlay sans relancer de programmes en boucle (moins de micro-saccades), optimisations Fortnite",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.126.3/app.asar",
+  "sha256": "d57592cbd16c979749e5cfdd9c9ff22bd4b67d9fe473dd4e5259822a183111bb"
 }
