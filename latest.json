@@ -1,6 +1,6 @@
 {
-  "version": "3.122.1",
-  "notes": "Accès admin discret déplacé dans Paramètres → À propos (sur la barre du haut, les clics agrandissaient la fenêtre). Texte « À propos » corrigé sur les données envoyées.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.122.1/app.asar",
-  "sha256": "607d77159512490cc6457284758ea29fc3dc7a99d4dafbce813bb5c200d03c3f"
+  "version": "3.122.2",
+  "notes": "v3.122.2 : clips réparés (le tampon ne redémarre plus en boucle, clips à la bonne durée)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.122.2/app.asar",
+  "sha256": "edb91ed8524f56b640693498cef642f807c149e49e539ea79c32343d29c436f0"
 }
