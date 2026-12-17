@@ -1,6 +1,6 @@
 {
-  "version": "3.124.2",
-  "notes": "v3.124.2 : connexion au vocal bien plus rapide, partage d'écran en meilleure qualité (jusqu'à 1440p 60 i/s), plus bloqué après la fin d'un partage",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.2/app.asar",
-  "sha256": "303caefb717f0915183b9baf20b344b64dc141ff89cb801257e0aed44f92314f"
+  "version": "3.124.3",
+  "notes": "Fonds d'écran : 53 nouveaux fonds (animes, football, photos, abstrait), dont 41 en haute qualité : agrandis par IA en 2560×1440, nets et sans artefacts de compression. Focus, Samouraï aux cornes et Garage de supercars passent en 4K. Tous sont en 16:9 : ils remplissent l'écran sans bandes noires.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.124.3/app.asar",
+  "sha256": "b08d425d82df6915dd7d0a37012701a61ed8b54ba4ed695d767180207a422ec0"
 }
