@@ -1,6 +1,6 @@
 {
-  "version": "3.125.2",
-  "notes": "v3.125.2 : nouvelle fenêtre d'appel entrant, plus sobre et dans le style de l'app",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.2/app.asar",
-  "sha256": "1858f874e1f3f4c4f42e8e8797c414c7adec1f98f34784d3e9b1c52247415f0e"
+  "version": "3.125.3",
+  "notes": "v3.125.3 : overlay du vocal stable (la liste ne se réaffiche plus à chaque prise de parole, seule la couleur change)",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.125.3/app.asar",
+  "sha256": "b0364daf7b11d10eceb5feb1f68079bc040505fcd1b19be8b8ecce43d38547d9"
 }
