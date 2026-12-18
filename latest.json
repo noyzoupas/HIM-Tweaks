@@ -1,6 +1,6 @@
 {
-  "version": "3.129.1",
-  "notes": "Écran de choix de formule corrigé (les cases et le bouton Enregistrer marchent), installeur plus léger",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.1/app.asar",
-  "sha256": "a6c45e4ec303f99aadb1c626953d690842dfc0ed65427e3ade1d16bc764eaf6c"
+  "version": "3.129.2",
+  "notes": "Mode Potato ROB RUN : flou des textures repris de ton fichier .nip (LOD +15, comme NVIDIA Profile Inspector).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.2/app.asar",
+  "sha256": "6b99baa6bc6ce96e976f0042ce09f5a55faee39d77bd055080157904684f318a"
 }
