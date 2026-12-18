@@ -1,6 +1,6 @@
 {
-  "version": "3.128.0",
-  "notes": "Messages privés, appels 1 à 1 avec historique et appels manqués, statuts, activité des amis, profils, favoris, blocage, salons texte d'équipe ; correction des clips saccadés en qualité Extrême ; correction du démarrage de ROB RUN (erreur 0xc000007b)",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.128.0/app.asar",
-  "sha256": "1b8908fcbaca5d675744f153c55d8c8d8dca2cb09358ca4b8287b08c5b956723"
+  "version": "3.129.0",
+  "notes": "Nouvel écran de choix : HIM Lite, Complet ou Sur mesure (modules coupés = ni affichés ni lancés), mode Optimise et disparais ; chiffrement de bout en bout des messages privés",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.0/app.asar",
+  "sha256": "0ec4935f40def3092de53cccbb2d0e630d0418ec4d1734bfa08f6f770876da42"
 }
