@@ -1,6 +1,6 @@
 {
-  "version": "3.127.2",
-  "notes": "Mode Potato : images des jeux sur les cartes, profil NVIDIA façon Profile Inspector prêt dès le premier lancement, réglages encore plus bas sur Fortnite, FiveM et Roblox",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.127.2/app.asar",
-  "sha256": "ed9ed2d46a32b015be1fa30bd347b201202fc89817a6a0e07c1ac919d6cfdf44"
+  "version": "3.127.3",
+  "notes": "31 nouveaux fonds d'écran en haute qualité (2560×1440, agrandis par IA) : animes, Spider-Man, Lego, Fortnite, Sonic, paysages… Plus un fond animé en pixel art.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.127.3/app.asar",
+  "sha256": "40c03a92064eb994ac82d112315d44edda13a773bd7848167459d22a5b463745"
 }
