@@ -1,6 +1,6 @@
 {
-  "version": "3.129.2",
-  "notes": "Mode Potato ROB RUN : flou des textures repris de ton fichier .nip (LOD +15, comme NVIDIA Profile Inspector).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.2/app.asar",
-  "sha256": "6b99baa6bc6ce96e976f0042ce09f5a55faee39d77bd055080157904684f318a"
+  "version": "3.129.3",
+  "notes": "107 fonds d'écran refaits en 2560×1440 avec un agrandissement par IA : plus nets, sans artefacts de compression.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.3/app.asar",
+  "sha256": "ff0c766f22194a3c4545873d919eb643f46c98acab3a3f7041628a99dd8d4b97"
 }
