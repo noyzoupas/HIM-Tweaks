@@ -1,13 +1,13 @@
 {
-  "version": "0.42.0",
+  "version": "0.43.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "0144a20b712aa10816a4c863789791ce95acc209aa5d21ac46895871f4c35e3e",
+  "sha256": "88733aeffaad11adec90b6a4b31afe0773f15a7b2a91b0517d198e5c896a8f18",
   "notes": [
-    "Mode Potato en maintenance (il revient bientôt, refait)",
-    "Connexion Discord corrigée",
-    "Packs de réglages + page Optimiser refaite",
-    "Connexion : un verdict clair",
-    "Benchmark plus fiable"
+    "Réglages offerts dans chaque pack (alimentation, latence, démarrage, jeux)",
+    "Plus de gel de la fenêtre pendant l'optimisation",
+    "Connexion Discord : boutons « Ouvrir à nouveau », « Copier le lien », « Annuler »",
+    "Accès VIP / packs appliqués en moins de 2 minutes",
+    "Avis affichés tout de suite"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
