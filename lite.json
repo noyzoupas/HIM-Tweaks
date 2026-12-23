@@ -1,7 +1,7 @@
 {
   "version": "0.40.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "bee5473b1a6df4913209e17b1c834b0aa6ffb5b40e6f70f9b957f974a642385d",
+  "sha256": "0e051506a42bec988896abc0ff0b01ad955d02d0d8685b2b3e6e99e8a7e16880",
   "notes": "Application en anglais (Paramètres › Langue), fond d'écran adapté à chaque écran (vertical, ultra-large).",
   "api": "https://him-api.himtweaks.workers.dev"
 }
