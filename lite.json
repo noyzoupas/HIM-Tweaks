@@ -1,1 +1,14 @@
-{"version": "0.39.0", "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe", "sha256": "446811acd0c0c2fe1b159841ef5b734ae6b7ba63dfa4629e83a231671fb413a5", "notes": ["Optimisation globale complète : 71 réglages appliqués d'un coup, apparence Windows comprise", "Nouveau : économies d'énergie coupées partout, stockage SSD/HDD optimisé, Spotify allégé", "Moins de processus : Edge en arrière-plan et Widgets coupés", "Mises à jour Windows sous contrôle (grosses mises à jour reportées, plus de pilotes imposés)", "Game Bar : capture en arrière-plan coupée"], "api": "https://him-api.himtweaks.workers.dev"}
+{
+  "version": "0.41.0",
+  "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
+  "sha256": "8673f486c64d7a392b441ccbc4b8448bed920f0a67a1b66523b4a2f106fa06bd",
+  "notes": [
+    "L'app s'ouvre sur Optimiser, en premier dans le menu",
+    "Packs de réglages + page Optimiser refaite",
+    "4 nouveaux réglages latence",
+    "Connexion : un verdict clair",
+    "Benchmark plus fiable (pause après optimisation, meilleur de 2 essais)",
+    "Fond de l'app en qualité d'origine"
+  ],
+  "api": "https://him-api.himtweaks.workers.dev"
+}
