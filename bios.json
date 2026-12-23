@@ -1,11 +1,10 @@
 {
-  "version": "3.2.7",
+  "version": "3.2.8",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "06792d3cf49aadecbf903e1606ab32be67d5ddb151204575c667e7d4db9c87c0",
+  "sha256": "6a88b7021451a087bc5678ce8a3c00302c87ffedf943f8868e472a74109561a6",
   "notes": [
-    "L'app détecte toute seule pourquoi la lecture du BIOS échoue (Intégrité mémoire ou carte non compatible)",
-    "Alerte si ton BIOS a déjà un overclock manuel : conseil de repartir des réglages par défaut",
-    "Diagnostic exporté : contient maintenant l'erreur exacte de SCEWIN",
-    "Messages plus honnêtes selon ta carte mère"
+    "Mise à jour 100 % invisible (plus de fenêtre noire pendant l'installation)",
+    "Détection auto de la cause quand la lecture du BIOS échoue",
+    "Alerte si le BIOS a déjà un overclock manuel"
   ]
 }
