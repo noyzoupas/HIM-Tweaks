@@ -1,13 +1,13 @@
 {
-  "version": "0.43.0",
+  "version": "0.44.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "88733aeffaad11adec90b6a4b31afe0773f15a7b2a91b0517d198e5c896a8f18",
+  "sha256": "df321ecf757c036ea38b7e3d7b6de930e58c289eb6585382d5e56e4d823673e2",
   "notes": [
-    "Réglages offerts dans chaque pack (alimentation, latence, démarrage, jeux)",
-    "Plus de gel de la fenêtre pendant l'optimisation",
-    "Connexion Discord : boutons « Ouvrir à nouveau », « Copier le lien », « Annuler »",
-    "Accès VIP / packs appliqués en moins de 2 minutes",
-    "Avis affichés tout de suite"
+    "Optimisation : plus de blocage (un réglage trop long est arrêté au bout de 2 min 30)",
+    "Compteur d'optimisation en % et état affiché tout de suite au lancement",
+    "Réglages verrouillés masqués",
+    "Code d'accès pour les comptes Discord ado",
+    "Boutons de la fenêtre sans fond"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
