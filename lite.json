@@ -1,15 +1,13 @@
 {
-  "version": "0.41.1",
+  "version": "0.42.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "e0af5d11be5e782527f7108654d26465f7177b6e294947299cffba81baae3396",
+  "sha256": "0144a20b712aa10816a4c863789791ce95acc209aa5d21ac46895871f4c35e3e",
   "notes": [
-    "Connexion Discord corrigée (l'app restait bloquée après « Connecté »)",
-    "L'app s'ouvre sur Optimiser, en premier dans le menu",
+    "Mode Potato en maintenance (il revient bientôt, refait)",
+    "Connexion Discord corrigée",
     "Packs de réglages + page Optimiser refaite",
-    "4 nouveaux réglages latence",
     "Connexion : un verdict clair",
-    "Benchmark plus fiable",
-    "Fond de l'app en qualité d'origine"
+    "Benchmark plus fiable"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
