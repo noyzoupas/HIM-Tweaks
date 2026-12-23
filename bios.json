@@ -1,0 +1,12 @@
+{
+  "version": "3.2.6",
+  "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
+  "sha256": "9bd4bf29f823d9f3727be9ae325b2a4ee050484311df0c435257ba3aa44bdeca",
+  "notes": [
+    "Mises à jour automatiques : HIM Bios se met à jour tout seul",
+    "Bouton « Rechercher une mise à jour » dans l'Aide pour forcer la maj",
+    "Diagnostic envoyé au serveur en cas d'échec (on voit ce qui bloque)",
+    "Étapes BIOS détaillées selon la marque de ta carte mère",
+    "Correction du lancement après l'installation"
+  ]
+}
