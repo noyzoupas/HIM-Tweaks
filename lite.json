@@ -1,7 +1,14 @@
 {
-  "version": "0.40.0",
+  "version": "0.41.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "0e051506a42bec988896abc0ff0b01ad955d02d0d8685b2b3e6e99e8a7e16880",
-  "notes": "Application en anglais (Paramètres › Langue), fond d'écran adapté à chaque écran (vertical, ultra-large).",
+  "sha256": "8673f486c64d7a392b441ccbc4b8448bed920f0a67a1b66523b4a2f106fa06bd",
+  "notes": [
+    "L'app s'ouvre sur Optimiser, en premier dans le menu",
+    "Packs de réglages + page Optimiser refaite",
+    "4 nouveaux réglages latence",
+    "Connexion : un verdict clair",
+    "Benchmark plus fiable (pause après optimisation, meilleur de 2 essais)",
+    "Fond de l'app en qualité d'origine"
+  ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
