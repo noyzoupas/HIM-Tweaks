@@ -1,10 +1,9 @@
 {
-  "version": "3.4.0",
+  "version": "3.5.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "283e25b3aa8f90e2ddb8c16905dbf3c994551edf80f2a1bb2435287b42fc23fd",
+  "sha256": "254b6396a36af18a4b19a13769f2a7ec9f117c302565b6489029d41668a952e0",
   "notes": [
-    "Securite : l'opti BIOS ne se lance plus sur un materiel incompatible (PC portable, carte non montee) — fini les ecrans qui figent",
-    "Avertissement clair si une protection Windows peut bloquer la lecture du BIOS",
-    "Ton PC n'est jamais modifie pendant la lecture du BIOS"
+    "Mise a jour obligatoire : au lancement, HIM Bios se met a jour tout seul (plus personne sur une vieille version)",
+    "Inclut le correctif anti-gel (materiel incompatible bloque avant la lecture du BIOS)"
   ]
 }
