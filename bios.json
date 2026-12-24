@@ -1,10 +1,10 @@
 {
-  "version": "3.6.0",
+  "version": "3.7.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "b74e7c2f4c5525917460eba70ab8ef0c5116d061dc8d937cee08dd6f09f50d00",
+  "sha256": "9dc2b2492e7b8d15e69295276304396a604cdc9e811366cac72b2c23a0f1bd77",
   "notes": [
-    "Attente 24h : bel ecran compte a rebours au centre qui descend tout seul et debloque l'opti a zero",
-    "Mise a jour obligatoire au lancement",
-    "Garde-fou materiel anti-gel"
+    "Ecran de mise a jour plus clair (indicateur de telechargement, ne reste plus bloque)",
+    "Opti BIOS desactivee sur Windows Insider Preview (evite le gel)",
+    "Compte a rebours 24h + garde-fou anti-gel"
   ]
 }
