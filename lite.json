@@ -1,9 +1,9 @@
 {
-  "version": "0.57.0",
+  "version": "0.58.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "7d1c3ae3e385aa10ea68a0522680a5a00e280e889283755d2df0e532f6fbbb75",
+  "sha256": "faca22a19e75dc7f9c23ebe60fb35f9781236f93acad21449e31ac7b110f31b6",
   "notes": [
-    "Opti Fortnite competitive : qualite du son faible, ombres/post-process/effets au minimum, flou et herbe off, encart FPS/reseau masque, low-latency Nvidia off (reversible, resolution et distance d'affichage non touchees)"
+    "Mise a jour obligatoire au lancement (comme HIM Bios) : plus personne sur une vieille version"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
