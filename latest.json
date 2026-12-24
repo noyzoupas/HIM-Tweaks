@@ -1,6 +1,6 @@
 {
-  "version": "3.129.5",
-  "notes": "Fonds d'écran : 6 doublons supprimés.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.5/app.asar",
-  "sha256": "85c18300665fb90dec4053d985d9966851f4cf45f57da62c57927f1e8580879b"
+  "version": "3.129.6",
+  "notes": "Fonds d'écran : retrait des 3 fonds avec l'ancien logo HIM Tweaks.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.6/app.asar",
+  "sha256": "36643f03fc3327ee5794444689add66d0271d523faa2d1e2ccdef982e4473bf9"
 }
