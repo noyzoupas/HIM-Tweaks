@@ -1,10 +1,10 @@
 {
-  "version": "0.49.0",
+  "version": "0.50.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "9aa38f21d9ab42facb844d77ae3890617b6c3c7774eeb14d397d41dbb4aa8edf",
+  "sha256": "cb8f65799e18b77c17a1bd5834ca19d724d89c9741503e3a3c3b7beea4b7e92e",
   "notes": [
-    "Le fond d'ecran HIM se met bien a jour a chaque optimisation",
-    "Bouton Remettre comme avant : affichage corrige"
+    "Fonds d'ecran en qualite maximale (plus de compression Windows)",
+    "Avis : debloque un pack d'optimisation gratuit au choix"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
