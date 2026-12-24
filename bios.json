@@ -1,9 +1,10 @@
 {
-  "version": "3.5.0",
+  "version": "3.6.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "254b6396a36af18a4b19a13769f2a7ec9f117c302565b6489029d41668a952e0",
+  "sha256": "b74e7c2f4c5525917460eba70ab8ef0c5116d061dc8d937cee08dd6f09f50d00",
   "notes": [
-    "Mise a jour obligatoire : au lancement, HIM Bios se met a jour tout seul (plus personne sur une vieille version)",
-    "Inclut le correctif anti-gel (materiel incompatible bloque avant la lecture du BIOS)"
+    "Attente 24h : bel ecran compte a rebours au centre qui descend tout seul et debloque l'opti a zero",
+    "Mise a jour obligatoire au lancement",
+    "Garde-fou materiel anti-gel"
   ]
 }
