@@ -1,9 +1,9 @@
 {
-  "version": "3.9.0",
+  "version": "3.10.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "36ce33fb33aaf917fd9248983d2c0121f259ace1908e73e3746a30a449ad6024",
+  "sha256": "12ed559071be631a0930bedd3e96a4d195ecc1f8d562055be9a0c02a4de0e03a",
   "notes": [
-    "Spinner de l'ecran de verification corrige (ne s'affiche plus comme un trait)",
-    "Verification de compatibilite apres connexion, compte a rebours 24h, maj obligatoire"
+    "Fin du faux message 'rejoins le serveur' alors que tu es deja membre",
+    "La verification d'appartenance Discord retente avant de conclure (anti rate-limit)"
   ]
 }
