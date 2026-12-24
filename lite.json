@@ -1,10 +1,10 @@
 {
-  "version": "0.53.0",
+  "version": "0.54.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "9787f31e522d7d3b123b9d484984668e5a21b88a6f527d8b09e2d62042f920cd",
+  "sha256": "cb5a97fd5d4c6d399bea923a2ebf17c5c2c5819cf7db45a37f85b09be7b02842",
   "notes": [
-    "Icone correcte dans la barre des taches (fini la 2e icone)",
-    "Raccourci cree sur le bureau au premier lancement"
+    "Pack Son : detection corrigee (il ne redemande plus de refaire apres redemarrage)",
+    "Compteurs d'optimisations plus coherents"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
