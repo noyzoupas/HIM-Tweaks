@@ -1,10 +1,10 @@
 {
-  "version": "0.51.0",
+  "version": "0.52.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "2475b8a7161225d6494dbe8c36b0f30b205ba4ebaafc9d226455672f7cae4112",
+  "sha256": "98625b6982b1031ef875fe8c773eb08f96834107afc1afddb44f6532e20c18b0",
   "notes": [
-    "Nouveau Pack Son : priorite audio, fin du ducking Discord, zero coupure",
-    "Avis : popup au centre pour choisir ton pack offert"
+    "Pack Son enrichi : 5 reglages (priorite audio, ducking, services, sons systeme, Bluetooth)",
+    "Popup pack offert redessine + correction de l'affichage des cartes"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
