@@ -1,13 +1,11 @@
 {
-  "version": "0.44.0",
+  "version": "0.45.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "df321ecf757c036ea38b7e3d7b6de930e58c289eb6585382d5e56e4d823673e2",
+  "sha256": "95a6747c34342f468a15570837b63bbb14dfb9223d027911d11686892bf65602",
   "notes": [
-    "Optimisation : plus de blocage (un réglage trop long est arrêté au bout de 2 min 30)",
-    "Compteur d'optimisation en % et état affiché tout de suite au lancement",
-    "Réglages verrouillés masqués",
-    "Code d'accès pour les comptes Discord ado",
-    "Boutons de la fenêtre sans fond"
+    "Anti-partage : un compte Discord = un seul PC (demande une réinit au staff pour changer de PC)",
+    "Message clair si ton compte est déjà utilisé ailleurs",
+    "Bouton admin « Libérer le PC »"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
