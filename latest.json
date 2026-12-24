@@ -1,6 +1,6 @@
 {
-  "version": "3.129.6",
-  "notes": "Fonds d'écran : retrait des 3 fonds avec l'ancien logo HIM Tweaks.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.6/app.asar",
-  "sha256": "36643f03fc3327ee5794444689add66d0271d523faa2d1e2ccdef982e4473bf9"
+  "version": "3.129.7",
+  "notes": "Fonds d'écran : retrait de la catégorie HIM Tweaks (anciens fonds).",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.7/app.asar",
+  "sha256": "7f4266a055af55e16800161590fa95a4fff942639c7f42fbfabd2faa6a5781ea"
 }
