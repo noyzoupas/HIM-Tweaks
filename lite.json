@@ -1,9 +1,9 @@
 {
-  "version": "0.58.0",
+  "version": "0.59.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "faca22a19e75dc7f9c23ebe60fb35f9781236f93acad21449e31ac7b110f31b6",
+  "sha256": "d30c96d70f92d16041f689a4b9226e476ca48436e8f34696ac56f9924f89d8a8",
   "notes": [
-    "Mise a jour obligatoire au lancement (comme HIM Bios) : plus personne sur une vieille version"
+    "Correction importante : la detection des optimisations etait cassee (tout affichait 0 meme apres optimisation). Les compteurs sont de nouveau justes."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
