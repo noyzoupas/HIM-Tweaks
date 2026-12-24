@@ -1,10 +1,10 @@
 {
-  "version": "0.52.0",
+  "version": "0.53.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "98625b6982b1031ef875fe8c773eb08f96834107afc1afddb44f6532e20c18b0",
+  "sha256": "9787f31e522d7d3b123b9d484984668e5a21b88a6f527d8b09e2d62042f920cd",
   "notes": [
-    "Pack Son enrichi : 5 reglages (priorite audio, ducking, services, sons systeme, Bluetooth)",
-    "Popup pack offert redessine + correction de l'affichage des cartes"
+    "Icone correcte dans la barre des taches (fini la 2e icone)",
+    "Raccourci cree sur le bureau au premier lancement"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
