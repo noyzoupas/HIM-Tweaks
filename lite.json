@@ -1,10 +1,10 @@
 {
-  "version": "0.54.0",
+  "version": "0.55.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "cb5a97fd5d4c6d399bea923a2ebf17c5c2c5819cf7db45a37f85b09be7b02842",
+  "sha256": "53b88aa99c7b0748aa08600f0fb81b96de9b55946f06612e738caebc040c16bd",
   "notes": [
-    "Pack Son : detection corrigee (il ne redemande plus de refaire apres redemarrage)",
-    "Compteurs d'optimisations plus coherents"
+    "Au premier lancement, le compteur affiche bien 0 optimisation faite (plus de faux 'deja fait')",
+    "Il montre le nombre de reglages disponibles a activer"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
