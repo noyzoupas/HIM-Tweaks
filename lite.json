@@ -1,10 +1,10 @@
 {
-  "version": "0.45.0",
+  "version": "0.46.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "95a6747c34342f468a15570837b63bbb14dfb9223d027911d11686892bf65602",
+  "sha256": "57ecdd0d8e789e957d826771cc3858e40e46ae60bbf89287b7b84b6bce53d27a",
   "notes": [
     "Nouvelles optimisations et corrections de bugs",
-    "Améliorations de performance"
+    "Améliorations de performance et de stabilité"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
