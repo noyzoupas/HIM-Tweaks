@@ -1,9 +1,9 @@
 {
-  "version": "0.60.0",
+  "version": "0.61.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "b02a131357aba0c01dfaf4a99b0ed63e6d99557fac50960d416f0775a504ccfe",
+  "sha256": "e899627a78d59136016dfd48584c3134710b35b97bf332253e97080af4b32ae8",
   "notes": [
-    "Cartes des packs non debloques : le texte et le bouton 'Debloquer' ne se chevauchent plus (bouton passe en dessous)"
+    "Les optis QoS DSCP 46 (Fortnite, Roblox, ROB RUN) ne sont plus appliquees en auto : elles pouvaient empecher le jeu de se lancer (anti-cheat/box). Elles passent en option manuelle avec avertissement."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
