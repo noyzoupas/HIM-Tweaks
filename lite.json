@@ -1,7 +1,7 @@
 {
-  "version": "0.46.0",
+  "version": "0.47.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "57ecdd0d8e789e957d826771cc3858e40e46ae60bbf89287b7b84b6bce53d27a",
+  "sha256": "d4c5cda2842ddf4ce0be560c5623ad94fe833feb1ab2b60761b703708efaff20",
   "notes": [
     "Nouvelles optimisations et corrections de bugs",
     "Améliorations de performance et de stabilité"
