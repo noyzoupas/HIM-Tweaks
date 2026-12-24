@@ -1,10 +1,10 @@
 {
-  "version": "3.2.9",
+  "version": "3.2.11",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "05416a7742db45438e186dbeeee250ba152ec26b603b98e5814b87d23b0bde56",
+  "sha256": "939c7c7361cdedc7087e3197a60b93e6436835a697724213a8a97e96ec6610ef",
   "notes": [
-    "Écran de fin honnête : plus de « BIOS optimisé » quand rien n'a été appliqué",
-    "Sécurité renforcée (verrous Electron : débogage et extraction bloqués)",
-    "Correctifs d'affichage (alerte overclock, bannière de mise à jour)"
+    "Anti-partage : un compte Discord = un seul PC (demande une réinit au staff pour changer de PC)",
+    "Écran de fin honnête + sécurité renforcée",
+    "Correctifs d'affichage"
   ]
 }
