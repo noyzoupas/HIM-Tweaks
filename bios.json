@@ -1,9 +1,9 @@
 {
-  "version": "3.8.0",
+  "version": "3.9.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "430d6422090f4509735bd0d37c102d046047bb26235f35aeaeceb1a7760b3873",
+  "sha256": "36ce33fb33aaf917fd9248983d2c0121f259ace1908e73e3746a30a449ad6024",
   "notes": [
-    "Apres la connexion : un ecran verifie la compatibilite de ton PC, puis t'emmene vers le compteur 24h, l'app, ou un message clair si c'est pas compatible",
-    "Compte a rebours 24h + detection Insider + maj obligatoire"
+    "Spinner de l'ecran de verification corrige (ne s'affiche plus comme un trait)",
+    "Verification de compatibilite apres connexion, compte a rebours 24h, maj obligatoire"
   ]
 }
