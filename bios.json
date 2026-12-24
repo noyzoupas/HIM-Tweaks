@@ -1,10 +1,9 @@
 {
-  "version": "3.7.0",
+  "version": "3.8.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "9dc2b2492e7b8d15e69295276304396a604cdc9e811366cac72b2c23a0f1bd77",
+  "sha256": "430d6422090f4509735bd0d37c102d046047bb26235f35aeaeceb1a7760b3873",
   "notes": [
-    "Ecran de mise a jour plus clair (indicateur de telechargement, ne reste plus bloque)",
-    "Opti BIOS desactivee sur Windows Insider Preview (evite le gel)",
-    "Compte a rebours 24h + garde-fou anti-gel"
+    "Apres la connexion : un ecran verifie la compatibilite de ton PC, puis t'emmene vers le compteur 24h, l'app, ou un message clair si c'est pas compatible",
+    "Compte a rebours 24h + detection Insider + maj obligatoire"
   ]
 }
