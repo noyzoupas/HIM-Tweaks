@@ -1,6 +1,6 @@
 {
-  "version": "3.129.4",
-  "notes": "2 nouveaux fonds d'écran Guts (Berserk) en haute qualité, 2560×1440.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.4/app.asar",
-  "sha256": "e0e03083c6ef772123898d1cea6ac15709e7285ce340a066021eee2c87bbff2b"
+  "version": "3.129.5",
+  "notes": "Fonds d'écran : 6 doublons supprimés.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.5/app.asar",
+  "sha256": "85c18300665fb90dec4053d985d9966851f4cf45f57da62c57927f1e8580879b"
 }
