@@ -1,10 +1,10 @@
 {
-  "version": "3.2.11",
+  "version": "3.3.1",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Bios-Setup.exe",
-  "sha256": "939c7c7361cdedc7087e3197a60b93e6436835a697724213a8a97e96ec6610ef",
+  "sha256": "2ed5658d450196d938de5633da59abbace74c03f258a941954bd660ca374ae40",
   "notes": [
-    "Améliorations de stabilité et de performance",
-    "Corrections de bugs d'affichage",
+    "Nouveau : bouton pour desactiver le XMP si un jeu plante ou te kick pour « memoire »",
+    "Ameliorations de stabilite",
     "Optimisations internes"
   ]
 }
