@@ -1,10 +1,9 @@
 {
-  "version": "0.55.0",
+  "version": "0.56.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "53b88aa99c7b0748aa08600f0fb81b96de9b55946f06612e738caebc040c16bd",
+  "sha256": "6ddf90d5ade47ab17bdfec1b87b082dabf7c5e9d1030e2c741ff85df3338cd53",
   "notes": [
-    "Au premier lancement, le compteur affiche bien 0 optimisation faite (plus de faux 'deja fait')",
-    "Il montre le nombre de reglages disponibles a activer"
+    "Nouvelle opti Fortnite : son faible, encart FPS/reseau masque, low-latency Nvidia off (reversible)"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
