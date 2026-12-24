@@ -3,9 +3,8 @@
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
   "sha256": "95a6747c34342f468a15570837b63bbb14dfb9223d027911d11686892bf65602",
   "notes": [
-    "Anti-partage : un compte Discord = un seul PC (demande une réinit au staff pour changer de PC)",
-    "Message clair si ton compte est déjà utilisé ailleurs",
-    "Bouton admin « Libérer le PC »"
+    "Nouvelles optimisations et corrections de bugs",
+    "Améliorations de performance"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
