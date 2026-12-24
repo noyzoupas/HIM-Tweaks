@@ -1,10 +1,10 @@
 {
-  "version": "0.50.0",
+  "version": "0.51.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "cb8f65799e18b77c17a1bd5834ca19d724d89c9741503e3a3c3b7beea4b7e92e",
+  "sha256": "2475b8a7161225d6494dbe8c36b0f30b205ba4ebaafc9d226455672f7cae4112",
   "notes": [
-    "Fonds d'ecran en qualite maximale (plus de compression Windows)",
-    "Avis : debloque un pack d'optimisation gratuit au choix"
+    "Nouveau Pack Son : priorite audio, fin du ducking Discord, zero coupure",
+    "Avis : popup au centre pour choisir ton pack offert"
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
