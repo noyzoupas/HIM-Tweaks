@@ -1,6 +1,6 @@
 {
-  "version": "3.129.7",
-  "notes": "Fonds d'écran : retrait de la catégorie HIM Tweaks (anciens fonds).",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.7/app.asar",
-  "sha256": "7f4266a055af55e16800161590fa95a4fff942639c7f42fbfabd2faa6a5781ea"
+  "version": "3.129.8",
+  "notes": "Clips qui buggaient a la lecture (parfois lus comme du 240 fps par Discord/navigateur) : corrige. La cadence est remise a la bonne valeur, sans toucher aux clips deja corrects.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.8/app.asar",
+  "sha256": "7b5fb50204566b78707a8af89a30919c3d2ed40868199a85ff880e186f77db5d"
 }
