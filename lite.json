@@ -1,9 +1,9 @@
 {
-  "version": "0.63.3",
+  "version": "0.63.4",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "e70e107ed583a3dc2fdc7a436f1d84d75606e1094353e3e5008ed7b6cd13ee4b",
+  "sha256": "83868ca20e7ffd25a5b6ff2add095f89a799b576d9748c3742d06deba41a07af",
   "notes": [
-    "Clips : fin des micro-saccades (surtout sur les longs clips). Les segments sont reassembles en cadence constante, les images sont reespacees regulierement. Sauvegarde un peu plus longue car reencodage."
+    "Clips : retour a la sauvegarde rapide et pleine qualite (le reencodage de la 0.63.3 compressait trop et bloquait). La fluidite sera corrigee autrement."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
