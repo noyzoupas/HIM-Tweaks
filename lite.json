@@ -1,9 +1,9 @@
 {
-  "version": "0.62.0",
+  "version": "0.63.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "d0e139a584dea7c5ecaf3243d7f08898dc86e82e78be3d8d902e70db155da9b8",
+  "sha256": "022c722b4855e96e9f73f2ea5ce431bf9cf4a7da749df3547f9371d6a3421d1d",
   "notes": [
-    "Retrait du Benchmark et de l'onglet Rapports : l'optimisation s'applique directement, sans mesure avant/apres."
+    "Clips : le micro (voix) est maintenant enregistre et mixe avec le son du jeu, avec reduction de bruit. Reglable dans l'onglet Clips (option Micro)."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
