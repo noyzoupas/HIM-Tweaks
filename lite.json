@@ -1,9 +1,9 @@
 {
-  "version": "0.63.2",
+  "version": "0.63.3",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "c33c7afcb61f16544f87d67a8e015074bfa122b5e6565428105dfca6cefe4571",
+  "sha256": "e70e107ed583a3dc2fdc7a436f1d84d75606e1094353e3e5008ed7b6cd13ee4b",
   "notes": [
-    "Clips : correction des longs clips qui saccadaient avec le micro (audio cale sur la video, filtre lourd retire)."
+    "Clips : fin des micro-saccades (surtout sur les longs clips). Les segments sont reassembles en cadence constante, les images sont reespacees regulierement. Sauvegarde un peu plus longue car reencodage."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
