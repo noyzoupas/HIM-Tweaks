@@ -1,10 +1,9 @@
 {
-  "version": "0.63.1",
+  "version": "0.63.2",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "d2786f0b5607eeb9d1d68050da37b735e0b9e54247284eca1eb1ff3e86f4ff61",
+  "sha256": "c33c7afcb61f16544f87d67a8e015074bfa122b5e6565428105dfca6cefe4571",
   "notes": [
-    "Clips : le micro (voix) est enregistre et mixe avec le son du jeu (reduction de bruit), reglable dans l'onglet Clips.",
-    "Correction d'affichage : les options Son / Micro / Seulement en jeu passent sur leur propre ligne."
+    "Clips : correction des longs clips qui saccadaient avec le micro (audio cale sur la video, filtre lourd retire)."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
