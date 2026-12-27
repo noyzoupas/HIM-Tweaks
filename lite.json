@@ -1,10 +1,10 @@
 {
-  "version": "0.63.6",
+  "version": "0.63.8",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "7a08e99a860e4ddb550b7f00eba97527237c2b7ddb2d75b32f09f135d40ab165",
+  "sha256": "621eaedfc4abc8a2dafb55da9ecf60012040eecaa30b795ad444d32622559e6e",
   "notes": [
-    "Clips fluides : fin des micro-saccades aux jointures de segments (sans reencodage, pleine qualite, sauvegarde rapide).",
-    "Optimisation : bouton grise \u00ab C'est optimise \u00bb quand tout est fait, et \u00ab Activer les X nouvelles \u00bb quand une mise a jour ajoute des reglages."
+    "Clips : AV1 retire (trop lourd a decoder, ca freezait a la lecture). Tout passe en H.265 (ou H.264), lisible partout. Les utilisateurs en AV1 basculent automatiquement en H.265.",
+    "Optimisation : bouton grise C'est optimise quand tout est fait, et Activer les X nouvelles apres une mise a jour."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
