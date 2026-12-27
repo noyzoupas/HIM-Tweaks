@@ -1,9 +1,10 @@
 {
-  "version": "0.63.4",
+  "version": "0.63.6",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "83868ca20e7ffd25a5b6ff2add095f89a799b576d9748c3742d06deba41a07af",
+  "sha256": "7a08e99a860e4ddb550b7f00eba97527237c2b7ddb2d75b32f09f135d40ab165",
   "notes": [
-    "Clips : retour a la sauvegarde rapide et pleine qualite (le reencodage de la 0.63.3 compressait trop et bloquait). La fluidite sera corrigee autrement."
+    "Clips fluides : fin des micro-saccades aux jointures de segments (sans reencodage, pleine qualite, sauvegarde rapide).",
+    "Optimisation : bouton grise \u00ab C'est optimise \u00bb quand tout est fait, et \u00ab Activer les X nouvelles \u00bb quand une mise a jour ajoute des reglages."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
