@@ -1,6 +1,6 @@
 {
-  "version": "3.129.8",
-  "notes": "Clips qui buggaient a la lecture (parfois lus comme du 240 fps par Discord/navigateur) : corrige. La cadence est remise a la bonne valeur, sans toucher aux clips deja corrects.",
-  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.8/app.asar",
-  "sha256": "7b5fb50204566b78707a8af89a30919c3d2ed40868199a85ff880e186f77db5d"
+  "version": "3.129.9",
+  "notes": "Benchmark retire de l'application (bouton et section). L'optimisation et les rapports ne changent pas.",
+  "asar": "https://raw.githubusercontent.com/noyzoupas/him-tweaks/downloads/releases/v3.129.9/app.asar",
+  "sha256": "5bea6412bd46e7685d0888fffd318f4048438d3fec28a438851b88ae35c1d014"
 }
