@@ -1,10 +1,10 @@
 {
-  "version": "0.64.2",
+  "version": "0.64.3",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "7e2a6c0857f6cd66a1f19e8a3d953b32cd0d85daefec2787cec893441e5739c4",
+  "sha256": "edad89bf0bbc1570785dab2b69498bb3e109b535c75fd76ef65ed29e10b27d6d",
   "notes": [
-    "Nouveaux reglages reseau : TIME_WAIT, ports, NetBIOS, LLMNR, Teredo, Wake-on-LAN, tampons carte.",
-    "Tous reversibles. Optimisations servies par le serveur."
+    "Version stable. Mise a jour plus fiable (reessai automatique).",
+    "Test de connexion : box et DNS. Optimisations protegees."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
