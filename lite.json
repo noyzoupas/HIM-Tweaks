@@ -1,10 +1,10 @@
 {
-  "version": "0.64.0",
+  "version": "0.64.1",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "d019fdd81103681d30cd2e2fc680f085c1e4ba32bdad65a0e2ab426f341f1d49",
+  "sha256": "423564be062a0d86520e06a5fab233899763306716c83275bc040003e926fa1a",
   "notes": [
-    "Protection : les optimisations ne sont plus dans l'application, elles viennent du serveur apres connexion.",
-    "Aucun changement visible pour toi."
+    "Test de connexion ameliore : ping de la box et vitesse DNS en plus du ping, gigue et perte.",
+    "Optimisations protegees (servies par le serveur)."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
