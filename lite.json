@@ -1,10 +1,10 @@
 {
-  "version": "0.63.10",
+  "version": "0.64.0",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "505bb2bf5800bee4da519f8f6c1c1ff2f5b9021b8a7512022f3d77219895fed7",
+  "sha256": "d019fdd81103681d30cd2e2fc680f085c1e4ba32bdad65a0e2ab426f341f1d49",
   "notes": [
-    "Benchmark retire totalement (bouton et page).",
-    "Clips : lecture 100% fluide (cadence corrigee), en H.265 lisible partout."
+    "Protection : les optimisations ne sont plus dans l'application, elles viennent du serveur apres connexion.",
+    "Aucun changement visible pour toi."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
