@@ -1,10 +1,10 @@
 {
-  "version": "0.64.1",
+  "version": "0.64.2",
   "url": "https://raw.githubusercontent.com/noyzoupas/HIM-Tweaks/downloads/HIM-Lite.exe",
-  "sha256": "423564be062a0d86520e06a5fab233899763306716c83275bc040003e926fa1a",
+  "sha256": "7e2a6c0857f6cd66a1f19e8a3d953b32cd0d85daefec2787cec893441e5739c4",
   "notes": [
-    "Test de connexion ameliore : ping de la box et vitesse DNS en plus du ping, gigue et perte.",
-    "Optimisations protegees (servies par le serveur)."
+    "Nouveaux reglages reseau : TIME_WAIT, ports, NetBIOS, LLMNR, Teredo, Wake-on-LAN, tampons carte.",
+    "Tous reversibles. Optimisations servies par le serveur."
   ],
   "api": "https://him-api.himtweaks.workers.dev"
 }
